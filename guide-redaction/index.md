@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://design.canada.ca/style-guide/"
 date: 2016-04-12
-dateModified: 2026-03-09
+dateModified: 2026-11-30
 description: "Ce Guide de rédaction du contenu du site Canada.ca établit les règles dont vous devez vous servir pour élaborer et réviser le contenu Web en français qui sera publié sur le site Canada.ca. Il fait l’analyse des règles de rédaction là où elles diffèrent des pratiques adaptées à l’imprimé, afin d’appuyer les principes de rédaction pour le site Canada.ca."
 image:
   filename: gr-apercu-img.png
@@ -17,7 +17,6 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <div class="col-md-8">
           <h2 class="mrgn-tp-sm">Sur cette page</h2>
           <ul>
-            <li><a href="#toc1">Mises à jour récentes</a></li>
             <li><a href="#toc2">But du document</a></li>
             <li><a href="#toc3">Application</a></li>
             <li><a href="#toc4">Politiques, normes et procédures connexes</a></li>
@@ -33,20 +32,6 @@ title: "Guide de rédaction du contenu du site Canada.ca"
           </ul>
     </div>
   </div>
-</section>
-<section id="toc1">
-  <h2>Mises à jour récentes</h2>
-  <p>Nous avons apporté les modifications suivantes à cette version du guide&nbsp;:</p>
-  <ul class="mrgn-tp-lg">
-    <li>la sous-section <a lang="en" href="{{ site.urldesign }}/style-guide/#wp4-1-1">Titles, headings and subheadings</a> de la version anglaise afin de préciser qu’il faut omettre la ponctuation à la fin des légendes et des en‑têtes de tableaux;</li>
-    <li>la section <a href="#wp4-6">4.6 Nombres</a>, pour préciser dans quels cas utiliser des mots ou des chiffres;</li>
-    <li>la sous-section <a lang="en" href="{{ site.urldesign }}/style-guide/#wp4-1-5">Hyphens and dashes</a> de la version anglaise du guide, afin de permettre l’utilisation de tirets demi‑cadratin dans une plage d’années civiles ou d’exercices financiers en anglais;
-    <ul>
-      <li>nous avons également ajouté une nouvelle sous-section correspondante pour les <a href="#wp4-1-4">traits d’union et les tirets</a> en français.</li>
-    </ul>
-    </li>
-  </ul>
-  <p>Pour obtenir de plus amples renseignements, veuillez consulter l’<a href="/guide-redaction/historique-modifications.html">historique des mises à jour</a> (la liste commence avec les modifications du 25 mai 2023).</p>
 </section>
 <section id="toc2">
   <h2>But du document</h2>
@@ -746,6 +731,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
                 <li><a href="#wp4-1-2">Titres et sous-titres</a></li>
                 <li><a href="#wp4-1-3">Listes d'éléments</a></li>
                 <li><a href="#wp4-1-4">Traits d'union et tirets</a></li>
+                <li><a href="#wp4-1-5">Peuples autochtones</a></li>
               </ul>
             </li>
             <li><a href="#wp4-2">4.2 Soulignement, caractères gras et italique</a></li>
@@ -859,6 +845,21 @@ title: "Guide de rédaction du contenu du site Canada.ca"
           <li>Simplifiez vos phrases plutôt que d’utiliser des <b>tirets cadratin</b>.</li>
       </ul>
     </section>
+    <section id="wp4-1-5">
+      <h4>Peuples autochtones</h4>
+      <p>Le terme «&nbsp;peuples autochtones&nbsp;» est un nom collectif pour les premiers peuples de l'Amérique du Nord et leurs descendants.</p>
+      <ul>
+        <li>Le terme «&nbsp;Autochtone&nbsp;» prend la majuscule quand il est utilisé comme nom.</li>
+        <li>Par contre, «&nbsp;autochtone&nbsp;» utilisé comme adjectif prend une lettre minuscule.</li>
+        <li>Le terme «&nbsp;peuple&nbsp;» ne prend pas la majuscule.</li>
+      </ul>
+      <h5>Exemples d'utilisation correcte</h5>
+      <ul>
+        <li>La Constitution canadienne reconnaît trois groupes de peuples autochtones.</li>
+        <li>Voici une liste de subventions qui appuient la construction de logements destinés aux Autochtones.</li>
+      </ul>
+    </section>
+
     <h4>Voyez comment la règle 4.1 s’applique en anglais&nbsp;:</h4>
     <ul>
       <li><span lang="en"><a href="{{ site.urldesign }}/style-guide/#wp4-1">4.1 Capitalization and punctuation</a></span></li>
