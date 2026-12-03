@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://design.canada.ca/style-guide/update-history.html"
 date: 2023-12-21
-dateModified: 2025-12-17
+dateModified: 2026-12-03
 description: "Historique des mises à jour du Guide de rédaction du contenu du site Canada.ca."
 layout: default
 title: "Historique des mises à jour du Guide de rédaction du contenu du site Canada.ca"
@@ -15,6 +15,10 @@ title: "Historique des mises à jour du Guide de rédaction du contenu du site C
 
 <div id="expand-collapse">
   <details open="open">
+    <summary><time datetime="2026-12-03">le 3 décembre 2026</time></summary>
+    <p>Nous avons ajouté la <a href="/guide-redaction/#wp7-5">section 7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a> pour expliquer quand un lien devrait s’ouvrir dans une nouvelle fenêtre et comment en informer l’utilisateur avant qu’il ne le sélectionne.</p>
+  </details>
+  <details>
     <summary><time datetime="2025-12-17">le 17 décembre 2025</time></summary>
     <p>Nous avons mis à jour la sous-section <a href="{{ site.urldesign }}/style-guide/#wp4-1-1">Titles, headings and subheadings</a> de la version anglaise du guide afin de préciser qu’il faut omettre la ponctuation à la fin des légendes et des en‑têtes de tableaux. Cela est déjà noté dans la version française du guide.</p>
     <p>Nous avons également mis à jour la <a href="/guide-redaction/#wp4-6">section 4.6 Nombres</a> afin de préciser dans quels cas il faut écrire les nombres en toutes lettres ou en chiffres, et nous avons ajouté des exemples précis.</p>

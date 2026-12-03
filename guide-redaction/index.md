@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://design.canada.ca/style-guide/"
 date: 2016-04-12
-dateModified: 2026-11-30
+dateModified: 2026-12-03
 description: "Ce Guide de rédaction du contenu du site Canada.ca établit les règles dont vous devez vous servir pour élaborer et réviser le contenu Web en français qui sera publié sur le site Canada.ca. Il fait l’analyse des règles de rédaction là où elles diffèrent des pratiques adaptées à l’imprimé, afin d’appuyer les principes de rédaction pour le site Canada.ca."
 image:
   filename: gr-apercu-img.png
@@ -2141,6 +2141,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
             </li>
             <li><a href="#wp7-3">7.3 Vérifier que les liens fonctionnent </a></li>
             <li><a href="#wp7-4">7.4 Créer des liens vers du contenu interne</a></li>
+            <li><a href="#wp7-5">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a></li>
           </ul>
     </div>
   </div>
@@ -2289,6 +2290,28 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     </ul>
     <div class="mrgn-tp-lg">
       <div class="wb-share btn btn-default" data-wb-share="{&quot;custType&quot;: &quot; la règle sur le contenu interne&quot;, &quot;title&quot;: &quot;7.4 Créer des liens vers du contenu interne&quot;, &quot;url&quot;: &quot;https://conception.canada.ca/guide-redaction/#wp7-4&quot;, &quot;filter&quot;: [&quot;email&quot;, &quot;facebook&quot;, &quot;linkedin&quot;, &quot;twitter&quot;], &quot;pnlId&quot;: &quot;wp7-4&quot;}"> </div>
+    </div>
+  </section>
+  <section id="wp7-5">
+    <h3>7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</h3>
+    <p>Un lien devrait s’ouvrir dans une nouvelle fenêtre uniquement lorsque cela est nécessaire, par exemple, lorsque le fait de quitter la page interromprait un formulaire, une demande ou une tâche en cours.</p>
+    <p>Lorsqu’un lien s’ouvre dans une nouvelle fenêtre, informez-en l’utilisateur avant qu’il ne le sélectionne. Incluez &laquo;&nbsp;(s’ouvre dans une nouvelle fenêtre)&nbsp;&raquo; dans le texte du lien ou utilisez <a href="https://bootstrapdocs.com/v3.3.1/docs/components/#glyphicons">l’icône standard de nouvelle fenêtre</a> avec un texte de remplacement que les lecteurs d’écran peuvent lire à voix haute.</p>
+    <p>Exemples&nbsp;:</p>
+    <ul>
+      <li id="exmp-nf-1"><a href="#exmp-nf-1">Instructions relatives au formulaire (s’ouvre dans une nouvelle fenêtre)</a></li>
+      <li id="exmp-nf-2"><a href="#exmp-nf-2">Vérifiez votre admissibilité <span class="glyphicon glyphicon-new-window" aria-hidden="true"></span><span class="wb-inv"> (s’ouvre dans une nouvelle fenêtre)</span></a></li>
+    </ul>
+    <p>Consultez les techniques d’accessibilité pour les contenus Web (WCAG)&nbsp;:</p>
+    <ul>
+      <li><a href="https://www.w3.org/TR/WCAG20-TECHS/G200.html">G200&nbsp;: Ouvrir de nouvelles fenêtres et de nouveaux onglets à partir d’un lien uniquement lorsque cela est nécessaire (en anglais seulement)</a></li>
+      <li><a href="https://www.w3.org/WAI/WCAG21/Techniques/general/G201">G201&nbsp;: Avertir les utilisateurs à l’avance lorsqu’une nouvelle fenêtre s’ouvre (en anglais seulement)</a></li>
+    </ul>
+    <h4>Voyez comment la règle 7.5 s’applique en anglais&nbsp;:</h4>
+    <ul>
+      <li><span lang="en"><a href="https://design.canada.ca/style-guide/#wp7-5">7.5 Links that open in a new window</a></span></li>
+    </ul>
+    <div class="mrgn-tp-lg">
+      <div class="wb-share btn btn-default" data-wb-share="{&quot;custType&quot;: &quot; la règle sur les liens qui s’ouvrent dans une nouvelle fenêtre&quot;, &quot;title&quot;: &quot;7.5 Liens qui s’ouvrent dans une nouvelle fenêtre&quot;, &quot;url&quot;: &quot;https://conception.canada.ca/guide-redaction/#wp7-5&quot;, &quot;filter&quot;: [&quot;email&quot;, &quot;facebook&quot;, &quot;linkedin&quot;, &quot;twitter&quot;], &quot;pnlId&quot;: &quot;wp7-5&quot;}"> </div>
     </div>
   </section>
 </section>
