@@ -1030,6 +1030,13 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <p>Lorsqu’il s’agit d’unités de mesure, il faut soit écrire le nombre et l’unité de mesure en toutes lettres, soit utiliser le chiffre et l’abréviation de l’unité. Cette règle s’applique même si le nombre est supérieur à 10.</p>
        <p><b>Écrivez&nbsp;:</b> deux mètres ou 2 m</p>
       <p><b>Au lieu de&nbsp;</b> 2 mètres ou deux m</p>
+    <h5>Température</h5>
+    <p>Utilisez des chiffres et le symbole du degré (°). Ajoutez une espace insécable entre le nombre et le symbole du degré, mais n’ajoutez pas d’espace entre le symbole du degré et le &laquo;&nbsp;C&nbsp;&raquo; ou le &laquo;&nbsp;F&nbsp;&raquo;. Utilisez un &laquo;&nbsp;C&nbsp;&raquo; majuscule pour les degrés Celsius et un &laquo;&nbsp;F&nbsp;&raquo; majuscule pour les degrés Fahrenheit.</p>
+    <p>Exemples&nbsp;:</p>
+    <ul>
+      <li>32&nbsp;°C (et non 32°C)</li>
+      <li>50&nbsp;°F (et non 50°F)</li>
+    </ul>
     <p>Pour de plus amples renseignements, <a href="https://www.noslangues-ourlanguages.gc.ca/en/cles-de-la-redaction/unites-de-mesure">consultez la page portant sur les unités de mesure</a>.</p>
     <h4>Les nombres dans d’autres contextes</h4>
     <ul>
