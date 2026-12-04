@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://design.canada.ca/specifications/latest-changes.html"
 date: 2020-10-30
-dateModified: 2026-09-29
+dateModified: 2026-12-07
 description: "Derniers changements apportés à la conception de Canada.ca."
 title: "Derniers changements apportés à la conception de Canada.ca"
 ---
@@ -10,7 +10,13 @@ title: "Derniers changements apportés à la conception de Canada.ca"
   <button type="button" class="btn btn-default wb-toggle" data-toggle="{&quot;selector&quot;: &quot;details&quot;, &quot;parent&quot;: &quot;#expand-collapse&quot;, &quot;type&quot;: &quot;off&quot;}">Réduire tout</button>
 </div>
 <div id="expand-collapse">
-  <details open>
+  <details open="open">
+    <summary><time datetime="2026-12-07">7 décembre 2026</time></summary>
+    <p>Nous avons ajouté la sous-section <a href="{{ '/guide-redaction/#wp7-5' | absolute_url }}">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a> pour clarifier comment et quand ouvrir un lien dans une nouvelle fenêtre.</p>
+    <p>Nous avons également ajouté la sous-section <a href="{{ '/guide-redaction/#wp4-6' | absolute_url }}">Température</a> à la section 4.6 Nombres pour fournir des conseils sur la façon d’écrire les températures en degrés Celsius et Fahrenheit.</p>
+    <p>Nous avons également inclus la sous-section <a href="{{ '/guide-redaction/#wp4-1-5' | absolute_url }}">Peuples autochtones</a> à la section 4.1 Majuscules et ponctuation pour préciser quand mettre ces termes en majuscules.</p>
+  </details>
+  <details>
     <summary><time datetime="2026-09-29">29 septembre 2026</time></summary>
     <p>Mise à jour des <a href="{{ '/styles/typographie.html' | absolute_url }}">directives sur le style de typographie</a> pour préciser les différences entre la typographie de base de Canada.ca et celle utilisée pour les pages de navigation et les éléments constitutifs.</p>
   </details>
