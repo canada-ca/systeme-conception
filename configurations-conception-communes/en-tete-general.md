@@ -61,15 +61,15 @@ title: "En-tête général"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Signature du gouvernement du Canada (liée à la page d'accueil de Canada.ca)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td><a href="changer-langue.html">Lien pour changer de langue</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td><a href="champ-recherche.html">Champ de recherche du site</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                  <tr>
                   <td><a href="connexion-contextuel.html">Bouton &laquo;&nbsp;Se connecter&nbsp;&raquo;</a></td>
@@ -77,19 +77,19 @@ title: "En-tête général"
                 </tr>
                 <tr>
                   <td>Ligne de séparation</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="menu-site.html">Menu thématique</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#smenu-note" id="smenu">Nota</a>)</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#smenu-note" id="smenu">Nota</a>)</span></td>
                 </tr>
                 <tr>
                   <td><a href="fil-ariane.html">Fil d'Ariane</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td>Couleur d'arrière-plan (blanc)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
               </tbody>
               <tfoot>
@@ -120,11 +120,11 @@ title: "En-tête général"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Signature du gouvernement du Canada (liée à la page d'accueil de Canada.ca)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span> (Le lien vers la page d'accueil de Canada.ca est facultatif)</td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span> (Le lien vers la page d'accueil de Canada.ca est facultatif)</td>
                 </tr>
                 <tr>
                   <td><a href="changer-langue.html">Lien pour changer de langue</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#tmenu-note" id="tmenu">Nota</a>)</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span> <span class="small">(<a href="#tmenu-note" id="tmenu">Nota</a>)</span></td>
                 </tr>
                 <tr>
                   <td><a href="champ-recherche.html">Champ de recherche du site</a></td>
@@ -136,7 +136,7 @@ title: "En-tête général"
                 </tr>
                 <tr>
                   <td>Ligne de séparation</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="menu-site.html">Menu thématique</a></td>
@@ -148,7 +148,7 @@ title: "En-tête général"
                 </tr>
                 <tr>
                   <td>Couleur d'arrière-plan (blanc)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv">Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv">Obligatoire</span></td>
                 </tr>
               </tbody>
               <tfoot>
@@ -179,15 +179,15 @@ title: "En-tête général"
               <tbody>
                 <tr>
                   <td><a href="signature.html">Signature du gouvernement du Canada (liée à la page d'accueil de Canada.ca)</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td><a href="changer-langue.html">Lien pour changer de langue</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td><a href="champ-recherche.html">Champ de recherche du site</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td><a href="connexion-contextuel.html">Bouton &laquo;&nbsp;Se connecter&nbsp;&raquo;</a></td>
@@ -195,7 +195,7 @@ title: "En-tête général"
                 </tr>
                 <tr>
                   <td>Ligne de séparation</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Mandatory</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Mandatory</span></td>
                 </tr>
                 <tr>
                   <td><a href="menu-site.html">Menu thématique</a></td>
@@ -203,11 +203,11 @@ title: "En-tête général"
                 </tr>
                 <tr>
                   <td><a href="fil-ariane.html">Fil d'Ariane</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td>Couleur d'arrière-plan (blanc)</td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
                 </tr>
               </tbody>
             </table>
