@@ -134,11 +134,11 @@ title: "Prestations de maternité et prestations parentales de l'assurance-emplo
                         <td>Nombre maximum de jours de congé</td>
                         <td>5&nbsp;%</td>
                         <td>79&nbsp;%</td>
+                    </tr>
                     <tr>
                         <td>Meilleures semaines variables</td>
                         <td>32&nbsp;%</td>
                         <td>53&nbsp;%</td>
-                    </tr>
                     </tr>
                     <tr>
                         <td>Modifier les prestations parentales</td>
