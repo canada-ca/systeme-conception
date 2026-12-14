@@ -62,13 +62,13 @@ title: "Pied de page général"
                 </tr>
                 <tr>
                   <td>2. <a href="pied-page-principale.html">Bande principale</a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv">Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv">Obligatoire</span></td>
                 </tr>
                 <tr>
                   <td>3. <a href="pied-page-sous.html">Bande sous pied de page avec le mot-symbole Canada
                     <p></p>
                     </a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv">Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv">Obligatoire</span></td>
                 </tr>
               </tbody>
             </table>
@@ -106,7 +106,7 @@ title: "Pied de page général"
                   <td>3. <a href="pied-page-sous.html">Bande sous pied de page avec le mot-symbole Canada
                     <p></p>
                     </a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv">Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv">Obligatoire</span></td>
                 </tr>
               </tbody>
             </table>
@@ -145,7 +145,7 @@ title: "Pied de page général"
                   <td>3. <a href="pied-page-sous.html">Bande sous pied de page avec le mot-symbole Canada
                     <p></p>
                     </a></td>
-                  <td><span class="far fa-check-circle text-success"></span><span class="wb-inv">Obligatoire</span></td>
+                  <td><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv">Obligatoire</span></td>
                 </tr>
               </tbody>
             </table>

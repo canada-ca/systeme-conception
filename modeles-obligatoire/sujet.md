@@ -64,7 +64,7 @@ title: "Page de sujet"
                 <p>Suivez les instructions de la configuration.</p>
                 <p>L’image est facultative. Si vous incluez une image, utilisez les dimensions de l’image demi-largeur.</p>
               </td>
-              <td class="text-center"><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+              <td class="text-center"><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
             </tr>
             <tr>
               <td><a href="../configurations-conception-communes/en-demande.html">Bande en demande</a></td>
@@ -80,7 +80,7 @@ title: "Page de sujet"
                 <p>Organise le contenu et la navigation en présentant les informations et services les plus visités en premier.</p>
                 <p>Le titre « Services et renseignements » de cette section doit utiliser la classe wb-inv pour ne pas être visible, tout en restant présent pour la structure sémantique et les lecteurs d’écran.</p>
               </td>
-              <td class="text-center"><span class="far fa-check-circle text-success"></span><span class="wb-inv"> Obligatoire</span></td>
+              <td class="text-center"><span class="far fa-check-circle text-success" aria-hidden="true"></span><span class="wb-inv"> Obligatoire</span></td>
             </tr>
             <tr>
               <td>Espace flexible&nbsp;:<br />
