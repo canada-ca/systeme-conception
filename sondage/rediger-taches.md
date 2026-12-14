@@ -47,12 +47,12 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> Quoi faire</h2>
         <p>Missions, opérations et déploiements militaires</p>
         <p>Météo - conditions actuelles et prévisions</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Quoi éviter</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Quoi éviter</h2>
         <p>Trouver les endroits où les militaires sont actuellement déployés pour des opérations dans le monde entier</p>
         <p>Obtenez votre météo locale actuelle ou prévue</p>
     </section>
@@ -63,7 +63,7 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> Quoi faire</h2>
         <p>Se joindre aux Cadets</p>
         <p>Écrire aux troupes </p>
     </section>
@@ -74,11 +74,11 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> Quoi faire</h2>
         <p>Recherche [type spécifique] de dossiers</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Quoi éviter</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Quoi éviter</h2>
         <p>Recherche de dossiers </p>
     </section>
 </div>
@@ -106,7 +106,7 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-12 col-xs-12">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> Quoi faire</h2>
         <ul>
             <li>Emplois avec [x]/Emplois étudiants avec [x]</li>
             <li>Communiquez avec [nom de l’institution] pour obtenir de l’aide</li>
@@ -123,12 +123,12 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span>Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span>Quoi faire</h2>
         <p>Obtenir mon T4 ou Vérifier mon T4</p>
         <p>Obtenir mon relevé d’emploi ou Vérifier mon relevé d’emploi</p>
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span>Quoi éviter</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span>Quoi éviter</h2>
         <p>Voir mon T4</p>
         <p>Voir mon relevé d’emploi</p>
     </section>
@@ -140,12 +140,12 @@ L’objectif de ces recommandations est de rendre les tâches faciles à parcour
 
 <div class="row wb-eqht mrgn-tp-lg">
     <section class="col-md-5 col-xs-6">
-        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle"></span> Quoi faire</h2>
+        <h2 class="mrgn-tp-0 text-success h4"><span class="glyphicon glyphicon-ok-circle" aria-hidden="true"></span> Quoi faire</h2>
         <p>Lire le [nom]</p>
 
     </section>
     <section class="col-md-5 brdr-lft col-xs-6">
-        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle"></span> Quoi éviter</h2>
+        <h2 class="mrgn-tp-0 text-danger h4"><span class="glyphicon glyphicon-remove-circle" aria-hidden="true"></span> Quoi éviter</h2>
         <p>Consultez le [nom]</p>
 
     </section>
