@@ -183,7 +183,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
       </tr>
     </tbody>
   </table>
-  <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx" role="button"><span class="fa fa-download" aria-hidden="true"></span> Télécharger un modèle de stratégie d’étiquetage (Excel, 61 Ko)</a>
+  <a class="btn btn-primary" href="images/feedback-tagging-template.xlsx"><span class="fa fa-download" aria-hidden="true"></span> Télécharger un modèle de stratégie d’étiquetage (Excel, 61 Ko)</a>
 </details>
 
 <h3>Choses à éviter lors de l’étiquetage des commentaires</h3>
