@@ -92,7 +92,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
         </tbody>
     </table>
     <p>Les étiquettes basées sur des problèmes peuvent être une meilleure stratégie pour recueillir des commentaires sur une seule page, un seul sujet ou lorsqu’une seule tâche domine vos commentaires.</p>
-    <table class="provisional gc-table table table-striped" id="myTable1">
+    <table class="provisional gc-table table table-striped" id="myTable2">
         <caption class="wb-inv">Exemple</caption>
         <thead>
             <tr>

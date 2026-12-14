@@ -54,7 +54,7 @@ Il existe un certain nombre de mesures à court, moyen et long terme qui peuvent
 
 ## Améliorer le contenu et la navigation
 
-<table class="provisional gc-table table table-striped" id="myTable1">
+<table class="provisional gc-table table table-striped" id="myTable2">
     <caption class="wb-inv">Problèmes communs</caption>
     <thead>
         <tr>

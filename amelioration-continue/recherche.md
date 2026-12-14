@@ -9,12 +9,12 @@ title: Recherche et prototypage
 
 ## Sur cette page
 
-* [Processus](#Processus)
+* [Processus](#processus)
 * [Initiation](#initiation)
 * [Phase exploratoire](#phase-exploratoire)
-* [Étude de référence](#etude-de-reference)
-* [Prototypage d'idées pour améliorer le succès](#prototypage-d-idees-pour-ameliorer-le-succes)
-* [Étude comparative](#etude-comparative)
+* [Étude de référence](#étude-de-référence)
+* [Prototypage d'idées pour améliorer le succès](#prototypage-didées-pour-améliorer-le-succès)
+* [Étude comparative](#étude-comparative)
 * [Ressources et gabarits](#ressources-et-gabarits)
 
 ## Processus

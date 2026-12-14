@@ -79,7 +79,7 @@ title: "Conseils aus voyageurs et avertissements"
     <dt>Note de bas de page 2</dt>
     <dd id="fn2">
       <p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-fra.htm">https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-fra.htm</a> </p>
-      <p class="fn-rtn"> <a href="#fn2-1-rf"> <span class="wb-inv">Retour à la <span>première</span> référence de la note de bas de page </span>2</a></p>
+      <p class="fn-rtn"> <a href="#fn2-rf"> <span class="wb-inv">Retour à la <span>première</span> référence de la note de bas de page </span>2</a></p>
     </dd>
   </dl>
 </aside>
