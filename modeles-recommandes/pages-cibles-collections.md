@@ -414,7 +414,7 @@ title: "Pages d\u2019accueil des collections - Modèle de Canada.ca"
          <ul>
           <li>
            Utilisez la configuration
-           <a href="{{ site.url }}/configurations-conception-communes/en-demande.html">
+           <a href="{{ '/configurations-conception-communes/en-demande.html' absolute_url }}">
             En demande
            </a>
            .
