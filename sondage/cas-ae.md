@@ -30,9 +30,9 @@ Grâce à la lecture des commentaires du Sondage sur la réussite des tâches du
 ## Problème à résoudre&nbsp;: le lien vers le rapport était difficile à trouver
 
 <section class="media">
-    <a class="pull-left" href="#">
+    <div class="pull-left">
         <img src="images/avant-ae.png" class="img-responsive" alt="">
-    </a>
+    </div>
     <div class="media-body">
         <p>Une plainte fréquente était que le lien de déclaration était difficile à trouver sur la <a href="https://www.canada.ca/fr/services/prestations/ae/declarations-assurance-emploi.html">page des déclarations de l’assurance-emploi</a>.</p>
         <blockquote>«&nbsp;Trouver le lien de la page d’accueil et se connecter est difficile&nbsp;»</blockquote>
@@ -63,9 +63,9 @@ En tant qu’équipe&nbsp;:
 ## Résultats
 
 <section class="media">
-    <a class="pull-left" href="#">
+    <div class="pull-left">
         <img src="images/apres-ae.png" class="img-responsive" alt="">
-    </a>
+    </div>
     <div class="media-body">
         <h4 class="media-heading">Pour les utilisateurs</h4>
         <ul>
