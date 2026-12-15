@@ -152,7 +152,7 @@ title: "Portail de solution d'achats électroniques (SAE)"
 </ul>
 <div class="clearfix"></div>
 <h2>Demander les résultats de recherche</h2>
-<p>Si vous souhaitez voir les conclusions de recherche détaillés de ce projet, envoyez-nous un courriel à <a href="mailto:dto.btn@tbs-sct.gc.ca">dto.btn@tbs-sct.gc.ca</a>.</p>
+<p>Si vous souhaitez voir les conclusions de recherche détaillés de ce projet, envoyez-nous un courriel à <a href="mailto:DSD.CEO-BEC.DSN@servicecanada.gc.ca">DSD.CEO-BEC.DSN@servicecanada.gc.ca</a>.</p>
 <h2>Dites-nous ce que vous en pensez</h2>
 <p>Envoyez un gazouillis en utilisant le mot-clic #Canadapointca.</p>
 <h2>Pour en savoir plus</h2>
