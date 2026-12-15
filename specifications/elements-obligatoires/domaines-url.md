@@ -1,7 +1,7 @@
 ---
 altLangPage: https://design.canada.ca/specifications/mandatory-elements/domains-urls.html
 date: 2024-08-23
-dateModified: 2026-06-12
+dateModified: 2026-12-15
 description: Le domaine Canada.ca est le domaine principal pour la présence Web publique du gouvernement du Canada
 title: Domaines et adresses URL du gouvernement du Canada
 section-title: "Conception de Canada.ca"
@@ -80,10 +80,14 @@ breadcrumbs: [{
 <p>Vous pouvez répondre aux exigences linguistiques officielles pour les domaines et sous-domaines en mettant en œuvre au moins l’une des options suivantes.</p>
 <h3>Noms unilingues équivalents</h3>
 <p>Vous pouvez employer un nom unilingue équivalent à un autre nom unilingue pour chacune des langues officielles. Par exemple&nbsp;, <b>jeunesse.canada.ca</b> en français et <b>youth.canada.ca</b> en anglais.</p>
-<p>La résolution du nom de domaine unilingue doit aboutir à la page d’accueil du site Web dans la langue en question. Par exemple, la résolution de <a href="http://sante.canada.ca">sante.canada.ca</a> aboutit à la page d’accueil en français, et la résolution de <a href="http://health.canada.ca">health.canada.ca</a> aboutit à la page d’accueil en anglais.</p>
+<p>La résolution de chaque nom de domaine unilingue doit aboutir directement à la page d’accueil du site Web dans la langue correspondante. Par exemple, la résolution de <a href="http://sante.canada.ca">sante.canada.ca</a> aboutit à la page d’accueil en français, et la résolution de <a href="http://health.canada.ca">health.canada.ca</a> aboutit à la page d’accueil en anglais.</p>
 <h3>Noms uniques bilingues</h3>
-<p>Vous pouvez employer un nom unique bilingue (compris dans chacune des langues) ou un terme composé qui représente l’objectif principal du site Web dans les deux langues officielles à la fois. Par exemple&nbsp;: <a href="http://www.agriculture.canada.ca">agriculture.canada.ca</a> ou <a href="http://www.tc.canada.ca">tc.canada.ca</a>.</p>
-<p>La résolution du nom de domaine bilingue aboutit à la page d’entrée du site Web <b>sauf si la préférence de langue est connue</b>, dans quel cas la résolution aboutit à la page d’accueil dans la langue en question. Par exemple, la résolution de <a href="https://international.canada.ca/">international.canada.ca</a> aboutit à une page d’entrée, sauf si la préférence de langue est connue.</p>
+<p>Vous pouvez employer un nom unique bilingue (un terme compris dans les deux langues officielles) ou un terme composé qui représente fidèlement l’objectif principal du site Web dans les deux langues officielles. Par exemple&nbsp;: <a href="http://www.agriculture.canada.ca">agriculture.canada.ca</a> ou <a href="http://www.tc.canada.ca">tc.canada.ca</a>.</p>
+<p>Les noms uniques bilingues correspondent généralement à la page d’entrée du site Web. <b>Si la préférence de langue de l’utilisateur est connue</b>, la résolution aboutit directement à la page d’accueil correspondante en anglais ou en français. Par exemple, la résolution de <a href="https://international.canada.ca/">international.canada.ca</a> aboutit à une page d’entrée, sauf si la préférence de langue de l’utilisateur est connue.</p>
+<h3 id="du2c">Noms binomiaux bilingues</h3>
+<p>Si un nom unique bilingue ou des noms unilingues équivalents ne sont pas envisageables en raison de limitations techniques, vous pouvez utiliser un sous-domaine binomial bilingue. Les noms binomiaux bilingues combinent les termes anglais et français dans un seul nom de sous-domaine afin d’assurer un traitement égal aux deux langues officielles. Par exemple, <b>emplois-jobs.canada.ca</b> ou <b>travel-voyage.canada.ca</b>.</p>
+<p>L’ordre des langues dépend de l’emplacement de l’administration centrale du ministère. Cela est conforme aux directives de l’article 6.1 Ordre des langues officielles, de la <a href="https://www.tbs-sct.canada.ca/pol/doc-fra.aspx?id=26164"><i>Directive sur les langues officielles pour les communications et services</i></a>.</p>
+<p>Les noms binomiaux bilingues aboutissent normalement à une page d’entrée de sélection de la langue. Si la préférence de langue de l’utilisateur est connue, la résolution aboutit directement à la page d’accueil correspondante en anglais ou en français.</p>
 </section>
 <section id="du3">
 <h2>Modèle d’URL</h2>
