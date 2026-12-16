@@ -17,7 +17,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <div class="col-md-8">
           <h2 class="mrgn-tp-sm">Sur cette page</h2>
           <ul>
-            <li><a href="#toc2">But du document</a></li>
+            <li><a href="#toc2">But du document et mises à jour récentes</a></li>
             <li><a href="#toc3">Application</a></li>
             <li><a href="#toc4">Politiques, normes et procédures connexes</a></li>
             <li><a href="#toc5">1.0 Principes de rédaction pour le contenu Web</a></li>
@@ -40,7 +40,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
   <p>Les règles décrites dans ce guide complètent celles des <cite><a href="https://www.noslangues-ourlanguages.gc.ca/fr/cles-de-la-redaction/index-fra">Clés de la rédaction</a></cite>, un outil de recherche qui traite des difficultés liées à la grammaire, à la ponctuation et à d’autres règles d’écriture du français.
     En cas de conflit entre le présent guide, les <cite>Clés de la rédaction</cite> ou toute autre ressource, le présent guide a préséance en ce qui concerne le contenu publié en ligne.</p>
   <p>À mesure que les tendances du Web et de la langue évolueront, nous mettrons ce guide à jour pour répondre aux besoins changeants de nos publics cibles.</p> 
-<p><a href="{{ site.url }}/update-history.html"> Consultez l'historique des mises à jour du Guide de rédaction du contenu</a> pour voir les récentes changements.</p>
+<p><a href="{{ '/guide-redaction/historique-modifications.html' | absolute_url }}"> Consultez l'historique des mises à jour du Guide de rédaction du contenu</a> pour voir les récentes changements.</p>
 </section>
 <section id="toc3">
   <h2>Application</h2>
