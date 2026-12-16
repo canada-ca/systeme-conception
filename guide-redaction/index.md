@@ -17,7 +17,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <div class="col-md-8">
           <h2 class="mrgn-tp-sm">Sur cette page</h2>
           <ul>
-            <li><a href="#toc2">But du document</a></li>
+            <li><a href="#toc2">But du document et mises à jour récentes</a></li>
             <li><a href="#toc3">Application</a></li>
             <li><a href="#toc4">Politiques, normes et procédures connexes</a></li>
             <li><a href="#toc5">1.0 Principes de rédaction pour le contenu Web</a></li>
