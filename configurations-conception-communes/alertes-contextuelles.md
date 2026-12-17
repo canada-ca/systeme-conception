@@ -136,7 +136,7 @@ title: Alertes contextuelles
   </h2>
   <p>
    Rédiger le texte de l'alerte pour un auditoire ayant un niveau de scolarité secondaire (pointage de 100 et moins dans
-   <a href="http://www.scolarius.com/">
+   <a href="https://www.scolarius.com/">
     Scolarius
    </a>
    ).

@@ -71,7 +71,7 @@ breadcrumbs:
 <p><span class="label label-danger">Obligatoire</span></p>
 <ul>
     <li>Énumérez le ou les rôles officiels du ou de la ministre ou du ou de la secrétaire d'État, avec des liens vers le profil institutionnel principal et les détails concernant la circonscription</li>
-    <li>Liez le nom de la circonscription à la page de circonscription pertinente sur le site <a href="http://www.parl.ca/">www.parl.gc.ca</a></li>
+    <li>Liez le nom de la circonscription à la page de circonscription pertinente sur le site <a href="https://www.parl.ca/">www.parl.gc.ca</a></li>
 </ul>
 <h3>Liens</h3>
 <p><span class="label label-info">Facultatif</span></p>

@@ -319,7 +319,7 @@ title: "Pages de profil d'une consultation - Modèle de Canada.ca"
           </li>
           <li>
            Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans
-           <a href="http://www.scolarius.com/">
+           <a href="https://www.scolarius.com/">
             Scolarius
            </a>
            ).
@@ -370,7 +370,7 @@ title: "Pages de profil d'une consultation - Modèle de Canada.ca"
           </li>
           <li>
            Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans
-           <a href="http://www.scolarius.com/">
+           <a href="https://www.scolarius.com/">
             Scolarius
            </a>
            ).

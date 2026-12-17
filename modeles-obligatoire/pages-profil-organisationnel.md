@@ -98,7 +98,7 @@ title: "Pages de profil organisationnel - Modèle obligatoire de Canada.ca"
   <ul>
    <li>
     l’organisation n’est pas mentionnée dans les annexes de la
-    <a href="http://laws.justice.gc.ca/fra/lois/F-11/">
+    <a href="https://laws.justice.gc.ca/fra/lois/F-11/">
      Loi sur la gestion des finances publiques
     </a>
     (LGFP), mais elle figure dans le
@@ -115,7 +115,7 @@ title: "Pages de profil organisationnel - Modèle obligatoire de Canada.ca"
      </li>
      <li>
       dans la catégorie des tribunaux administratifs selon le
-      <a href="http://appointments-nominations.gc.ca/lstOrgs.asp?menu=2&amp;type-typ=3&amp;lang=fra">
+      <a href="https://appointments-nominations.gc.ca/lstOrgs.asp?menu=2&amp;type-typ=3&amp;lang=fra">
        processus de nominations par le gouverneur en conseil
       </a>
       ;
@@ -354,7 +354,7 @@ title: "Pages de profil organisationnel - Modèle obligatoire de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -1070,7 +1070,7 @@ title: "Pages de profil organisationnel - Modèle obligatoire de Canada.ca"
           <ul>
            <li>
             Cette composante est conditionnelle : seuls les organismes qui font partie de la catégorie des tribunaux administratifs selon les
-            <a href="http://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=fra">
+            <a href="https://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=fra">
              règles sur les nominations par le gouverneur en conseil
             </a>
             ont l’option d’afficher leur identificateur d’image de marque principal et approuvé.
@@ -1132,7 +1132,7 @@ title: "Pages de profil organisationnel - Modèle obligatoire de Canada.ca"
           <ul>
            <li>
             Cette composante est conditionnelle. Seuls les organismes qui font partie de la catégorie des tribunaux administratifs selon les
-            <a href="http://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=fra">
+            <a href="https://www.appointments-nominations.gc.ca/prsnt.asp?menu=2&amp;page=gicIntro&amp;lang=fra">
              règles sur les nominations par le gouverneur en conseil
             </a>
             ont l’option d’afficher l’énoncé de l’organisme indépendant.

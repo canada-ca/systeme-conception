@@ -77,7 +77,7 @@ title: "Pages de nouvelles - Modèle obligatoire de Canada.ca"
   </h2>
   <p>
    Toutes les institutions mentionnées aux annexes de la
-   <a href="http://laws-lois.justice.gc.ca/fra/lois/f-11/">
+   <a href="https://laws-lois.justice.gc.ca/fra/lois/f-11/">
     Loi sur la gestion des finances publiques
    </a>
    (LGFP) et qui sont de le cadre de Canada.ca doivent publier les produits suivants par le biais des « Nouvelles »  :

@@ -93,7 +93,7 @@ title: N'est plus prise en charge - Carrousels
   </li>
   <li>
    Veuillez consulter la
-   <a href="http://wet-boew.github.io/themes-dist/GCWeb/index-fr.html">
+   <a href="https://wet-boew.github.io/themes-dist/GCWeb/index-fr.html">
     page GitHub sur Canada.ca
    </a>
    pour obtenir des détails sur la taille des images.

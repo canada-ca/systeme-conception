@@ -48,7 +48,7 @@ title: "Avertissement superposé - Configuration de conception de Canada.ca"
    </li>
    <li>
     Utilisez seulement le
-    <a href="http://wet-boew.github.io/wet-boew/demos/overlay/overlay-fr.html">
+    <a href="https://wet-boew.github.io/wet-boew/demos/overlay/overlay-fr.html">
      contenu superposé centré (Lightbox) de la
      <abbr title="Boîte à outils de l’expérience Web">
       BOEW

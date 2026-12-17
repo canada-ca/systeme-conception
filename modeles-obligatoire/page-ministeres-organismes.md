@@ -31,8 +31,8 @@ title: "Page des ministères et organismes - Modèle obligatoire de Canada.ca"
   <p>Le modèle de page des ministères et organismes doit être mis en œuvre une seule fois dans Canada.ca.</p>
   <p>Les institutions suivantes peuvent être énumérées dans la page des ministères et organismes. Celles&nbsp;:</p>
   <ul>
-    <li>indiquées dans la <a href="http://laws-lois.justice.gc.ca/fra/lois/F-11/"> Loi sur la gestion des finances publiques</a> (LGFP), liées à leur profil institutionnel respectif;</li>
-    <li>non indiquées dans la LGFP, mais mentionnées dans le <a href="http://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-fra.asp"> Registre des titres d’usage</a> , liées à leur profil organisationnel respectif;</li>
+    <li>indiquées dans la <a href="https://laws-lois.justice.gc.ca/fra/lois/F-11/"> Loi sur la gestion des finances publiques</a> (LGFP), liées à leur profil institutionnel respectif;</li>
+    <li>non indiquées dans la LGFP, mais mentionnées dans le <a href="https://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-fra.asp"> Registre des titres d’usage</a> , liées à leur profil organisationnel respectif;</li>
     <li>indiquées dans la LGFP, non sujettes à Canada.ca, liées à leur site web respectif;</li>
     <li>considérées comme des unités à profil élevé, liées à leur profil organisationnel respectif. Emploi et Développement social Canada (EDSC) et le Bureau du Conseil privé se consulteront pour déterminer si l’institution peut être incluse.</li>
   </ul>

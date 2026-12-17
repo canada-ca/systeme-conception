@@ -289,7 +289,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé afin d’atteindre un auditoire ayant un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -547,7 +547,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé afin d’atteindre un auditoire ayant un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -765,7 +765,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé afin d’atteindre un auditoire ayant un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -1093,7 +1093,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé afin d’atteindre un auditoire ayant un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -1219,7 +1219,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Consultez la
-            <a href="http://wet-boew.github.io/themes-dist/GCWeb/index-fr.html">
+            <a href="https://wet-boew.github.io/themes-dist/GCWeb/index-fr.html">
              page GitHub sur Canada.ca
             </a>
             pour obtenir des détails sur la taille des images.

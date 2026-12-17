@@ -97,7 +97,7 @@ titleH1: "Pages de description de programme - Modèle de Canada.ca"
                 <summary class="wb-toggle" data-toggle='{"print":"on"}'> <strong> Contenu </strong> </summary>
                 <ul>
                   <li> Elle ne doit pas comprendre plus de 100 mots. </li>
-                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="http://www.scolarius.com/"> Scolarius </a> ). </li>
+                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="https://www.scolarius.com/"> Scolarius </a> ). </li>
                 </ul>
               </details>
             </li>
@@ -121,7 +121,7 @@ titleH1: "Pages de description de programme - Modèle de Canada.ca"
                 <ul>
                   <li> Elle fournit des détails pertinents au sujet du programme. </li>
                   <li> L’information doit être rédigée en 400 mots au maximum. </li>
-                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="http://www.scolarius.com/"> Scolarius </a> ). </li>
+                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="https://www.scolarius.com/"> Scolarius </a> ). </li>
                 </ul>
               </details>
             </li>
