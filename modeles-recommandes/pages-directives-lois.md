@@ -265,7 +265,7 @@ titleH1: "Pages de directives sur les lois"
                 <ul>
                   <li> Elle offre un aperçu en langage clair de la directive. </li>
                   <li> Le texte doit être court et concis. </li>
-                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="http://www.scolarius.com/"> Scolarius </a> ). </li>
+                  <li> Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="https://www.scolarius.com/"> Scolarius </a> ). </li>
                 </ul>
               </details>
             </li>
