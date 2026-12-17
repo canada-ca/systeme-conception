@@ -2,20 +2,19 @@
 altLangPage: https://design.canada.ca/continuous-improvement/research.html
 date: null
 dateModified: '2021-07-25'
-description: null
+description: "Comment faire de la recherche et du prototypage pour améliorer le contenu de Canada.ca, de la phase exploratoire à l’étude comparative."
 section-title: "Amélioration continue du contenu Web"
 title: Recherche et prototypage
 ---
 
 ## Sur cette page
 
-* [Processus](#Processus)
+* [Processus](#processus)
 * [Initiation](#initiation)
 * [Phase exploratoire](#phase-exploratoire)
-* [Étude de référence](#etude-de-reference)
-* [Prototypage d'idées pour améliorer le succès](#prototypage-d-idees-pour-ameliorer-le-succes)
-* [Étude comparative](#etude-comparative)
-* [Ressources et gabarits](#ressources-et-gabarits)
+* [Étude de référence](#étude-de-référence)
+* [Prototypage d'idées pour améliorer le succès](#prototypage-didées-pour-améliorer-le-succès)
+* [Étude comparative](#étude-comparative)
 
 ## Processus
 
@@ -62,7 +61,7 @@ L'objectif de la phase exploratoire est de mener des recherches sur les utilisat
 
 <blockquote>
   <p>Poser vos propres questions et savoir comment trouver les réponses est un aspect essentiel du métier de concepteur.</p>
-  <p class="small">Source: Erika Hall, Just Enough Research</p>
+  <p class="small">Source&nbsp;: Erika Hall, Just Enough Research</p>
 </blockquote>
 
 Pour créer des questions de recherche, vous devez comprendre les lacunes et les faiblesses de la situation actuelle. Utilisez toutes ou certaines de ces méthodes pour analyser votre situation actuelle.
@@ -231,7 +230,7 @@ La personne qui recrute les participants et mène la recherche est responsable d
   </cite>
   fournit des directives sur la façon de mettre en œuvre des pratiques efficaces en matière de protection de la vie privée, notamment sur la collecte données et la communication aux participants de la façon dont leurs renseignements seront utilisés.</p>
   <ul>
-    <li>Section 6&nbsp;: Exigenges</li>
+    <li>Section 6&nbsp;: Exigences</li>
     <li>Section 6.2.9&nbsp;: Avis de confidentialité</li>
   </ul>
   <p>Lorsque nous utilisons des outils de test de convivialité sans modérateur, nous incluons une question de sélection qui indique aux participants comment nous pouvons utiliser les enregistrements. À ce stade, les participants ont la possibilité de se retirer</p>
