@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/recommended-templates/transparency.html
 date: null
 dateModified: '2020-01-24'
-description: null
+description: "Modèle recommandé des pages de transparence et de rapports sur l’organisation, où les institutions divulguent de façon proactive leurs renseignements."
 title: "Transparence et rapports sur l'organisation - Modèle recommandé de Canada.ca"
 ---
 
@@ -55,11 +55,6 @@ title: "Transparence et rapports sur l'organisation - Modèle recommandé de Can
   <li>
    <a href="#changements">
     Derniers changements
-   </a>
-  </li>
-  <li>
-   <a href="#discussion">
-    Discussion
    </a>
   </li>
  </ul>
