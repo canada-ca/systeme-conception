@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/custom-list.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Comment demander une liste de tâches personnalisée pour obtenir des données supplémentaires et ciblées dans le Sondage sur la réussite des tâches du GC."
 title: Demander une liste de tâches personnalisée pour le Sondage sur la réussite des tâches du GC
 ---
 
@@ -40,11 +40,11 @@ Une liste de tâches personnalisée offre la possibilité de créer du Branching
 
 1. **Remplissez le modèle de la liste des tâches personnalisées**
     * [Télécharger le modèle Excel de liste de tâches personnalisée (interne uniquement)](https://www.gcpedia.gc.ca/gcwiki/images/8/8f/Custom-Task-List-Template.xlsx)
-    * [Lisez les conseils pour remplir le modèle de liste de tâches personnalisée.](#conseils)
+    * [Lisez les conseils pour remplir le modèle de liste de tâches personnalisée.](#conseils-pour-remplir-le-modèle-de-liste-de-tâches-personnalisée)
 
-2.  **Submit a request through the Principal Publisher Service Desk and attach the completed template**
+2.  **Soumettez une demande au Bureau de service de l’Éditeur principal et joignez le modèle rempli**
 
-    [Soumettez une demande au le Bureau de service de l’Éditeur principal et joignez le modèle terminé](http://requestform.portal.gc.ca/billets.html)
+    [Soumettez une demande au Bureau de service de l’Éditeur principal](http://requestform.portal.gc.ca/billets.html)
 
     Sélectionnez les options suivantes lors de la soumission de votre demande&nbsp;:
 
