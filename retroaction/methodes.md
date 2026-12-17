@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/feedback/analyze-feedback.html
 date: null
 dateModified: 2026-10-09
-description: null
+description: "Méthodes pour analyser les commentaires de Rétroaction GC : qui devrait les analyser, combien en faut-il et comment les étiqueter."
 title: Méthodes d’analyse de la rétroaction
 ---
 
@@ -104,7 +104,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 
   <h3>Exemple d’étiquettes utilisées pour la rétroaction sur les pages consacrées aux vaccins</h3>
   <table class="provisional gc-table table table-striped" id="myTable1">
-    <caption class="wb-inv">Example feedback tagging model </caption>
+    <caption class="wb-inv">Exemple de modèle d’étiquetage de la rétroaction </caption>
     <thead>
     <tr>
       <th scope="col">Étiquette</th>
@@ -156,8 +156,8 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
   <p>Demandez à d’autres personnes de revoir vos choix d’étiquettes pour s’assurer qu’elles sont claires pour les autres personnes. Cela est particulièrement important si plus d’une personne aide à analyser la rétroaction. En convenant d’un ensemble commun d’étiquettes au début (et lors de l’ajustement des étiquettes), on évite que la rétroaction soit mal étiquetée d’une personne à une autre.</p>
 
   <h3>Exemple d’étiquettes utilisées pour la rétroaction sur les pages consacrées aux vaccins</h3>
-  <table class="provisional gc-table table table-striped" id="myTable1">
-    <caption class="wb-inv">Example feedback tagging model</caption>
+  <table class="provisional gc-table table table-striped" id="myTable2">
+    <caption class="wb-inv">Exemple de modèle d’étiquetage de la rétroaction</caption>
     <thead>
       <tr>
         <th scope="col">Étiquette</th>
