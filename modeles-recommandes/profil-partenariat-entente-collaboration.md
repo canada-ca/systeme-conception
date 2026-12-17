@@ -38,7 +38,7 @@ titleH1: "Profil de partenariat ou d’entente de collaboration - Modèle de Can
     <h2 id="utilisation">Quand utiliser ce modèle</h2>
     <p>Utilisez le modèle de page de profil de partenariat ou d’entente de collaboration dans les conditions suivantes&nbsp;:</p>
     <ul>
-      <li>au moins un des partenaires dans le partenariat ou l’entente de collaboration se trouve dans la <a href="http://laws-lois.justice.gc.ca/fra/lois/f-11/">Liste des organisations du gouvernement du Canada sous la Loi sur la gestion des finances publiques (LGFP)</a>, ou dans le <a href="https://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-fra.asp">Registre des titres d’usage</a>;</li>
+      <li>au moins un des partenaires dans le partenariat ou l’entente de collaboration se trouve dans la <a href="https://laws-lois.justice.gc.ca/fra/lois/f-11/">Liste des organisations du gouvernement du Canada sous la Loi sur la gestion des finances publiques (LGFP)</a>, ou dans le <a href="https://www.tbs-sct.gc.ca/hgw-cgf/oversight-surveillance/communications/fip-pcim/reg-fra.asp">Registre des titres d’usage</a>;</li>
       <li>au moins un autre partenaire qui participe à l’entente ne fait pas partie du gouvernement du Canada.</li>
     </ul>
     <p>Consultez la <a href="/specifications/utilisation-concept-canadaca/liste-des-institutions.html">liste d'institutions de Canada.ca</a> pour confirmer le profil à mettre en oeuvre.</p>
@@ -93,7 +93,7 @@ titleH1: "Profil de partenariat ou d’entente de collaboration - Modèle de Can
                   <ul>
                     <li>Elle donne un aperçu en langage clair de la façon dont le partenariat ou l’entente de collaboration assure des services au public.</li>
                     <li>Le texte doit être court et concis.</li>
-                    <li>Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="http://www.scolarius.com/">Scolarius</a>).</li>
+                    <li>Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans <a href="https://www.scolarius.com/">Scolarius</a>).</li>
                   </ul>
                 </details>
               </li>
