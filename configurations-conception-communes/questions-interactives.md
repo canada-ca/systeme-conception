@@ -148,7 +148,7 @@ title: Questions interactives - Configuration de conception de Canada.ca
   </h2>
   <ul>
    <li>
-    <a href="http://wet-boew.github.io/themes-dist/GCWeb/demos/fieldflow/fieldflow-fr.html">
+    <a href="https://wet-boew.github.io/themes-dist/GCWeb/demos/fieldflow/fieldflow-fr.html">
      BOEW : Déroulement de champs
     </a>
    </li>
