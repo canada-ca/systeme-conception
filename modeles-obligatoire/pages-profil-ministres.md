@@ -33,9 +33,6 @@ title: Pages de profil des ministres
     <li>
       <a href="#derniers">Derniers changements</a>
     </li>
-    <li>
-      <a href="#discussion">Discussion</a>
-    </li>
   </ul>
 </section>
 
@@ -69,7 +66,7 @@ title: Pages de profil des ministres
 </section>
 
 <section>
-  <h2 id="#derniers">Derniers changements</h2>
+  <h2 id="derniers">Derniers changements</h2>
   <dl class="dl-horizontal">
     <dt>
       <time>2025-12-22</time>
