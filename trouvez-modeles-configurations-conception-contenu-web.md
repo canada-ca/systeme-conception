@@ -4571,7 +4571,7 @@ title: "Trouvez des modèles et les configurations de conception pour votre cont
       <div class="panel-body">
         <p>Lorsque vous concevez du contenu, mettez toujours l’accent sur la tâche que l’utilisateur tente d’accomplir.</p>
         <p>Gardez à l'esprit que la mesure du succès dépasse le simple respect des lignes directrices. Il est tout aussi important d'aider les utilisateurs à mener à bien leurs tâches.</p>
-        <p>Utilisez les modèles et les configuations qui aident les gens à accomplir la tâche, et n’hésitez pas à utiliser votre créativité.</p>
+        <p>Utilisez les modèles et les configurations qui aident les gens à accomplir la tâche, et n’hésitez pas à utiliser votre créativité.</p>
         <p>Contactez-nous à <a href="mailto:{{ site.emails.dto }}">{{ site.emails.dto }}</a> si vous voulez : </p>
         <ul>
           <li>nous donner de la rétroaction sur cet assistant </li>
