@@ -8,7 +8,7 @@ title: Ressources et soutien pour Sondage sur la réussite des tâches du GC
 
 ## Sur cette page
 
-* [Quand contacter le Bureau de l’expérience Canada.ca](#bureau-de-la-transformation-numérique)
+* [Quand contacter le Bureau de l’expérience Canada.ca](#bureau-de-lexpérience-canadaca)
 * [Quand contacter l’Éditeur principal](#éditeur-principal)
 
 Le Sondage est une collaboration entre Éditeur principal et le Bureau de l’expérience Canada.ca.

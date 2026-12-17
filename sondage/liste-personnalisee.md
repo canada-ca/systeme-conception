@@ -40,7 +40,7 @@ Une liste de tâches personnalisée offre la possibilité de créer du Branching
 
 1. **Remplissez le modèle de la liste des tâches personnalisées**
     * [Télécharger le modèle Excel de liste de tâches personnalisée (interne uniquement)](https://www.gcpedia.gc.ca/gcwiki/images/8/8f/Custom-Task-List-Template.xlsx)
-    * [Lisez les conseils pour remplir le modèle de liste de tâches personnalisée.](#conseils)
+    * [Lisez les conseils pour remplir le modèle de liste de tâches personnalisée.](#conseils-pour-remplir-le-modèle-de-liste-de-tâches-personnalisée)
 
 2.  **Submit a request through the Principal Publisher Service Desk and attach the completed template**
 
