@@ -19,8 +19,8 @@ title: "Conseils aux voyageurs et avertissements"
 <h2>Pourquoi ce travail est important</h2>
 <p>Les Canadiens voyagent beaucoup :</p>
 <ul>
-  <li>L'accès aux conseils et aux avertissements aux voyageurs est l'une des 10 principales demandes sur Canada.ca, avec plus de 11 millions de visites annuelles à la page d'accueil de cette section. <sup id="fn1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">Footnote: Travel advice and advisories</span>1</a></sup> </li>
-  <li>En 2017, les Canadiens ont effectué 42,1 millions de voyages d'une journée et avec une nuitée aux États-Unis et 12,8 millions de voyages à l'étranger; <sup id="fn2-rf"><a class="fn-lnk" href="#fn2"><span class="wb-inv">Footnote: Travel advice and advisories </span>2</a></sup></li>
+  <li>L'accès aux conseils et aux avertissements aux voyageurs est l'une des 10 principales demandes sur Canada.ca, avec plus de 11 millions de visites annuelles à la page d'accueil de cette section. <sup id="fn1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">Note de bas de page&nbsp;: Conseils aux voyageurs et avertissements</span>1</a></sup> </li>
+  <li>En 2017, les Canadiens ont effectué 42,1 millions de voyages d'une journée et avec une nuitée aux États-Unis et 12,8 millions de voyages à l'étranger; <sup id="fn2-rf"><a class="fn-lnk" href="#fn2"><span class="wb-inv">Note de bas de page&nbsp;: Conseils aux voyageurs et avertissements</span>2</a></sup></li>
   <li>En améliorant ce contenu, il est plus facile pour les Canadiens de trouver l'information dont ils ont besoin au sujet d'un voyage vers une destination donnée afin de pouvoir&nbsp;:
     <ul>
       <li>prendre des décisions éclairées</li>
@@ -69,7 +69,7 @@ title: "Conseils aux voyageurs et avertissements"
 <h2>Résumé de recherche</h2>
 <p><a href="https://conception.canada.ca/resumes-recherche/conseils-voyageurs-resume-recherche.html">Conseils aux voyageurs et avertissements</a></p>
 <aside class="wb-fnote" role="note">
-  <h2 class="wb-inv" id="fn-voyage">Notes de bas de page: Conseils aux voyageurs et avertissement</h2>
+  <h2 class="wb-inv" id="fn-voyage">Notes de bas de page&nbsp;: Conseils aux voyageurs et avertissement</h2>
   <dl>
     <dt>Note de bas de page 1</dt>
     <dd id="fn1">
@@ -79,7 +79,7 @@ title: "Conseils aux voyageurs et avertissements"
     <dt>Note de bas de page 2</dt>
     <dd id="fn2">
       <p><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-fra.htm">https://www150.statcan.gc.ca/n1/daily-quotidien/180220/dq180220c-fra.htm</a> </p>
-      <p class="fn-rtn"> <a href="#fn2-1-rf"> <span class="wb-inv">Retour à la <span>première</span> référence de la note de bas de page </span>2</a></p>
+      <p class="fn-rtn"> <a href="#fn2-rf"> <span class="wb-inv">Retour à la <span>première</span> référence de la note de bas de page </span>2</a></p>
     </dd>
   </dl>
 </aside>
