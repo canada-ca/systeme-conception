@@ -231,7 +231,7 @@ La personne qui recrute les participants et mène la recherche est responsable d
   </cite>
   fournit des directives sur la façon de mettre en œuvre des pratiques efficaces en matière de protection de la vie privée, notamment sur la collecte données et la communication aux participants de la façon dont leurs renseignements seront utilisés.</p>
   <ul>
-    <li>Section 6&nbsp;: Exigenges</li>
+    <li>Section 6&nbsp;: Exigences</li>
     <li>Section 6.2.9&nbsp;: Avis de confidentialité</li>
   </ul>
   <p>Lorsque nous utilisons des outils de test de convivialité sans modérateur, nous incluons une question de sélection qui indique aux participants comment nous pouvons utiliser les enregistrements. À ce stade, les participants ont la possibilité de se retirer</p>

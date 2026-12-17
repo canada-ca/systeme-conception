@@ -914,7 +914,7 @@ title: "Cases à cocher et boutons radio"
      <code>
       form-inline
      </code>
-     à l'élément qui contient l'ensemble des cases à coher ou des boutons radio. Aussi ajouter la classe
+     à l'élément qui contient l'ensemble des cases à cocher ou des boutons radio. Aussi ajouter la classe
      <code>
       label-inline
      </code>

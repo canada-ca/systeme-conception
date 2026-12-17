@@ -133,7 +133,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 	<p>Documentez votre choix d’étiquettes avec des exemples. Cela est particulièrement utile si plus d’une personne partage la responsabilité d’examiner la rétroaction.</p>
 	<p>Demandez à d’autres personnes de revoir vos choix d’étiquettes pour s’assurer qu’elles sont claires pour les autres personnes. Cela est particulièrement important si plus d’une personne aide à analyser la rétroaction. En convenant d’un ensemble commun d’étiquettes au début (et lors de l’ajustement des étiquettes), on évite que la rétroaction soit mal étiquetée d’une personne à une autre.</p>
     <a class="btn btn-primary" href="images/modele-etiquetage.xlsx">
-        <span class="fa fa-download" aria-hidden="true"></span> Télécharger un modèle de stratégie de étiquetage (Excel, 61Ko)
+        <span class="fa fa-download" aria-hidden="true"></span> Télécharger un modèle de stratégie d’étiquetage (Excel, 61Ko)
     </a>
 </details>
 
@@ -154,11 +154,11 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 
 Pour les petits ensembles de données, tout logiciel de chiffrier devrait faire l’affaire (Excel, Google Sheets, etc.).
 
-Pour les ensembles de données plus volumineux, il est utile d’utiliser un outil qui offre des fonctionnalités plus avancées pour trier, filtrer et marquer. Si vous avez un spécialiste en science des données, il se peut qu’il on un outil préfèré.
+Pour les ensembles de données plus volumineux, il est utile d’utiliser un outil qui offre des fonctionnalités plus avancées pour trier, filtrer et marquer. Si vous avez un spécialiste en science des données, il se peut qu’il ait un outil préféré.
 
 ### Modèles
 
-* [Télécharger un modèle de stratégie de étiquetage (Excel, 61Ko)](images/modele-etiquetage.xlsx) (Excel, 61Ko)
+* [Télécharger un modèle de stratégie d’étiquetage (Excel, 61Ko)](images/modele-etiquetage.xlsx) (Excel, 61Ko)
 * [Téléchargez un modèle pour analyser les commentaires des pages et les commentaires du Sondage sur la réussite des tâches du GC](https://docs.google.com/spreadsheets/d/1ANmW8Nlyjff6DMHXJvFkMiBsNOfZzfibbrHuQ47uq64/edit?usp=sharing) (Google Sheets)
 
 ## Inclure d’autres sources de données complémentaires

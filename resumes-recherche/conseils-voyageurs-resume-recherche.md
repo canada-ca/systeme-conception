@@ -107,7 +107,7 @@ title: "Conseils aux voyageurs et avertissements"
             <td>58&nbsp;%</td>
           </tr>
           <tr>
-            <td>Costa Rica + fièvre jaunce</td>
+            <td>Costa Rica + fièvre jaune</td>
             <td>41&nbsp;%</td>
             <td>71&nbsp;%</td>
           </tr>

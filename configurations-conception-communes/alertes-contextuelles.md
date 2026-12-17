@@ -54,7 +54,7 @@ title: Alertes contextuelles
    </li>
    <li>
     <a href="#recherche">
-     Recerche et blogue
+     Recherche et blogue
     </a>
    </li>
    <li>

@@ -15,7 +15,7 @@ title: "Pages d'événements promotionnels - Modèle de Canada.ca"
 <p>Les événements qui se déroulent dans un contexte de service ne devraient pas utiliser ce modèle.</p>
 <p>Une page d’événement promotionnel :</p>
 <ul>
-  <li>fournit des renseignements essentiels au sujet de la date, de l’heure et de l’endroit d’un un événement officiel organisé par le gouvernement;</li>
+  <li>fournit des renseignements essentiels au sujet de la date, de l’heure et de l’endroit d’un événement officiel organisé par le gouvernement;</li>
   <li>s’adresse à des auditoires autres que des journalistes (c’est-à-dire qu’elle n’est pas utilisée à la place d’un avis aux médias);</li>
   <li>porte sur des sujets d’intérêt national;</li>
   <li>est visuellement intégrée à l’en-tête/au pied de page par défaut de Canada.ca et est directement liée à la navigation générale sur Canada.ca;</li>

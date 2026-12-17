@@ -116,7 +116,7 @@ breadcrumbs: [{
         <li>Être facile à taper et à communiquer.</li>
         <li>Comprendre une seule section de chemin (une seule barre oblique).</li>
         <li>Masquer l’extension de fichier pour les pages HTML (par exemple, «&nbsp;canada.ca/passeport&nbsp;», «&nbsp;canada.ca/meteo&nbsp;»). </li>
-        <li>Respecter les directives de la sectione <a href="#du3a">Comment écrire une adresse URL</a>.</li>
+        <li>Respecter les directives de la section <a href="#du3a">Comment écrire une adresse URL</a>.</li>
     </ul>
 <p>Si l’adresse URL doit être lue à voix haute (par exemple, dans des publicités à la radio ou à la télévision), vous pouvez créer une URL personnalisée supplémentaire sans traits d’union. La lecture à voix haute s’en trouvera facilitée.</p>
 <p>Exemple — Publicité à la télévision&nbsp;:</p>

@@ -119,7 +119,7 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 	<figcaption><details>
 			<summary>À ne pas faire&nbsp;: La date critique était manquante et les verbes sont au présent, il a donc semblé que les règles étaient déjà en vigueur (publiées le 15 février, les règles n’ont pas changé avant le 28 février)</summary>
 			<p>Exemple de texte d'alerte trop vague qui a provoqué un malentendu en utilisant le mauvais temps de verbe&nbsp;:</p>
-    <p><b>Adjustements des mesures frontalières</b></p>
+    <p><b>Ajustements des mesures frontalières</b></p>
     <p>Le gouvernement du Canada allège les mesures frontalières dans le cadre de la transition de la réponse à la pandémie</p>
     <p>Communiqué de presse</p>
 		</details></figcaption>
