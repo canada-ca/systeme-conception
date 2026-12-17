@@ -93,12 +93,12 @@ title: "Optimisation des prêts et des bourses aux étudiants"
             <td>Mise à jour des renseignements bancaires</td>
             <td  >15&nbsp;%</td>
             <td>82&nbsp;%</td>
+          </tr>
           <tr>
             <td>Rembourser les prêts étudiants</td>
             <td  >57&nbsp;%</td>
             <td>100&nbsp;%</td>
           </tr>
-            </tr>
             <tr>
             <td>Aide au remboursement</td>
             <td  >86&nbsp;%</td>
