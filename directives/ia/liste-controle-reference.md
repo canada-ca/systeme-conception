@@ -40,6 +40,6 @@ title: Liste de contrôle de référence pour les applications d'aide à l'IA
     </ul>
   </div>
   <output class="alert alert-success hidden mrgn-tp-lg" role="status" aria-live="polite">
-    <p>Vous avez examiné toutes les exigences.</p>
+    <span>Vous avez examiné toutes les exigences.</span>
   </output>
 </form>

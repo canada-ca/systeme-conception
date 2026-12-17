@@ -23,4 +23,4 @@ breadcrumbs: [{
 <ul>
     <li><a href="rapport-etape.html">Rapports d’étape sur l’accessibilité 2024 pour [Nom de l’institution]</a></li>
     <li><a href="rapport-etape.html">Rapports d’étape sur l’accessibilité 2023 pour [Nom de l’institution]</a></li>
-<ul>
+</ul>

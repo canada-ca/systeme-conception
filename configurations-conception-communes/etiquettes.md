@@ -82,6 +82,7 @@ title: "\xC9tiquettes"
  </h2>
  <p>
   Utilisez des étiquettes dans les cas suivants :
+ </p>
   <ul>
    <li>
     Signaler qu'un item appartient à une catégorie (par exemple, pour montrer que certains programmes sont ouverts, que d'autres sont fermés, et que d'autres seront bientôt disponibles).
@@ -96,7 +97,6 @@ title: "\xC9tiquettes"
   <p>
    Dans votre conception, assurez-vous que l'étiquette soit très proche de l'item auquel elle s'applique.
   </p>
- </p>
 </section>
 
 <section>

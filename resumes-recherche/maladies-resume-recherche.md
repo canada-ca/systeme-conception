@@ -7,7 +7,7 @@ language: fr
 title: "Maladies et vaccination"
 ---
 <p class="post-meta">
-  <time itemprop="datePublished" datetime="2018-05-10">10 mai 2018</time>
+  <time datetime="2018-05-10">10 mai 2018</time>
 </p>
 
 <p>Le projet d'optimisation du contenu sur les maladies et la vaccination a débuté à l'automne 2017. Le but était de permettre aux Canadiens de faire des choix éclairés au sujet de la vaccination. Des concepteurs et des chercheurs du Bureau de la transformation numérique du Secrétariat du Conseil du Trésor du Canada ont uni leurs efforts avec Santé Canada et l'Agence de la santé publique du Canada. Ensemble, ils ont constitué une équipe multidisciplinaire qui réunissait des spécialistes des communications sur le Web, des programmes liés aux maladies et à la vaccination, et du marketing stratégique. L'objectif de la Stratégie nationale d'immunisation est de s'assurer que les Canadiens disposent de l'information et des outils nécessaires pour prendre des décisions fondées sur des preuves concernant la vaccination. Il était crucial d'harmoniser le projet avec cet objectif.</p>
