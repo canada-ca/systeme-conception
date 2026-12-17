@@ -294,7 +294,7 @@ breadcrumbs: [{
 </section>
 <section id="m4">
     <h2>Ajout de &lt;keywords&gt; pour la recherche sur le site Canada.ca</h2>
-    <p>Le moteur de recherche de Canada.ca utilise un troisième élément de métadonnées&nbsp:; &lt;keywords&gt;. Cet élément n’est pas utilisé par Google ou les autres moteurs de recherche. Il ressemble à ceci&nbsp;:</p>
+    <p>Le moteur de recherche de Canada.ca utilise un troisième élément de métadonnées&nbsp;: &lt;keywords&gt;. Cet élément n’est pas utilisé par Google ou les autres moteurs de recherche. Il ressemble à ceci&nbsp;:</p>
     <div class="row">
         <div class="col-md-8">
             <pre><code>

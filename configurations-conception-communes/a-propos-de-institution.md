@@ -77,7 +77,7 @@ title: À propos de l’institution
         </li>
       </ul>
     </li>
-    <li>Liste des liens&nbsp;:</li>
+    <li>Liste des liens&nbsp;:
     <ul>
       <li>Utilisez les styles standards de Canada.ca&nbsp;:
         <ul>
@@ -87,6 +87,7 @@ title: À propos de l’institution
       </li>
       <li>Hauteur de la ligne du lien&nbsp;: 1,65 em</li>
     </ul>
+    </li>
     <li>La liste des liens apparaît de la façon suivante&nbsp;:
       <ul>
         <li>Deux colonnes sur les grands écrans</li>
