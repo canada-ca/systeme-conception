@@ -19,7 +19,7 @@ En décembre 2020, lorsque Santé Canada a approuvé le premier vaccin contre la
 
 ## Problème à régler
 
-Entre le 11 et le 14 décembre 2020, 60 % (87/144) de la rétroaction sur la page [Ce que vous devez savoir de Pfizer-BioNTech concernait les ingrédients et les allergies](https://www.canada.ca/en/health-canada/services/drugs-health-products/covid19-industry/drugs-vaccines-treatments/vaccines/pfizer-biontech.html).
+Entre le 11 et le 14 décembre 2020, 60 % (87/144) de la rétroaction sur la page [Ce que vous devez savoir de Pfizer-BioNTech concernait les ingrédients et les allergies](https://www.canada.ca/fr/sante-canada/services/medicaments-produits-sante/covid19-industrie/medicaments-vaccins-traitements/vaccins/pfizer-biontech.html).
 
 > «&nbsp;Je voulais connaître la liste d’ingrédients, car j’ai une allergie et je veux me faire vacciner à cet effet.&nbsp;»
 
