@@ -218,18 +218,4 @@ title: "Procédure de contribution"
 
 
 
-<div class="row pagedetails">
- <div class="datemod col-xs-12 mrgn-tp-lg">
-  <dl id="wb-dtmd">
-   <dt>
-    Date de modification :
-   </dt>
-   <dd>
-    <time property="dateModified">
-     2020-11-23
-    </time>
-   </dd>
-  </dl>
- </div>
-</div>
 

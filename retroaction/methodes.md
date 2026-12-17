@@ -104,7 +104,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 
   <h3>Exemple d’étiquettes utilisées pour la rétroaction sur les pages consacrées aux vaccins</h3>
   <table class="provisional gc-table table table-striped" id="myTable1">
-    <caption class="wb-inv">Example feedback tagging model </caption>
+    <caption class="wb-inv">Exemple de modèle d’étiquetage de la rétroaction </caption>
     <thead>
     <tr>
       <th scope="col">Étiquette</th>
@@ -157,7 +157,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 
   <h3>Exemple d’étiquettes utilisées pour la rétroaction sur les pages consacrées aux vaccins</h3>
   <table class="provisional gc-table table table-striped" id="myTable2">
-    <caption class="wb-inv">Example feedback tagging model</caption>
+    <caption class="wb-inv">Exemple de modèle d’étiquetage de la rétroaction</caption>
     <thead>
       <tr>
         <th scope="col">Étiquette</th>

@@ -19,8 +19,8 @@ title: "Conseils aux voyageurs et avertissements"
 <h2>Pourquoi ce travail est important</h2>
 <p>Les Canadiens voyagent beaucoup :</p>
 <ul>
-  <li>L'accès aux conseils et aux avertissements aux voyageurs est l'une des 10 principales demandes sur Canada.ca, avec plus de 11 millions de visites annuelles à la page d'accueil de cette section. <sup id="fn1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">Footnote: Travel advice and advisories</span>1</a></sup> </li>
-  <li>En 2017, les Canadiens ont effectué 42,1 millions de voyages d'une journée et avec une nuitée aux États-Unis et 12,8 millions de voyages à l'étranger; <sup id="fn2-rf"><a class="fn-lnk" href="#fn2"><span class="wb-inv">Footnote: Travel advice and advisories </span>2</a></sup></li>
+  <li>L'accès aux conseils et aux avertissements aux voyageurs est l'une des 10 principales demandes sur Canada.ca, avec plus de 11 millions de visites annuelles à la page d'accueil de cette section. <sup id="fn1-rf"><a class="fn-lnk" href="#fn1"><span class="wb-inv">Note de bas de page&nbsp;: Conseils aux voyageurs et avertissements</span>1</a></sup> </li>
+  <li>En 2017, les Canadiens ont effectué 42,1 millions de voyages d'une journée et avec une nuitée aux États-Unis et 12,8 millions de voyages à l'étranger; <sup id="fn2-rf"><a class="fn-lnk" href="#fn2"><span class="wb-inv">Note de bas de page&nbsp;: Conseils aux voyageurs et avertissements</span>2</a></sup></li>
   <li>En améliorant ce contenu, il est plus facile pour les Canadiens de trouver l'information dont ils ont besoin au sujet d'un voyage vers une destination donnée afin de pouvoir&nbsp;:
     <ul>
       <li>prendre des décisions éclairées</li>
