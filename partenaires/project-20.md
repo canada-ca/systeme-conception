@@ -52,4 +52,4 @@ title: "Documents de voyage"
   <li>Déterminer ce dont j'ai besoin pour transiter par un aéroport canadien en provenance de la Chine.</li>
 </ul>
 <h2>Résumé de recherche</h2>
-<p><a href="https://blogue.canada.ca/2018/03/29/visiter-le-canada-optimisation.html">Documents de voyage</a></p>
+<p><a href="https://blogue.canada.ca/2018/03/29/Visiter-le-Canada-Optimisation.html">Documents de voyage</a></p>
