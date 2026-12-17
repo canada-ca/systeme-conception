@@ -1,7 +1,7 @@
 ---
 altLangPage: "https://design.canada.ca/specifications/latest-changes.html"
 date: 2020-10-30
-dateModified: 2026-12-07
+dateModified: 2026-12-15
 description: "Derniers changements apportés à la conception de Canada.ca."
 title: "Derniers changements apportés à la conception de Canada.ca"
 ---
@@ -11,6 +11,10 @@ title: "Derniers changements apportés à la conception de Canada.ca"
 </div>
 <div id="expand-collapse">
   <details open="open">
+    <summary><time datetime="2026-12-15">15 décembre 2026</time></summary>
+    <p>Mise à jour des lignes directrices sur les sous-domaines afin de clarifier les renseignements existants et d’ajouter des directives sur les <a href="{{ '/specifications/elements-obligatoires/domaines-url.html#du2c' | absolute_url }}">noms binomiaux bilingues</a>.</p>
+  </details>
+  <details>
     <summary><time datetime="2026-12-07">7 décembre 2026</time></summary>
     <p>Nous avons ajouté la sous-section <a href="{{ '/guide-redaction/#wp7-5' | absolute_url }}">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a> pour clarifier comment et quand ouvrir un lien dans une nouvelle fenêtre.</p>
     <p>Nous avons également ajouté la sous-section <a href="{{ '/guide-redaction/#wp4-6' | absolute_url }}">Température</a> à la section 4.6 Nombres pour fournir des conseils sur la façon d’écrire les températures en degrés Celsius et Fahrenheit.</p>
