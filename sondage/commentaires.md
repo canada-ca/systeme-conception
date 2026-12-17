@@ -132,7 +132,7 @@ Dans le cas d’un petit ensemble de données, un petit nombre d’étiquettes p
 	<summary>Documenter et tester votre stratégie d’étiquetage</summary>
 	<p>Documentez votre choix d’étiquettes avec des exemples. Cela est particulièrement utile si plus d’une personne partage la responsabilité d’examiner la rétroaction.</p>
 	<p>Demandez à d’autres personnes de revoir vos choix d’étiquettes pour s’assurer qu’elles sont claires pour les autres personnes. Cela est particulièrement important si plus d’une personne aide à analyser la rétroaction. En convenant d’un ensemble commun d’étiquettes au début (et lors de l’ajustement des étiquettes), on évite que la rétroaction soit mal étiquetée d’une personne à une autre.</p>
-    <a class="btn btn-primary" href="images/modele-etiquetage.xlsx" role="button">
+    <a class="btn btn-primary" href="images/modele-etiquetage.xlsx">
         <span class="fa fa-download" aria-hidden="true"></span> Télécharger un modèle de stratégie de étiquetage (Excel, 61Ko)
     </a>
 </details>
