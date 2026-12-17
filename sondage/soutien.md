@@ -2,13 +2,13 @@
 altLangPage: https://design.canada.ca/survey/support.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Quand communiquer avec le Bureau de l’expérience Canada.ca ou l’Éditeur principal pour obtenir de l’aide sur le Sondage sur la réussite des tâches du GC."
 title: Ressources et soutien pour Sondage sur la réussite des tâches du GC
 ---
 
 ## Sur cette page
 
-* [Quand contacter le Bureau de l’expérience Canada.ca](#bureau-de-la-transformation-numérique)
+* [Quand contacter le Bureau de l’expérience Canada.ca](#bureau-de-lexpérience-canadaca)
 * [Quand contacter l’Éditeur principal](#éditeur-principal)
 
 Le Sondage est une collaboration entre Éditeur principal et le Bureau de l’expérience Canada.ca.
@@ -22,7 +22,7 @@ Contactez le Bureau de l’expérience Canada.ca pour les questions relatives à
 * comment rédiger des tâches
 * prendre des mesures et mettre en œuvre des modifications
 
-Email: [{{ site.emails.dto }}](mailto:{{ site.emails.dto }})
+Courriel&nbsp;: [{{ site.emails.dto }}](mailto:{{ site.emails.dto }})
 
 ## Éditeur principal
 
