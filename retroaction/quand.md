@@ -18,8 +18,8 @@ title: Quand utiliser Rétroaction GC
 
 ## Sur cette page
 
-* [Quand utiliser Rétroaction GC](#quand-utiliser-loutil-de-rétroaction-sur-la-page)
-* [Cas d’utilisation de Rétroaction GC](#cas-dutilisation-de-loutil-de-rétroaction-sur-la-page)
+* [Quand utiliser Rétroaction GC](#quand-utiliser-rétroaction-gc)
+* [Cas d’utilisation de Rétroaction GC](#cas-dutilisation-de-rétroaction-gc)
 * [Attentes et engagement](#attentes-et-engagement)
 * [Comment ne pas utiliser l’outil de rétroaction](#comment-ne-pas-utiliser-loutil-de-rétroaction)
 
