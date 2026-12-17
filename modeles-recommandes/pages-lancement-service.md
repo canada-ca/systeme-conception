@@ -279,7 +279,7 @@ title: "N’est plus pris en charge : Pages de lancement d\u2019un service - Mod
                                     <li>Le texte doit être court et concis.</li>
                                     <li>
                                         Le contenu doit être rédigé pour un niveau de scolarité secondaire (pointage de
-                                        100 et moins dans <a href="http://www.scolarius.com/">Scolarius</a> ).
+                                        100 et moins dans <a href="https://www.scolarius.com/">Scolarius</a> ).
                                     </li>
                                 </ul>
                             </details>
@@ -364,7 +364,7 @@ title: "N’est plus pris en charge : Pages de lancement d\u2019un service - Mod
                                     </li>
                                     <li>
                                         Le contenu doit être rédigé pour un niveau de scolarité secondaire (pointage de
-                                        100 et moins dans <a href="http://www.scolarius.com/">Scolarius</a> ).
+                                        100 et moins dans <a href="https://www.scolarius.com/">Scolarius</a> ).
                                     </li>
                                     <li>Le texte doit être court et concis.</li>
                                 </ul>
@@ -408,7 +408,7 @@ title: "N’est plus pris en charge : Pages de lancement d\u2019un service - Mod
                                     </li>
                                     <li>
                                         Le contenu doit être rédigé pour un niveau de scolarité secondaire (pointage de
-                                        100 et moins dans <a href="http://www.scolarius.com/">Scolarius</a> ).
+                                        100 et moins dans <a href="https://www.scolarius.com/">Scolarius</a> ).
                                     </li>
                                 </ul>
                             </details>
@@ -506,7 +506,7 @@ title: "N’est plus pris en charge : Pages de lancement d\u2019un service - Mod
                                     </li>
                                     <li>
                                         Le contenu doit être rédigé pour un niveau de scolarité secondaire (pointage de
-                                        100 et moins dans <a href="http://www.scolarius.com/">Scolarius</a> ).
+                                        100 et moins dans <a href="https://www.scolarius.com/">Scolarius</a> ).
                                     </li>
                                 </ul>
                             </details>
