@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/recommended-templates/laws-regulations-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Modèle des pages des lois et des règlements, qui aident les gens à trouver et à filtrer les lois et règlements du gouvernement du Canada."
 title: "Pages des lois et des règlements - Modèle de Canada.ca"
 ---
 
@@ -255,7 +255,7 @@ title: "Pages des lois et des règlements - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
@@ -733,7 +733,7 @@ title: "Pages des lois et des règlements - Modèle de Canada.ca"
            </li>
            <li>
             Le contenu est rédigé pour un niveau de scolarité secondaire (pointage de 100 et moins dans
-            <a href="http://www.scolarius.com/">
+            <a href="https://www.scolarius.com/">
              Scolarius
             </a>
             ).
