@@ -64,7 +64,7 @@ N’oubliez pas que, malgré le caviardage, il est toujours possible que certain
 
 Pour vous assurer que votre technologie d’IA générative est responsable, digne de confiance et qu’elle protège la vie privée, consultez le site&nbsp;:
 
-- [Guide du Secrétariat du Conseil du Trésor sur l’utilisation de l’intelligence artificielle générative, autres lignes](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/guide-utilisation-intelligence-artificielle-generative.html)
+- [Guide du Secrétariat du Conseil du Trésor sur l’utilisation de l’intelligence artificielle générative, autres lignes](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/ia-generative/guide-utilisation-intelligence-artificielle-generative.html)
 - [Principes du Commissariat à la protection de la vie privée pour des technologies d’IA générative responsables, dignes de confiance et respectueuses de la vie privée](https://www.priv.gc.ca/fr/sujets-lies-a-la-protection-de-la-vie-privee/technologie/intelligence-artificielle/gd_principes_ia/).
 
 Vous pouvez également communiquer avec le bureau de l’accès à l’information et protection des renseignements personnels de votre ministère pour obtenir davantage d’information sur vos responsabilités en matière de protection des renseignements personnels.
