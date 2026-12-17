@@ -52,7 +52,7 @@ Une conception d'interaction vocale bien conçue semble être un rêve de conviv
 
 Pour ce projet, nous avons utilisé un outil de Google appelé DialogFlow™. La terminologie que nous utilisons provient de cet outil. La terminologie peut varier en utilisant d'autres outils, mais les principes demeurent les mêmes.
 
-Les agents conversationnels fonctionnent ainsi:
+Les agents conversationnels fonctionnent ainsi&nbsp;:
 
 - l'utilisateur tape ou dit quelque chose pour exprimer ce qu'il veut savoir – « *Quel numéro dois-je appeler pour une question sur mon compte d'impôt?* »
 -  l'agent fait correspondre ce que l'utilisateur a exprimé à l'une des « intentions » (« intents ») préconçues dans l'agent
@@ -189,23 +189,23 @@ Cela a conduit à certains problèmes. Par exemple, lorsque l'utilisateur a dema
   </video>
   <details>
     <summary>Recherche d'un numéro</summary>
-    <p>L'écran montre ce texte: </p>
+    <p>L'écran montre ce texte&nbsp;: </p>
   	<p>“Participant 4. Tente de trouver plusieurs numéros.” </p>
-  	<p>L'écran montre ce texte: </p>
+  	<p>L'écran montre ce texte&nbsp;: </p>
   	<p>“Parce qu'il utilise le mot « numéro », l'agent associe la demande à une demande de numéro d'entreprise.”</p>
-  	<p><b>Participant: </b></p>
+  	<p><b>Participant&nbsp;: </b></p>
   	<p>“Pourrais-tu appeler le numéro des demandes d'entreprises de l'ARC?” </p>
-	  <p><b>Agent: </b></p>
+	  <p><b>Agent&nbsp;: </b></p>
 	  <p>“Pour obtenir un numéro d'entreprise, allez à Inscription des entreprises...”</p>
-	  <p><b>Participant: </b></p>
+	  <p><b>Participant&nbsp;: </b></p>
 	  <p>“Pourrais-tu me donner le numéro pour l'Allocation canadienne pour enfants?”</p>
-	  <p><b>Agent: </b></p>
+	  <p><b>Agent&nbsp;: </b></p>
 	  <p>“Pour obtenir un numéro d'entreprise, allez à Inscription des entreprises...”</p>
-	  <p><b>Participant: </b></p>
+	  <p><b>Participant&nbsp;: </b></p>
 	  <p>“Pourrais-tu me donner le numéro de l'ARC pour les entreprises lié aux erreurs de déductions sur la paie?”</p>
-	  <p><b>Agent: </b></p>
+	  <p><b>Agent&nbsp;: </b></p>
 	  <p>“Pour obtenir un numéro d'entreprise, allez à…”</p>
-	  <p>L'écran montre ce texte: </p>
+	  <p>L'écran montre ce texte&nbsp;: </p>
 	  <p>“Les phrases d'apprentissage ont été conçues en présumant que les utilisateurs comprendraient qu'ils n'avaient pas à dire “donne-moi le numéro pour...”</p>
   </details>
 </figure>
@@ -237,7 +237,7 @@ Par exemple, pour la tâche « Signaler une arnaque », nous n'avons pas inclus 
   </video>
   <details>
     <summary>Utiliser un mot qui n'est pas dans les phrases de formation</summary>
-    <p>L'écran montre ce texte: “Participant 15. Cherche le numéro pour déclarer une arnaque.”</p>
+    <p>L'écran montre ce texte&nbsp;: “Participant 15. Cherche le numéro pour déclarer une arnaque.”</p>
     <p><b>Participant:</b></p>
     <p>“Prévention de la fraude”</p>
     <p><b>Agent:</b></p>
@@ -299,17 +299,17 @@ Les « intentions » doivent être conçues de manière à permettre aux utilisa
   </video>
   <details>
     <summary>Un participant qui doit répéter quelque chose</summary>
-    <p>L'écran montre ce texte: </p>
+    <p>L'écran montre ce texte&nbsp;: </p>
 	  <p>“Participant 7. Tente de trouver le numéro pour l'Allocation canadienne pour enfants”</p>
-	  <p><b>Participant:  </b></p>
+	  <p><b>Participant&nbsp;:  </b></p>
 	  <p>“Prochain… prochaine date de paiement de l'Allocation canadienne pour enfants.” </p>
-	  <p><b>Agent:  </b></p>
+	  <p><b>Agent&nbsp;:  </b></p>
 	  <p>“Ok, vous voulez appelez l'ARC à propos de prestations. Pour quelle prestations voulez-vous appeler?” </p>
-	  <p><b>Participant:  </b></p>
+	  <p><b>Participant&nbsp;:  </b></p>
 	  <p>“(Le participant rit) Allocation pour enfants!” </p>
-	  <p><b>Agent:  </b></p>
+	  <p><b>Agent&nbsp;:  </b></p>
 	  <p>“Appelez la ligne des prestations, au 1-8...” </p>
-	  <p>L'écran montre ce texte: </p>
+	  <p>L'écran montre ce texte&nbsp;: </p>
 	  <p>“Même si la participante avait spécifié le type de prestations, elle a dû le répéter.” </p>
 	  <p>“Les gens s'attendent à ce que les agents conversationnels comprennent et se souviennent de ces détails.” </p>
   </details>
@@ -397,7 +397,7 @@ Plusieurs facteurs sont entrés en jeu&nbsp;:
     </ul>
 	  <p>Le participant sélectionne “Impôts personnels et prestations”.</p>
     <p>La 2e question est : “Quelle est la raison de votre appel?” </p>
-    <p>Les options sont: </p>
+    <p>Les options sont&nbsp;: </p>
     <ul>
 	    <li>Problèmes à accéder à Mon Dossier</li>
       <li>Modifier des renseignements personnels, tels que votre adresse, votre nom ou votre dépôt direct ou vos renseignements bancaires</li>
@@ -416,9 +416,9 @@ Plusieurs facteurs sont entrés en jeu&nbsp;:
     <p>“Le participant ne semble pas voir les options dans la liste, et il clique sur le lien qui mène à la page de contact principale. ”</p>
     <p>L'écran montre ce texte : </p>
     <p>“Participant 8. Réussit à trouver le numéro pour obtenir une preuve de revenu à l'aide de l'assistant vocal.”</p>
-    <p><b>Agent: </b></p>
+    <p><b>Agent&nbsp;: </b></p>
     <p>“Je peux vous aider à trouver le bon numéro de téléphone de l'ARC à appeler. Vous voulez appeler au sujet de quel type de problème?”</p>
-    <p><b>Participant: </b></p>
+    <p><b>Participant&nbsp;: </b></p>
     <p>“Preuve de revenu”</p>
     <p><b>Agent:</b></p>
     <p>“Pour obtenir une preuve de revenu, ouvrez une session Mon Dossier, ou appelez notre ligne automatisée, disponible 24 heures sur 24, 7 jours sur 7...” </p>
@@ -459,7 +459,7 @@ Les tâches qui n'étaient pas bien exécutées avec les agents conversationnels
     </ul>
 	  <p>Le participant sélectionne “Entreprises et travailleurs indépendants”. </p>
 	  <p>La 2e question est : “Quelle est la raison de votre appel?” </p>
-	  <p>Les options sont: </p>
+	  <p>Les options sont&nbsp;: </p>
 	  <ul>
 	    <li>Problèmes à accéder à Mon Dossier d'entreprise</li>
 	    <li>Modifier des renseignements sur votre entreprise </li>

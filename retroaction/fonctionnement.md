@@ -29,7 +29,7 @@ Le but premier de la collecte d’une rétroaction est de l’utiliser comme out
 
 > La rétroaction des clients est critique afin de veiller à ce que les services répondent à leurs besoins et en favorisent l’amélioration continue.
 >
-> Source: [Ligne directrice sur les services et le numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/ligne-directrice-services-numerique.html#ToC2_2)
+> Source&nbsp;: [Ligne directrice sur les services et le numérique](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/ligne-directrice-services-numerique.html#ToC2_2)
 
 La rétroaction de la première personne, saisie «&nbsp;dans un moment&nbsp;» d’échec, nous donne une idée des problèmes qui touchent une page de contenu, une tâche ou un service.
 

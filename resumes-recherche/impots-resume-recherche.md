@@ -135,12 +135,12 @@ title: "Déclaration de la TPS/TVH et de retenues sur la paie"
 <h2>Facteurs clés de succès</h2>
 <p>L'équipe a résumé les six modifications fondamentales qui ont eu le plus de répercussions sur l'amélioration des taux de réussite&nbsp;: </p>
 <ul>
-  <li>Rendre visibles les principales tâches: inclure des mots-clés que les utilisateurs recherchent et comprennent dans les textes et les étiquettes</li>
-  <li>Organiser pour l'utilisateur: organiser pour un utilisateur qui se déplace à travers les tâches, plutôt qu'à partir d'une structure organisée par l'<abbr title="Agence du revenu du Canada">ARC</abbr></li>
-  <li>Utiliser le langage de l'utilisateur: tout le monde ne comprend pas la terminologie, réduisez l'ambiguïté et incluez des définitions en langage clair</li>
-  <li>Grouper les tâches en séquence: une structure étape par étape fournit un contexte aux tâches qui sont traitées de manière séquentielle</li>
-  <li>Réduire la complexité: séparer en plusieurs petits morceaux les pages longues et complexes</li>
-  <li>Regroupez les liens: évitez les longues listes de liens, divisez-les et groupez les liens semblables ensemble</li>
+  <li>Rendre visibles les principales tâches&nbsp;: inclure des mots-clés que les utilisateurs recherchent et comprennent dans les textes et les étiquettes</li>
+  <li>Organiser pour l'utilisateur&nbsp;: organiser pour un utilisateur qui se déplace à travers les tâches, plutôt qu'à partir d'une structure organisée par l'<abbr title="Agence du revenu du Canada">ARC</abbr></li>
+  <li>Utiliser le langage de l'utilisateur&nbsp;: tout le monde ne comprend pas la terminologie, réduisez l'ambiguïté et incluez des définitions en langage clair</li>
+  <li>Grouper les tâches en séquence&nbsp;: une structure étape par étape fournit un contexte aux tâches qui sont traitées de manière séquentielle</li>
+  <li>Réduire la complexité&nbsp;: séparer en plusieurs petits morceaux les pages longues et complexes</li>
+  <li>Regroupez les liens&nbsp;: évitez les longues listes de liens, divisez-les et groupez les liens semblables ensemble</li>
 </ul>
 <h2> Demander les résultats de recherche </h2>
 <p>Si vous souhaitez voir les conclusions de recherche de ce projet, faites-le-nous savoir. Envoyez un courriel à <a href="mailto:dto.btn@tbs-sct.gc.ca">dto.btn@tbs-sct.gc.ca</a>.</p>

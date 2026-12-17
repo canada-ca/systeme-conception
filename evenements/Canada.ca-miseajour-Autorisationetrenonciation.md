@@ -15,7 +15,7 @@ Je décharge à vie le SCT de toute responsabilité de dommages-intérêts direc
 J’ai lu et je comprends entièrement la terminologie et les effets juridiques de la présente entente.
  </p>
  <p>
-  Avis:
+  Avis&nbsp;:
 Notre outil d'enregistrement fait appel à
   <a href="https://ca.surveygizmo.com/">
    Surveygizmo

@@ -24,7 +24,7 @@ title: Services et renseignements
 <section id="utiliser">
   <h2>Quand l’utiliser</h2>
   <p>Utilisez la configuration services et renseignements lorsque l’objectif principal de la page est de fournir des choix clairs pour naviguer vers des tâches. Mis ensemble, ces groupes de liens et de descriptions offrent des choix clairs et distincts aux personnes qui tentent de trouver où accomplir leur tâche.</p>
-  <p>Les <b>titres de section</b> peuvent être utilisés pour regrouper les menus d’accueil thématique. S’ils sont inclus, les en-têtes doivent être précis et décrire clairement le type de contenu se trouvant dans le menu d’accueil thématique (p. ex. visas et permis).</p>
+  <p>Les <b>titres de section</b> peuvent être utilisés pour regrouper les menus d’accueil thématique. S’ils sont inclus, les en-têtes doivent être précis et décrire clairement le type de contenu se trouvant dans le menu d’accueil thématique (par exemple, visas et permis).</p>
   <p>Des <b>bandes grises pleine largeur</b> peuvent être utilisées dans les situations où il est avantageux pour les utilisateurs de diviser le contenu avec une aide visuelle supplémentaire.</p>
   <p>Le <b>format à colonne unique</b> des menus d’accueil thématique peut être utilisé dans des situations où le contenu s’y apprête bien, notamment les suivantes&nbsp;:</p>
   <ul>
@@ -64,7 +64,7 @@ title: Services et renseignements
   <h4>Titres des hyperliens du menu d’accueil thématique</h4>
   <ul>
     <li>La limite de caractères optimale pour les liens est de 45 caractères (y compris les espaces) dans les deux langues officielles, mais elle peut aller jusqu’à 75 caractères (y compris les espaces).</li>
-    <li>Ne mettez pas de ponctuation à la fin du titre du menu d’accueil thématique (p. ex. utiliser &laquo;&nbsp;Présenter une demande de financement&nbsp;&raquo; au lieu de &laquo;&nbsp;Comment présenter une demande de financement?&nbsp;&raquo;).</li>
+    <li>Ne mettez pas de ponctuation à la fin du titre du menu d’accueil thématique (par exemple, utiliser &laquo;&nbsp;Présenter une demande de financement&nbsp;&raquo; au lieu de &laquo;&nbsp;Comment présenter une demande de financement?&nbsp;&raquo;).</li>
   </ul>
 
   <h4>Descriptions</h4>
