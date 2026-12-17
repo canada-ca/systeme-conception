@@ -247,7 +247,7 @@ title: "Organiser et préparer votre équipe"
 </p>
 
 <p>
- Vous devez avoir:
+ Vous devez avoir&nbsp;:
 </p>
 
 <ul>
@@ -269,7 +269,7 @@ title: "Organiser et préparer votre équipe"
 </ul>
 
 <p>
- Ressource:
+ Ressource&nbsp;:
  <a href="https://docs.google.com/document/d/11_kWNyjvApYJn6iPHlJL1mI6RGR3IgSSTWzcMG3Esx4/edit?usp=sharing">
   Gabarit d'alignement de projet
  </a>
