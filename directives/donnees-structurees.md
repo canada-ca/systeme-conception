@@ -96,7 +96,7 @@ title: "Ajout de données structurées sur les pages de Canada.ca"
     </li>
    </ul>
   </details>
-   <figure>
+   <figure class="mrgn-tp-md">
     <p>
      Les données structurées doivent être une « représentation fidèle » de la page. Vous ne pouvez pas ajouter de données structurées pour un contenu qui n'est pas abordé dans la page.
     </p>
