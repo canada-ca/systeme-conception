@@ -54,7 +54,7 @@ En consultation avec les services juridiques de votre ministère, envisagez d’
 
 Vous pouvez en apprendre davantage sur les rôles, les responsabilités et les pratiques exemplaires en matière de protection de la vie privée et des renseignements personnels des utilisateurs en consultant&nbsp;:
 
-- [Politiques et documents d’orientation sur la protection des renseignements personnels](https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-reseignements-personnels/protection-renseignement-personnels/politiques-directives-protection-renseignements-personnels.html)
+- [Politiques et documents d’orientation sur la protection des renseignements personnels](https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-renseignements-personnels/protection-renseignement-personnels/politiques-directives-protection-renseignements-personnels.html)
 
 ## Accessibilité
 
