@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/styles/layouts.html
 date: null
 dateModified: '2019-10-01'
-description: null
+description: "Directives obligatoires de mise en page de Canada.ca, fondées sur une grille réactive qui assure une disposition uniforme sur tous les écrans."
 title: Mises en page - Style de Canada.ca
 ---
 
@@ -33,7 +33,7 @@ title: Mises en page - Style de Canada.ca
   Sur des écrans plus petits, la mise en page s'affiche généralement sous forme de colonne unique.
  </p>
  <p>
-  Pour des exemples pratiques, voir:
+  Pour des exemples pratiques, voir&nbsp;:
  </p>
  <p>
   <a href="https://conception.canada.ca/modeles-recommandes/generique.html">
