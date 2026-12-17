@@ -90,7 +90,7 @@ title: "Tâches principales pour Canada.ca"
 
     <tr>
         <th scope="row">10</th>
-        <td>Produire une déclaration de revenus personelle (T1)</td>
+        <td>Produire une déclaration de revenus personnelle (T1)</td>
         <td><a href="https://www.canada.ca/fr/agence-revenu.html">Agence du revenu du Canada</a></td>
         <td>14 032</td>
     </tr>
