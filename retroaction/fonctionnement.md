@@ -56,7 +56,7 @@ L’outil de rétroaction invite les visiteurs à&nbsp;:
       <div class="mrgn-tp-md mrgn-bttm-md">
         <figure class="mrgn-tp-md mrgn-bttm-lg">
           <figcaption>
-            <h4>1. Première vue de l'outil de rétroaction</h4>
+            <h3 class="h4">1. Première vue de l'outil de rétroaction</h3>
           </figcaption>
           <img src="/images/page-feedback-fr.png" class="img-responsive" alt="1. Première vue de l'outil de rétroaction. Version texte ci-dessous&nbsp;:" />
           <details>
@@ -67,7 +67,7 @@ L’outil de rétroaction invite les visiteurs à&nbsp;:
       </div>
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption>
-          <h4>2a. Vue par défaut après avoir sélectionné &laquo;&nbsp;Non&nbsp;&raquo;</h4>
+          <h3 class="h4">2a. Vue par défaut après avoir sélectionné &laquo;&nbsp;Non&nbsp;&raquo;</h3>
         </figcaption>
         <img src="/images/description-fr.jpg" class="img-responsive" alt="2a. Vue par défaut après avoir sélectionné Non. Version texte ci-dessous&nbsp;:" />
         <details>
@@ -77,7 +77,7 @@ L’outil de rétroaction invite les visiteurs à&nbsp;:
       </figure>
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption>
-          <h4>2b. Vue optionnelle après avoir sélectionné &laquo;&nbsp;Non&nbsp;&raquo; avec l'option de contact</h4>
+          <h3 class="h4">2b. Vue optionnelle après avoir sélectionné &laquo;&nbsp;Non&nbsp;&raquo; avec l'option de contact</h3>
           <p>La configuration de style afficher/masquer &laquo;&nbsp;Besoin d'aide urgente pour résoudre un problème? Communiquez avec nous&nbsp;&raquo; sera réduite par défaut.</p>
         </figcaption>
         <img src="/images/urgent-help-fr.png" class="img-responsive" alt="2b. Vue optionnelle après avoir sélectionné Non avec l'option de contact. Version texte ci-dessous&nbsp;:" />
@@ -90,7 +90,7 @@ L’outil de rétroaction invite les visiteurs à&nbsp;:
       </figure>
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption>
-          <h4>3. Vue après avoir sélectionné &laquo;&nbsp;Oui&nbsp;&raquo; ou après avoir soumis la rétroaction</h4>
+          <h3 class="h4">3. Vue après avoir sélectionné &laquo;&nbsp;Oui&nbsp;&raquo; ou après avoir soumis la rétroaction</h3>
         </figcaption>
         <img src="/images/thank-you-fr.jpg" class="img-responsive" alt="3. Vue après avoir sélectionné Oui ou après avoir soumis la rétroaction. Version texte ci-dessous&nbsp;:" />
         <details>
@@ -100,7 +100,7 @@ L’outil de rétroaction invite les visiteurs à&nbsp;:
       </figure>
       <figure class="mrgn-tp-md mrgn-bttm-lg">
         <figcaption>
-          <h4>4. Message contextuel quand des renseignements personnels sont détectés</h4>
+          <h3 class="h4">4. Message contextuel quand des renseignements personnels sont détectés</h3>
           <p class="mrgn-tp-md">Lorsqu'un commentaire contenant des renseignements personnels est soumis, un message contextuel apparaît.</p>
           <p>Toute donnée personnelle détectée sera affichée sous la forme ### dans l’aperçu. On peut soit modifier le commentaire original, soit continuer et soumettre le commentaire automatiquement censuré.</p>
           <p>Le bloc réutilisable afficher/masquer intitulé &laquo;&nbsp;Qu’est-ce qui est considéré comme un renseignement personnel?&nbsp;&raquo; sera fermé par défaut.</p>

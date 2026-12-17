@@ -22,7 +22,7 @@ title: "Communiquer avec l'ARC"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Succès de la tâche</h4>
+        <h3 class="panel-title text-center">Succès de la tâche</h3>
       </header>
       <table class="table">
         <thead>
