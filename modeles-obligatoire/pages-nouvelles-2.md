@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/mandatory-templates/news-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Modèle obligatoire des pages de nouvelles de Canada.ca, qui donnent un aperçu uniforme et à jour des produits de nouvelles des institutions."
 title: "Pages de nouvelles - Modèle obligatoire de Canada.ca"
 ---
 
@@ -77,7 +77,7 @@ title: "Pages de nouvelles - Modèle obligatoire de Canada.ca"
   </h2>
   <p>
    Toutes les institutions mentionnées aux annexes de la
-   <a href="http://laws-lois.justice.gc.ca/fra/lois/f-11/">
+   <a href="https://laws-lois.justice.gc.ca/fra/lois/f-11/">
     Loi sur la gestion des finances publiques
    </a>
    (LGFP) et qui sont de le cadre de Canada.ca doivent publier les produits suivants par le biais des « Nouvelles »  :
