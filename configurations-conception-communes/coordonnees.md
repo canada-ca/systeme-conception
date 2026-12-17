@@ -23,7 +23,7 @@ title: "Coordonnées - Configuration de conception de Canada.ca"
       <li> Pour la configuration « Coordonnées » :
         <ul>
           <li> si l’adresse civique ou postale est disponible, indiquez-la en premier, suivi des autres modes de communication; </li>
-          <li> le texte présenté dans ce bloc doit être rédigé conformément au <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html"> Guide de rédaction du contenu du site Canada.ca </a> ; </li>
+          <li> le texte présenté dans ce bloc doit être rédigé conformément au <a href="{{ '/guide-redaction/' | absolute_url }}"> Guide de rédaction du contenu du site Canada.ca </a> ; </li>
           <li> étiquetez clairement les numéros de téléphone ou d’ATS, les adresses de courriel, etc. (par exemple, « Téléphone » pour un numéro de téléphone); </li>
           <li> dans la mesure possible, le lien de courriel doit pointer vers un formulaire Web plutôt que vers un lien « mailto ». </li>
         </ul>

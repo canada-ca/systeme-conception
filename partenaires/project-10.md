@@ -50,4 +50,4 @@ title: "Activités de démarrage d'entreprise"
   <li>Vous avez décidé de constituer votre entreprise en société. Est-il possible de présenter le formulaire de demande en ligne et, le cas échéant, combien cela coûtera-t-il?</li>
 </ul>
 <h2>Résumé de recherche</h2>
-<p><a href="https://blogue.canada.ca/2018/02/20/demarrer_une_entreprise.html">Activités de démarrage d'entreprise</a></p>
+<p><a href="https://blogue.canada.ca/2018/02/20/Demarrer_une_entreprise.html">Activités de démarrage d'entreprise</a></p>

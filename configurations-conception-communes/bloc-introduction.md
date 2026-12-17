@@ -60,7 +60,7 @@ title: Bloc d’introduction
     </ul>
     <p>Limitez l’usage du texte dans les images.</p>
     <ul>
-        <li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html">Consultez le Guide de rédaction du contenu du site Canada.ca</a> pour obtenir d’autres conseils sur les images.</li>
+        <li><a href="{{ '/guide-redaction/' | absolute_url }}">Consultez le Guide de rédaction du contenu du site Canada.ca</a> pour obtenir d’autres conseils sur les images.</li>
     </ul>
     <h4 id="super-task">Bouton de super-tâche</h4>
     <p>N’incluez un bouton de super-tâche que s’il y a une tâche précise qui représente au moins le tiers du taux de clics provenant de la page.</p>

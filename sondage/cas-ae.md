@@ -84,5 +84,5 @@ En tant qu’équipe&nbsp;:
 ## Pour en savoir plus
 
 * [Article du blogue pour rendre les liens plus efficaces](https://blogue.canada.ca/2021/07/20/liens-plus-efficaces.html)
-* [Liens – Guide de rédaction du contenu du site Canada.ca](https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp7-1)
+* [Liens – Guide de rédaction du contenu du site Canada.ca]({{ '/guide-redaction/#wp7-1' | absolute_url }})
 * [Recherche d’information&nbsp;: Théorie sur la façon dont les gens naviguent sur le Web](https://www.nngroup.com/articles/information-foraging/) (en anglais seulement)

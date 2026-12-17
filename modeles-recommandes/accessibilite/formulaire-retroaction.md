@@ -39,7 +39,7 @@ breadcrumbs: [{
               </ul>
             </li>
             <li><a href="https://laws-lois.justice.gc.ca/ENG/ACTS/P-21/index.html">Loi sur la protection des renseignements personnels</a></li>
-            <li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-reseignements-personnels/acces-information/renseignements-programmes-fonds-renseignements/fichiers-renseignements-personnels-ordinaires.html#pou938">Fichier de renseignements personnels POU 938 - Activités de sensibilisation</a></li>
+            <li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-renseignements-personnels/acces-information/info-source/fichiers-renseignements-personnels-ordinaires.html#pou938">Fichier de renseignements personnels POU 938 - Activités de sensibilisation</a></li>
           </ul>
         </div>
       </div>

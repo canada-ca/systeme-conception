@@ -62,11 +62,6 @@ title: Alertes contextuelles
      Derniers changements
     </a>
    </li>
-   <li>
-    <a href="#discussion">
-     Discussion
-    </a>
-   </li>
   </ul>
  </section>
  <section>

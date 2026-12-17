@@ -31,7 +31,7 @@ Tout renseignement personnel qui pourra être recueilli est décrit dans le Fich
    Activités de sensibilisation, POU 938
   </a>
   qui figure sur la page Web du SCT intitulée
-  <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-reseignements-personnels/acces-information/renseignements-programmes-fonds-renseignements/fichiers-renseignements-personnels-ordinaires.html">
+  <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-renseignements-personnels/acces-information/info-source/fichiers-renseignements-personnels-ordinaires.html">
    Renseignements sur les programmes et les fonds de renseignements
   </a>
   .

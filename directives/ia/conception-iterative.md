@@ -30,7 +30,7 @@ L’identification active des problèmes rencontrés par les utilisateurs peut �
 
 Mobilisez très tôt les chercheurs en expérience utilisateur (EU) afin qu’ils puissent commencer les essais de prototypes de conception avec les possibles utilisateurs finaux. Appliquez les meilleures pratiques pour les institutions fédérales déployant un outil d’IA générative du Secrétariat du Conseil du Trésor du Canada&nbsp;:
 
-- [Guide sur l’utilisation de l’intelligence artificielle générative](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/guide-utilisation-intelligence-artificielle-generative.html)
+- [Guide sur l’utilisation de l’intelligence artificielle générative](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/innovations-gouvernementales-numeriques/utilisation-responsable-ai/ia-generative/guide-utilisation-intelligence-artificielle-generative.html)
 
 ### Utiliser les ensembles de données d’évaluation provenant de la rétroaction sur Canada.ca {#utiliser-les-ensembles-de-données-des-évaluations}
 

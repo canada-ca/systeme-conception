@@ -33,9 +33,6 @@ title: Pages de profil des ministres
     <li>
       <a href="#derniers">Derniers changements</a>
     </li>
-    <li>
-      <a href="#discussion">Discussion</a>
-    </li>
   </ul>
 </section>
 

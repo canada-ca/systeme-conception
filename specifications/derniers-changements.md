@@ -352,7 +352,7 @@ title: "Derniers changements apportés à la conception de Canada.ca"
       <li><a href="{{ '/modeles-obligatoire/pages-profil-institutionnel.html' | absolute_url }}">Page d'accueil institutionnelle</a>: nous présentons un nouveau modèle bêta pour la page d'accueil institutionnelle, en fusionnant les profils institutionnel et organisationnel pour mieux refléter le rôle et le but de ce modèle obligatoire.</li>
       <li>Signaler un problème: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
       <li><a href="{{ '/modeles-recommandes/transparence.html' | absolute_url }}">Modèle de transparence</a>: nous suggérons une nouvelle mise en page pour la transparence et les rapports organisationnels.</li>
-      <li><a href="{{ 'https://systeme-design.canada.ca/fr/modeles-de-page/basic/">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
+      <li><a href="https://systeme-design.canada.ca/fr/modeles-de-page/basic/">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
       <li><a href="{{ '/configurations-conception-communes/alertes-contextuelles.html' | absolute_url }}">Alertes contextuelles</a>: nous présentons un nouveau modèle bêta pour les alertes contextuelles.</li>
       <li><a href="{{ '/configurations-conception-communes/contenu-reductible.html' | absolute_url }}">Afficher/masquer</a>: nous avons modifié les directives pour permettre l'utilisation d'afficher/masquer du contenu pour présenter un choix entre des réponses mutuellement exclusives.</li>
     </ul>
@@ -376,8 +376,8 @@ title: "Derniers changements apportés à la conception de Canada.ca"
         <li>Comment concevoir le contenu</li>
       </ul>
       <li>Les <a href="{{ '/specifications/elements-obligatoires.html' | absolute_url }}">Éléments obligatoires</a> spécifient ce que les ministères doivent faire pour refléter la marque numérique fiable du gouvernement du Canada.</li>
-      <li>La <a href="{{ site.urlcanadaca }}/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles.html">Bibliothèque de modèles et de configurations de conception</a> contient tous les renseignements détaillés sur les modèles et les configurations de conception spécifiques.</li>
-      <li>Un nouveau <a href="{{ site.urlcanadaca }}/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles/trouvez-modeles-configurations-conception-contenu-web.html">sélecteur interactif</a> facilite la recherche du bon modèle ou de la bonne configuration de conception.</li>
+      <li>La <a href="{{ '/bibliotheque-modeles.html' | absolute_url }}">Bibliothèque de modèles et de configurations de conception</a> contient tous les renseignements détaillés sur les modèles et les configurations de conception spécifiques.</li>
+      <li>Un nouveau <a href="{{ '/trouvez-modeles-configurations-conception-contenu-web.html' | absolute_url }}">sélecteur interactif</a> facilite la recherche du bon modèle ou de la bonne configuration de conception.</li>
       <li>La section <a href="{{ '/specifications/information-trouvabilite/organiser-contenu.html' | absolute_url }}">Organiser le contenu</a> simplifie les renseignements sur l'architecture de l'information, les catégories de besoins des utilisateurs et le modèle d'URL.</li>
       <li>Le modèle de <a href="{{ '/modeles-obligatoire/sujet.html' | absolute_url }}">page de sujet</a> est maintenant obligatoire seulement pour les 2 premiers niveaux de sujet, bien qu'il puisse être utilisé pour les niveaux inférieurs lorsqu'approprié.</li>
       <li>Le modèle de page d'accueil a été mis à jour pour refléter les modifications apportées au site en direct.</li>

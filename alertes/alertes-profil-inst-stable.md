@@ -97,7 +97,7 @@ title: Alertes - Page de profil institutionnel stable
   <div class="col-md-8">
    <div class="row">
     <div class="col-md-6">
-     <a href="https://www.canada.ca/fr/sante-publique/services/maladies/2019-nouveau-coronavirus.html">
+     <a href="https://www.canada.ca/fr/sante-publique/services/maladies/maladie-coronavirus-covid-19.html">
       <img alt="Maladie à coronavirus (COVID-19)" class="img-responsive thumbnail" src="https://www.inspection.gc.ca/DAM/DAM-aboutcfia-sujetacia/STAGING/images-images/2019_cronavirus_360x203_1580237161056_fra.jpg"/>
       Maladie à coronavirus (COVID-19)
      </a>

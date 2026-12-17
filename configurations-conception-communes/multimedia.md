@@ -23,7 +23,7 @@ title: "Multimédia - Configuration de conception de Canada.ca"
    </li>
    <li>
     Consultez le
-    <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp6-4">
+    <a href="{{ '/guide-redaction/#wp6-4' | absolute_url }}">
      Guide de rédaction du contenu du site Canada.ca pour des détails sur l’utilisation du contenu multimédia vidéo ou audio
     </a>
     .

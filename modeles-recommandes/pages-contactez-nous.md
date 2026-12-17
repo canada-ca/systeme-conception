@@ -1247,7 +1247,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
           <ul>
            <li>
             Consultez la section des
-            <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp4-9">
+            <a href="{{ '/guide-redaction/#wp4-9' | absolute_url }}">
              adresses postales du Guide de rédaction du contenu du site Canada.ca
             </a>
             pour des directives sur le contenu et la mise à forme de celui-ci.
@@ -1295,7 +1295,7 @@ title: "Pages de\_coordonnées - Modèle de Canada.ca"
            </li>
            <li>
             Consultez la section des
-            <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp4-7">
+            <a href="{{ '/guide-redaction/#wp4-7' | absolute_url }}">
              dates et heures du Guide de rédaction du contenu du site Canada.ca
             </a>
             pour des directives sur le contenu.

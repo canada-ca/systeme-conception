@@ -15,7 +15,6 @@ title: Recherche et prototypage
 * [Étude de référence](#étude-de-référence)
 * [Prototypage d'idées pour améliorer le succès](#prototypage-didées-pour-améliorer-le-succès)
 * [Étude comparative](#étude-comparative)
-* [Ressources et gabarits](#ressources-et-gabarits)
 
 ## Processus
 

@@ -315,7 +315,7 @@ title: "Aide-mémoire pour la conception du contenu des communications de crise"
   </li>
   <li>
    « afin que »  - Utilisez des mots simples comme « pour » (voir
-   <a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp2-2">
+   <a href="{{ '/guide-redaction/#wp2-2' | absolute_url }}">
     autres exemples
    </a>
    )

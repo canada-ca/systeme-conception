@@ -41,7 +41,7 @@ breadcrumbs: [{
   <section class="wb-eqht gc-drmt">
     <div class="col-md-4">
       <section>
-        <h3 class="h5"><a href="https://www.canada.ca/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles.html">Bibliothèque de modèles et de configurations de conception</a></h3>
+        <h3 class="h5"><a href="{{ '/bibliotheque-modeles.html' | absolute_url }}">Bibliothèque de modèles et de configurations de conception</a></h3>
         <p>Trouvez le modèle ou la configuration dont vous avez besoin pour votre contenu.</p>
       </section>
     </div>

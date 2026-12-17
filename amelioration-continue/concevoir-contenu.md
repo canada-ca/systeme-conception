@@ -327,7 +327,7 @@ title: Concevoir le contenu
 
 <ul>
  <li>
-  <a href="https://www.canada.ca/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles.html">
+  <a href="{{ '/bibliotheque-modeles.html' | absolute_url }}">
    Bibliothèque de modèles et de configurations de conception
   </a>
  </li>

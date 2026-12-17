@@ -58,7 +58,7 @@ title: "Liens de téléchargement - Configuration de conception de Canada.ca"
   </h2>
   <ul>
    <li>
-    <a href="https://wet-boew.github.io/GCWeb/components/components-fr.html">
+    <a href="https://wet-boew.github.io/GCWeb/components/gc-dwnld/gc-dwnld-fr.html">
      Page de composantes
     </a>
    </li>

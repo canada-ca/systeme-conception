@@ -175,7 +175,7 @@ title: "Procédure de contribution"
 
 <p>
  Les mises à jour bêta sont disponibles dans la
- <a href="https://www.canada.ca/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles.html">
+ <a href="{{ '/bibliotheque-modeles.html' | absolute_url }}">
   bibliothèque de modèles du système de conception
  </a>
  , et les ministères peuvent les utiliser, à condition qu'ils considèrent qu'il s'agit d'une expérimentation et qu'ils soient disposés à rendre compte des résultats.

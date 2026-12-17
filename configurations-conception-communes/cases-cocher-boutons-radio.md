@@ -55,11 +55,6 @@ title: "Cases à cocher et boutons radio"
     Derniers changements
    </a>
   </li>
-  <li>
-   <a href="#discussion">
-    Discussion
-   </a>
-  </li>
  </ul>
 </section>
 

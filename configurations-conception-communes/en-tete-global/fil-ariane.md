@@ -16,10 +16,10 @@ Le fil d’Ariane est une suite horizontale de liens indiquant aux utilisateurs 
 </div>
 
 ## Sur cette page
-- [Quand l’utiliser](#quand-lutilser)
-- [Quoi éviter](#quoi-eviter)
+- [Quand l’utiliser](#quand-lutiliser)
+- [Quoi éviter](#quoi-éviter)
 - [Contenu et conception](#contenu-et-conception)
-- [Comment procéder à la mise en œuvre](#comment-proceder-a-la-mise-en-oeuvre)
+- [Comment procéder à la mise en œuvre](#comment-procéder-à-la-mise-en-œuvre)
 - [Recherche et justification](#recherche-et-justification)
 - [Derniers changements](#derniers-changements)
 
@@ -81,7 +81,7 @@ Alignez le fil d’Ariane à gauche, directement sous le bouton de menu ou la li
 
 - Spécification de la police de caractères : Noto Sans, 16px
 - Utilisez des couleurs normalisées pour les liens du fil d’Ariane
-  - [Reportez-vous aux directives concernant les couleurs]({{ '/styles/coleurs.html' | absolute_url }}) pour obtenir les codes de couleur exacts.
+  - [Reportez-vous aux directives concernant les couleurs]({{ '/styles/couleurs.html' | absolute_url }}) pour obtenir les codes de couleur exacts.
 - Espaces&nbsp;:
   - Marges intérieures (<i lang="en">padding</i>) verticales&nbsp;: 13&nbsp;px
   - Marges intérieures (<i lang="en">padding</i>) horizontales&nbsp;: 2&nbsp;px
@@ -231,7 +231,7 @@ Consulter les conclusions des recherches et la justification stratégique.
 
 ### Constatations découlant des recherches
 
-- [Canada.ca est une source fiable](https://blogue.canada.ca/2020/08/10/canadapointca-source-fiable)
+- [Canada.ca est une source fiable](https://blogue.canada.ca/2020/08/10/CanadaPointCa-source-fiable.html)
 Explique la décision d’utiliser &laquo;&nbsp;Canada.ca&nbsp;&raquo; comme étiquette du premier lien du fil d’Ariane.
 - [Résumé de recherche – Orientation dans Canada.ca]({{'/resumes-recherche/orientation-dans-canada-ca.html' | absolute_url }})
 La recherche montre que les personnes qui naviguent sur le site utilisent les liens du fil d’Ariane près de deux fois plus souvent que le menu des thèmes et des sujets.

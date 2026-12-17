@@ -57,11 +57,6 @@ title: "Transparence et rapports sur l'organisation - Modèle recommandé de Can
     Derniers changements
    </a>
   </li>
-  <li>
-   <a href="#discussion">
-    Discussion
-   </a>
-  </li>
  </ul>
 </section>
 

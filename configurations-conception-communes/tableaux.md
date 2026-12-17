@@ -32,7 +32,7 @@ title: Tableaux
  <ul>
 	<li>Servez-vous de tableaux pour présenter des données de façon visuelle.</li>
 	<li>Utilisez des tableaux pour organiser des informations connexes, telles que des coordonnées.</li>
-	<li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp5-3">Utiliser des tableaux pour organiser des données</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
+	<li><a href="{{ '/guide-redaction/#wp5-3' | absolute_url }}">Utiliser des tableaux pour organiser des données</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
  </ul>
 </section>
 
@@ -41,8 +41,8 @@ title: Tableaux
  <ul>
 	<li>N’utilisez pas les tableaux de données pour forcer la disposition du texte.</li>
 	<li>Ne présentez jamais un tableau de données sous forme d’image.</li>
-	<li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp5-3-3">Éviter les cellules texturées ou colorées</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
-	<li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/guide-redaction-contenu-canada.html#wp5-3-4">Éviter les cellules vides</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
+	<li><a href="{{ '/guide-redaction/#wp5-3-3' | absolute_url }}">Éviter les cellules texturées ou colorées</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
+	<li><a href="{{ '/guide-redaction/#wp5-3-4' | absolute_url }}">Éviter les cellules vides</a> <cite>(Guide de rédaction du contenu du site Canada.ca)</cite>.</li>
  </ul>
 </section>
 
