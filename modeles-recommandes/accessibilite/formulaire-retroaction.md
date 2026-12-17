@@ -2,7 +2,7 @@
 altLangPage: "https://design.canada.ca/recommended-templates/accessibility/feedback-form.html"
 date: null
 dateModified: "2025-01-21"
-description: null
+description: "Modèle de formulaire pour recueillir la rétroaction sur l’accessibilité d’une institution, ses obstacles et son plan d’accessibilité."
 title: "Formulaire de rétroaction sur l’accessibilité"
 section-title: "Formulaire de rétroaction sur l’accessibilité"
 breadcrumbs: [{
@@ -39,7 +39,7 @@ breadcrumbs: [{
               </ul>
             </li>
             <li><a href="https://laws-lois.justice.gc.ca/ENG/ACTS/P-21/index.html">Loi sur la protection des renseignements personnels</a></li>
-            <li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-reseignements-personnels/acces-information/renseignements-programmes-fonds-renseignements/fichiers-renseignements-personnels-ordinaires.html#pou938">Fichier de renseignements personnels POU 938 - Activités de sensibilisation</a></li>
+            <li><a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/acces-information-protection-renseignements-personnels/acces-information/info-source/fichiers-renseignements-personnels-ordinaires.html#pou938">Fichier de renseignements personnels POU 938 - Activités de sensibilisation</a></li>
           </ul>
         </div>
       </div>
