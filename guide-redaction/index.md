@@ -57,12 +57,12 @@ title: "Guide de rédaction du contenu du site Canada.ca"
       <ul>
         <li><cite><a href="https://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=30683">Politique sur les communications et l'image de marque;</a></cite></li>
         <li><cite><a href="https://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=30682">Directive sur la gestion des communications;</a></cite></li>
-        <li><cite><a href="http://tbs-sct.gc.ca/pol/doc-fra.aspx?id=23601">Norme sur l'accessibilité des sites Web;</a></cite></li>
-        <li><cite><a href="http://tbs-sct.gc.ca/pol/doc-fra.aspx?id=25875">Norme sur l'interopérabilité du Web;</a></cite></li>
-        <li><cite><a href="http://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=27088">Norme sur l'optimisation des sites Web et des applications pour appareils mobiles;</a></cite></li>
+        <li><cite><a href="https://tbs-sct.gc.ca/pol/doc-fra.aspx?id=23601">Norme sur l'accessibilité des sites Web;</a></cite></li>
+        <li><cite><a href="https://tbs-sct.gc.ca/pol/doc-fra.aspx?id=25875">Norme sur l'interopérabilité du Web;</a></cite></li>
+        <li><cite><a href="https://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=27088">Norme sur l'optimisation des sites Web et des applications pour appareils mobiles;</a></cite></li>
         <li><cite><a href="https://www.canada.ca/fr/gouvernement/systeme/communications-gouvernementales.html">Conseils sur l'édition de produits de communications;</a></cite></li>
-        <li><cite><a href="http://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=27167">Procédures sur l'édition;</a></cite></li>
-        <li><cite><a href="http://laws-lois.justice.gc.ca/fra/lois/O-3.01/">Loi sur les langues officielles.</a></cite></li>
+        <li><cite><a href="https://www.tbs-sct.gc.ca/pol/doc-fra.aspx?id=27167">Procédures sur l'édition;</a></cite></li>
+        <li><cite><a href="https://laws-lois.justice.gc.ca/fra/lois/O-3.01/">Loi sur les langues officielles.</a></cite></li>
       </ul>
     </li>
   </ul>
@@ -110,7 +110,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <section id="wp1-2-1">
       <h4>Rédiger pour assurer l'accessibilité </h4>
       <p>Faire en sorte que le contenu soit accessible signifie qu'un large éventail de personnes peut l'utiliser, y compris les personnes ayant des handicaps physiques et cognitifs (par exemple, les problèmes de dyslexie ou de mémoire, les troubles du déficit de l'attention et les troubles d'apprentissage).</p>
-      <p>Pour rendre votre contenu accessible, tenez compte du fonctionnement des technologies d'aide et de l'impact que certaines pratiques d'écriture peuvent avoir sur la capacité des gens à lire ou à comprendre le texte. De plus, n'oubliez pas de vous référer aux <cite><a href="http://www.w3.org/Translations/WCAG20-fr/">Règles pour l'accessibilité des contenus Web 2.0</a></cite>.</p>
+      <p>Pour rendre votre contenu accessible, tenez compte du fonctionnement des technologies d'aide et de l'impact que certaines pratiques d'écriture peuvent avoir sur la capacité des gens à lire ou à comprendre le texte. De plus, n'oubliez pas de vous référer aux <cite><a href="https://www.w3.org/Translations/WCAG20-fr/">Règles pour l'accessibilité des contenus Web 2.0</a></cite>.</p>
     </section>
     <section id="wp1-2-1b">
       <h4>Rédiger pour assurer l'inclusion</h4>
@@ -155,7 +155,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <h3>1.3 Fournir un contenu équivalent dans les deux langues officielles</h3>
     <section class="alert alert-warning">
       <h4>Exigences en matière de langues officielles</h4>
-      <p>Selon la <cite><a href="http://laws-lois.justice.gc.ca/fra/lois/o-3.01/page-1.html">Loi sur les langues officielles</a></cite>, nous devons publier simultanément les communications et fournir des services égaux dans les deux langues officielles.</p>
+      <p>Selon la <cite><a href="https://laws-lois.justice.gc.ca/fra/lois/o-3.01/page-1.html">Loi sur les langues officielles</a></cite>, nous devons publier simultanément les communications et fournir des services égaux dans les deux langues officielles.</p>
     </section>
     <p>Le contenu du gouvernement doit&nbsp;:</p>
     <ul>
@@ -280,7 +280,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
           <li><span lang="en"><a href="{{ site.urldesign }}/style-guide/#wp2-1">2.1 Getting started with plain language: writing for readability</a></span></li>
         </ul>
         <div class="mrgn-tp-lg">
-      <div class="wb-share btn btn-default" data-wb-share='{"custType": " rédiger pour faciliter la lecture", "title": "2.1 Introduction au langage clair : rédiger pour faciliter la lecture", "url": "https://conception.canada.ca/guide-redaction//#wp2-1", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp2-1"}'></div>
+      <div class="wb-share btn btn-default" data-wb-share='{"custType": " rédiger pour faciliter la lecture", "title": "2.1 Introduction au langage clair : rédiger pour faciliter la lecture", "url": "https://conception.canada.ca/guide-redaction/#wp2-1", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp2-1"}'></div>
       </div>
   </section>
   <section id="wp2-2">
@@ -363,7 +363,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
       <li><span lang="en"><a href="{{ site.urldesign }}/style-guide/#wp2-3">2.3 Use familiar words</a></span></li>
     </ul>
     <div class="mrgn-tp-lg">
-      <div class="wb-share btn btn-default" data-wb-share='{"custType": "  utiliser des termes courants", "title": "2.3 Utiliser des termes courants", "url": "https://design.canada.ca/style-guide/#wp2-3", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp2-3"}'></div>
+      <div class="wb-share btn btn-default" data-wb-share='{"custType": "  utiliser des termes courants", "title": "2.3 Utiliser des termes courants", "url": "https://conception.canada.ca/guide-redaction/#wp2-3", "filter": ["email", "facebook", "linkedin", "twitter"], "pnlId": "wp2-3"}'></div>
     </div>
   </section>
   <section id="wp2-4">
@@ -457,7 +457,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <p>Vous pouvez également utiliser des outils de recherche de mots-clés en ligne. Voici quelques exemples d’outils qui permettent de déterminer des mots-clés populaires&nbsp;:</p>
     <ul>
       <li><a href="https://ahrefs.com/fr/free-seo-tools">Ahrefs, Outils de référencement gratuits (aucun compte requis)</a></li>
-      <li><a href="http://www.bing.com/toolbox/keywords">Bing recherche de mots clés (compte Microsoft requis)</a></li>
+      <li><a href="https://www.bing.com/toolbox/keywords">Bing recherche de mots clés (compte Microsoft requis)</a></li>
       <li><a href="https://trends.google.fr/trends/">Tendances de recherche Google Trends (aucun compte requis)</a></li>
       <li><a href="https://business.google.com/ca-fr/google-ads/">Google Keyword Planner (compte GoogleAdWords requis)</a></li>
       <li><a href="https://www.thehoth.com/google-keyword-planner?"><span lang="en">Hoth Free Google Keyword Planner</span> (en anglais seulement; aucun compte requis)</a></li>
@@ -2207,7 +2207,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
       <h5>Écrivez&nbsp;:</h5>
       <p>Pour obtenir le taux maximal de prestations d'assurance-emploi auquel vous avez droit&nbsp;:</p>
       <ul>
-        <li>ouvrez le <a href="http://www.servicecanada.gc.ca/fi-if/index.jsp?app=prfl&amp;frm=ins5241&amp;lang=fra">formulaire servant à déclarer votre revenu</a> assurable;</li>
+        <li>ouvrez le <a href="https://www.servicecanada.gc.ca/fi-if/index.jsp?app=prfl&amp;frm=ins5241&amp;lang=fra">formulaire servant à déclarer votre revenu</a> assurable;</li>
         <li>indiquez les semaines durant lesquelles vos revenus assurables étaient les plus élevés durant la plus courte des deux&nbsp;périodes suivantes&nbsp;:
           <ul>
             <li>vos 52 dernières semaines d'emploi;</li>
@@ -3015,19 +3015,19 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <li><a href="https://www.modernisation.gouv.fr/campus-de-la-transformation-publique/catalogue-de-ressources/outil/langage-clair-et-services">Bonnes pratiques de la communication écrite dans les démarches en ligne</a>, Secrétariat à la politique linguistique et par la Délégation générale à la langue française et aux langues de France</li>
     <li><a href="https://www.noslangues-ourlanguages.gc.ca/fr/cles-de-la-redaction/index-fra"><cite>Clés de la rédaction</cite>, Ressource du Portail linguistique du Canada, gouvernement du Canada</a></li>
     <li><a href="http://publications.europa.eu/code/fr/fr-000500.htm">Code de rédaction interinstitutionnel</a>, Commission européenne</li>
-    <li><a href="http://www.publications.gc.ca/site/fra/9.639707/publication.html">Communiquer avec les aînés&nbsp;: conseils et techniques</a>, Santé Canada</li>
+    <li><a href="https://www.publications.gc.ca/site/fra/9.639707/publication.html">Communiquer avec les aînés&nbsp;: conseils et techniques</a>, Santé Canada</li>
     <li><a href="https://www.spiria.com/fr/blogue/accessibilite-5-choses-que-nous-devrions-deja-faire">Comprendre l'accessibilité Web</a>, SPIRIA</li>
     <li><a href=" https://www.canadapost-postescanada.ca/scp/fr/soutien/sujet/directives-adressage/apercu.page">Directives d'adressage</a>, Postes Canada</li>
     <!-- <li><a href="http://www.omafra.gov.on.ca/french/nfporgs/07-050.htm">Écrire avec clarté</a>, Ministère de l'Agriculture, de l'Alimentation et des Affaires rurales de l'Ontario</li> no link available -->
-    <li><a href="http://www.statcan.gc.ca/daily-quotidien/141104/dq141104b-fra.htm">Étude&nbsp;: Les diplômés universitaires ayant des niveaux de compétence moindres en littératie et en numératie, 2012</a>, Statistique Canada</li>
-    <li><a href="http://www.statcan.gc.ca/daily-quotidien/160518/dq160518b-fra.htm">Étude&nbsp;: Littératie et numératie chez les Premières Nations vivant hors réserve et les Métis, 2012</a>, Statistique Canada</li>
+    <li><a href="https://www.statcan.gc.ca/daily-quotidien/141104/dq141104b-fra.htm">Étude&nbsp;: Les diplômés universitaires ayant des niveaux de compétence moindres en littératie et en numératie, 2012</a>, Statistique Canada</li>
+    <li><a href="https://www.statcan.gc.ca/daily-quotidien/160518/dq160518b-fra.htm">Étude&nbsp;: Littératie et numératie chez les Premières Nations vivant hors réserve et les Métis, 2012</a>, Statistique Canada</li>
     <li><a href="https://tecfa.unige.ch/tecfa/maltt/cosys-2/textes/ergolab_lisibilite_web.pdf">Faciliter la lecture d'informations sur le web (PDF, 183 Ko)</a>, Ergolab</li>
     <li><a href="http://w3.uqo.ca/litteratie/documents/guide2011_000.pdf">Guide de rédaction pour une information accessible (PDF, 3,9 Mo)</a>, Équipe de recherche en littératie et inclusion</li>
     <li><a href="https://www.nngroup.com/articles/how-users-read-on-the-web/"><span lang="en">How Users Read on the Web</span> (en anglais seulement)</a>, Jakob Nielsen, Nielsen Norman Group</li>
     <li><a href="http://bdl.oqlf.gouv.qc.ca/bdl/gabarit_bdl.asp?t1=1&amp;id=4208">Impératif et infinitif</a>, Office québécois de la langue française</li>
     <li><a href="http://ccat-ctac.org/CMFiles/Publication/CCAT-FR.pdf">Introduction à la justice administrative et au langage clair (PDF, 799 Ko)</a>, Conseil des tribunaux administratifs canadiens</li>
     <li><a href="https://www.gov.uk/guidance/content-design/what-is-content-design"><span lang="en">Introduction to content design</span> (en anglais seulement)</a>, Government Digital Service, GOV.UK</li>
-    <li><a href="http://www.statcan.gc.ca/pub/89-555-x/89-555-x2013001-fra.htm">Les compétences au Canada&nbsp;: Premiers résultats du Programme pour l'évaluation internationale des compétences des adultes</a>, Statistique Canada</li>
+    <li><a href="https://www.statcan.gc.ca/pub/89-555-x/89-555-x2013001-fra.htm">Les compétences au Canada&nbsp;: Premiers résultats du Programme pour l'évaluation internationale des compétences des adultes</a>, Statistique Canada</li>
     <!-- <li><a href="http://www.vortexsolution.com/lexique-web-montreal.html">Lexique Web</a>, Vortex solution</li> no link available -->
     <li><a href="http://abclifeliteracy.ca/workplace-literacy-facts"><span lang="en">Literacy and Numeracy in Canada</span> (en anglais seulement)</a>, ABC Life Literacy Canada</li>
     <li><a href="https://www.nngroup.com/articles/writing-for-lower-literacy-users/"><span lang="en">Lower-Literacy Users: Writing for a Broad Consumer Audience</span> (en anglais seulement)</a>, Jakob Nielsen, Nielsen Norman Group</li>
@@ -3035,13 +3035,13 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <li><a href="https://www.nngroup.com/articles/mobile-ux/"><span lang="en">Mobile User Experience: Limitations and Strengths</span> (en anglais seulement)</a>, Raluca Budiu, Nielsen Norman Group</li>
     <li><a href="http://plainlanguagenetwork.org/"><span lang="en">Plain Language Association International</span> (en anglais seulement)</a></li>
     <li><a href="https://www.navigator.ca/plain-language-please-heres-why-to-avoid-marketese-online/"><span lang="en">Plain Language, Please! Here's Why to Avoid "Marketese" Online</span> (en anglais seulement)</a>, Sarah Bauer</li>
-    <li><a href="http://publications.gc.ca/site/fra/9.678667/publication.html">Pour un style clair et simple</a>, Travaux publics et services gouvernementaux Canada (réimprimé en 2003)</li>
-    <li><a href="http://www.noslangues-ourlanguages.gc.ca/index-fra.php">Portail linguistique du Canada</a>, gouvernement du Canada</li>
+    <li><a href="https://publications.gc.ca/site/fra/9.678667/publication.html">Pour un style clair et simple</a>, Travaux publics et services gouvernementaux Canada (réimprimé en 2003)</li>
+    <li><a href="https://www.noslangues-ourlanguages.gc.ca/index-fra.php">Portail linguistique du Canada</a>, gouvernement du Canada</li>
     <!-- <li><a href="http://www.uottawa.ca/uoweb/sites/www.uottawa.ca.uoweb/files/principes_et_directives_lies_a_la_redaction_pour_le_web.pdf">Principes et directives liés à la rédaction pour le Web</a> (PDF), Université d'Ottawa</li> no link available -->
     <li><a href="http://editoile.fr/rediger-une-liste-a-puces/">Rédiger une liste à puces</a>, Éditoile</li>
-    <li><a href="http://www.w3.org/Translations/WCAG20-fr/">Règles pour l'accessibilité des contenus Web (WCAG) 2.0</a>, World Wide Web Consortium (W3C)</li>
-    <li><a href="http://www.publications.gc.ca/site/eng/9.639699/publication.html">Tendons la main&nbsp;: guide pour bien communiquer avec les aînés autochtones</a>, Santé Canada</li>
-    <li><a href="http://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-fra.html?lang=fra&amp;index=frt">TERMIUM Plus</a>®, Bureau de la traduction</li>
+    <li><a href="https://www.w3.org/Translations/WCAG20-fr/">Règles pour l'accessibilité des contenus Web (WCAG) 2.0</a>, World Wide Web Consortium (W3C)</li>
+    <li><a href="https://www.publications.gc.ca/site/eng/9.639699/publication.html">Tendons la main&nbsp;: guide pour bien communiquer avec les aînés autochtones</a>, Santé Canada</li>
+    <li><a href="https://www.btb.termiumplus.gc.ca/tpv2alpha/alpha-fra.html?lang=fra&amp;index=frt">TERMIUM Plus</a>®, Bureau de la traduction</li>
     <li><a href="http://www.musanim.com/miller1956/"><span lang="en">The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing</span> (en anglais seulement)</a>, George A. Miller</li>
     <li><a href="https://www.oqlf.gouv.qc.ca/ressources/bibliotheque/officialisation/termes-officialises-index-thematique.aspx">Vocabulaire d'Internet </a> – Banque de terminologie du Québec, Index des termes français, Office québécois de la langue française</li>
     <!-- <li><a href="https://gathercontent.com/blog/use-pair-writing-to-collaborate-with-subject-matter-experts">Use pair writing to collaborate with subject matter experts</a> (en anglais seulement), Jonathan Kahn, GatherContent</li> no link available -->
