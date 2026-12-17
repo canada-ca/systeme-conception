@@ -212,7 +212,7 @@ title: "Prestations de maternité et prestations parentales de l'assurance-emplo
 <h2>Explorer davantage</h2>
 <ul>
     <li>Consultez les <a
-            href="https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maternite-parentales.html">pages
+            href="https://www.canada.ca/fr/services/prestations/ae/assurance-emploi-maternite-adoption-parentales.html">pages
             mises à jour&nbsp;: Prestations de maternité et prestations parentales de l'assurance-emploi</a></li>
     <li>Lisez notre billet de blogue&nbsp;:&nbsp;<a
             href="https://blogue.canada.ca/2019/08/26/conseils-conception-contentu.html">Six
