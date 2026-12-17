@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/access-results.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "Comment télécharger les données brutes du Sondage sur la réussite des tâches du GC et trouver les résultats trimestriels et les rapports annuels."
 title: Comment accéder aux résultats et aux rapports du sondage
 ---
 

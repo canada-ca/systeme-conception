@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/styles/layouts.html
 date: null
 dateModified: '2019-10-01'
-description: null
+description: "Directives obligatoires de mise en page de Canada.ca, fondées sur une grille réactive qui assure une disposition uniforme sur tous les écrans."
 title: Mises en page - Style de Canada.ca
 ---
 

@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/recommended-templates/collection-landing-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Modèle des pages d’accueil des collections, qui regroupent au même endroit des types de contenu connexes provenant de tout Canada.ca."
 title: "Pages d\u2019accueil des collections - Modèle de Canada.ca"
 ---
 

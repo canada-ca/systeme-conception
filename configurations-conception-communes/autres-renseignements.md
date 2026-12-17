@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/common-design-patterns/more-information.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Hors service : la configuration « Autres renseignements pour les », qui menait aux pages pour un public cible, est mise hors service."
 title: Autres renseignements pour les
 ---
 

@@ -3,7 +3,7 @@ altLangPage: https://design.canada.ca/alerts/alerts-sit.html
 breadcrumbs: []
 date: null
 dateModified: '2020-03-13'
-description: null
+description: "Exemple de page de lancement de service en plusieurs étapes avec une alerte de service liée à la COVID-19."
 title: Alertes - Lancement de service
 ---
 

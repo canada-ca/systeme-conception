@@ -1,9 +1,9 @@
 ---
-altLangPage: https://design.canada.ca/alertes/alerts-ilp.html
+altLangPage: https://design.canada.ca/alerts/alerts-ilp.html
 breadcrumbs: []
 date: null
 dateModified: '2020-03-13'
-description: null
+description: "Exemple de page d’accueil institutionnelle avec une alerte de service liée à la COVID-19, pour voir l’affichage des alertes dans le modèle obligatoire."
 title: '[Nom de l''institution]'
 ---
 

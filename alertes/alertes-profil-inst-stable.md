@@ -1,9 +1,9 @@
 ---
-altLangPage: https://design.canada.ca/alerts/alertes-stable-ip.html
+altLangPage: https://design.canada.ca/alerts/alerts-stable-ip.html
 breadcrumbs: []
 date: null
 dateModified: '2019-04-01'
-description: null
+description: "Exemple de page de profil institutionnel stable avec des alertes de service liées à la COVID-19."
 title: Alertes - Page de profil institutionnel stable
 ---
 
