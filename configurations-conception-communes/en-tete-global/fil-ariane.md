@@ -58,13 +58,13 @@ Incluez le titre de chaque page dans l’étiquette du fil d’Ariane, mais abr�
 Par exemple, les étiquettes de ce fil d’Ariane&nbsp;:
 
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> Immigration et citoyenneté <span class="glyphicon glyphicon-chevron-right small"></span> Citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small"></span> Présenter une demande de citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small"></span> Se préparer à l’examen pour la citoyenneté et à l’entrevue</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Immigration et citoyenneté <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Présenter une demande de citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Se préparer à l’examen pour la citoyenneté et à l’entrevue</p>
 </div>
 
 Peuvent être abrégés comme suit&nbsp;:
 
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> Immigration et citoyenneté <span class="glyphicon glyphicon-chevron-right small"></span> Citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small"></span> Présenter une demande <span class="glyphicon glyphicon-chevron-right small"></span> Se préparer pour l’examen et l’entrevue</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Immigration et citoyenneté <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Citoyenneté canadienne <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Présenter une demande <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> Se préparer pour l’examen et l’entrevue</p>
 </div>
 
 #### Accessibilité
@@ -104,17 +104,17 @@ Voici des exemples de fils d’Ariane dans différents endroits sur le site Cana
 
 ##### Pages de sujet de premier niveau
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Thème parent]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Thème parent]</p>
 </div>
 
 ##### Pages de sujet de deuxième niveau
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Thème parent] <span class="glyphicon glyphicon-chevron-right small"></span> [Sujet parent]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Thème parent] <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Sujet parent]</p>
 </div>
 
 ##### Pages de contenu ministériel et lié aux programmes ou aux politiques
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Page de renvoi de l’institution]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Page de renvoi de l’institution]</p>
 </div>
 
 ##### Pages de profils de partenariats et d’ententes de collaboration
@@ -129,7 +129,7 @@ Voici des exemples de fils d’Ariane dans différents endroits sur le site Cana
 
 ##### Pages de recherche avancée
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Recherche de base]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Recherche de base]</p>
 </div>
 
 ##### Campagnes publicitaires ou promotionnelles
@@ -138,7 +138,7 @@ Le fil d’Ariane peut renvoyer à l’arborescence du sujet, à la page de renv
 
 ##### Nouvelles
 <div class="container">
-  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small"></span> [Page de renvoi d’une institution]</p>
+  <p class="breadcrumb">Canada.ca <span class="glyphicon glyphicon-chevron-right small" aria-hidden="true"></span> [Page de renvoi d’une institution]</p>
 </div>
 
 ##### Application
