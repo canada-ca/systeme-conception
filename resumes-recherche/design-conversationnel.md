@@ -61,7 +61,7 @@ Les agents conversationnels fonctionnent ainsi:
 - le cycle redémarre, si la conversation n'est pas terminée
 
 {::nomarkdown}
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="Une longue description peut être trouvée après l'image." src="/resumes-recherche/images/chat-cycle-fr.jpg" />
 	<figcaption><details>
 			<summary>Fonctionnement des agents conversationnels</summary>
@@ -99,7 +99,7 @@ Pour vérifier si un agent conversationnel peut contribuer à améliorer la réu
 - **un assistant vocal** où les utilisateurs ont interagi avec leur voix au moyen de Google Home ou d'un assistant Google sur un téléphone
 
 {::nomarkdown}
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="Une longue description peut être trouvée après l'image." src="/resumes-recherche/images/conversation-1.png" />
 	<figcaption><details>
 			<summary>Assistant (en anglais seulement)</summary>
@@ -109,7 +109,7 @@ Pour vérifier si un agent conversationnel peut contribuer à améliorer la réu
 {:/}
 
 {::nomarkdown}
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="Une longue description peut être trouvée après l'image." src="/resumes-recherche/images/conversation-2.png" />
 	<figcaption><details>
 			<summary>Agent conversationnel (en anglais seulement)</summary>
@@ -119,7 +119,7 @@ Pour vérifier si un agent conversationnel peut contribuer à améliorer la réu
 {:/}
 
 {::nomarkdown}
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="Une longue description peut être trouvée après l'image." src="/resumes-recherche/images/conversation-3.png" />
 	<figcaption><details>
 			<summary>Agent vocal de l’assistant Google (en anglais seulement)</summary>
@@ -137,7 +137,7 @@ Dans la **partie 1**, les participants pouvaient utiliser n'importe quelle secti
 Dans la **partie 2**, nous avons apporté des changements mineurs à certains scénarios de tâches et demandé aux participants de tenter de trouver la bonne réponse en utilisant **uniquement les agents conversationnels**. Ils ont essayé d'effectuer certaines tâches en utilisant seulement leur voix (le modérateur jouant le rôle de l'assistant vocal, en fonction des réponses du robot conversationnel), et d'autres en utilisant le robot conversationnel sur le prototype.
 
 {::nomarkdown}
-<figure class="gc-complex-img" role="group">
+<figure class="gc-complex-img">
 	<img alt="Une longue description peut être trouvée après l'image." src="/resumes-recherche/images/conversation-4.png" />
 	<figcaption><details>
 			<summary>Agent vocal (en anglais seulement)</summary>
