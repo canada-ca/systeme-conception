@@ -27,7 +27,7 @@ title: Collaborateurs
   <p>N’utilisez le modèle des collaborateurs que si l’un des scénarios suivants s’applique à votre contenu&nbsp;:</p>
   <ul>
     <li>plusieurs ministères, organisations ou agences ont contribué au contenu de la page;</li>
-    <li>une seule organisation a contribué au contenu d’une page, mais il est difficile de savoir qui gère ce contenu (p. ex. lorsqu’il n’y a pas de pied de page contextuel ou de fil d’Ariane avec le nom du Ministère).</li>
+    <li>une seule organisation a contribué au contenu d’une page, mais il est difficile de savoir qui gère ce contenu (par exemple, lorsqu’il n’y a pas de pied de page contextuel ou de fil d’Ariane avec le nom du Ministère).</li>
   </ul>
 </section>
 <section>

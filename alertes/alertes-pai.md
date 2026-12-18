@@ -445,7 +445,7 @@ title: '[Nom de l''institution]'
     </li>
    </ul>
    <p>
-    En savoir plus:
+    En savoir plus&nbsp;:
     <a class="admin" href="#">
      Nouvelles de [Institution]
     </a>

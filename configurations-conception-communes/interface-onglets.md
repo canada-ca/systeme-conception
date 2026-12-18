@@ -62,7 +62,7 @@ title: "Interface à onglets - Configuration de conception de Canada.ca"
     Assurez-vous que les en-têtes des onglets sont clairs et concis; évitez les longues étiquettes.
    </li>
    <li>
-    Lorsque l’interface à onglets se répète sur plusieurs pages connexes (p. ex., les pages concernant un pays), assurez-vous que les en-têtes des onglets sont présentés de façon uniforme.
+    Lorsque l’interface à onglets se répète sur plusieurs pages connexes (par exemple, les pages concernant un pays), assurez-vous que les en-têtes des onglets sont présentés de façon uniforme.
    </li>
    <li>
     Faites en sorte que l’onglet actif par défaut soit affiché en premier lors du chargement de la page; au besoin, un autre onglet peut servir d’onglet actif lors du chargement de la page.

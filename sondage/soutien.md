@@ -22,7 +22,7 @@ Contactez le Bureau de l’expérience Canada.ca pour les questions relatives à
 * comment rédiger des tâches
 * prendre des mesures et mettre en œuvre des modifications
 
-Email: [{{ site.emails.dto }}](mailto:{{ site.emails.dto }})
+Courriel&nbsp;: [{{ site.emails.dto }}](mailto:{{ site.emails.dto }})
 
 ## Éditeur principal
 
