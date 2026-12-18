@@ -10,9 +10,9 @@ title: Alertes
 
 <section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Disponibilité limitée du service
-  </h3>
+  </h2>
   <p>
    Ce service est touché par l'épidémie de coronavirus (COVID-19).
   </p>
@@ -23,9 +23,9 @@ title: Alertes
   </p>
  </section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Disponibilité limitée du service
-  </h3>
+  </h2>
   <p>
    En raison de l'épidémie de coronavirus (COVID-19), certains de nos bureaux pourraient être fermés et il pourrait y avoir des temps d'attente plus longs que la normale sur nos lignes téléphoniques. Si possible, utilisez les options de libre-service en ligne.
   </p>
@@ -36,9 +36,9 @@ title: Alertes
   </p>
  </section>
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Disponibilité limitée du service
-  </h3>
+  </h2>
   <p>
    Certains de nos services téléphoniques et de nos services en ligne sont touchés par l'épidémie de coronavirus (COVID-19).
   </p>
