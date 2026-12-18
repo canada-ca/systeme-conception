@@ -89,7 +89,7 @@ title: "Concevoir pour Canada.ca"
               </fieldset>
             </div>
             <div class="col-md-12">
-              <button type="submit" class="btn btn-primary full-width" aria-controls="dataset-filter"><span class="fas fa-filter mrgn-rght-sm" aria-hidden="true"></span> Filtre</button>
+              <button type="submit" class="btn btn-primary full-width" aria-controls="design"><span class="fas fa-filter mrgn-rght-sm" aria-hidden="true"></span> Filtre</button>
             </div>
             <div class="col-md-12 mrgn-tp-md">
               <button type="reset" class="btn btn-default full-width">Réinitialiser aux valeurs par défaut</button>
