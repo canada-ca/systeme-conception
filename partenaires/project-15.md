@@ -23,7 +23,7 @@ title: "Rappels et alertes de sécurité"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h3 class="panel-title text-center">Succès de la tâche</h3>
+        <h3 class="panel-title">Succès de la tâche</h3>
       </header>
       <table class="table">
         <thead>
