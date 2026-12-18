@@ -184,11 +184,11 @@ Cela a conduit à certains problèmes. Par exemple, lorsque l'utilisateur a dema
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip2">
     <source src="/resumes-recherche/media/Clip2-FR.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Recherche d'un numéro</summary>
+  <details id="transcript-clip2">
+    <summary>Transcription vidéo&nbsp;: Recherche d'un numéro</summary>
     <p>L'écran montre ce texte: </p>
   	<p>“Participant 4. Tente de trouver plusieurs numéros.” </p>
   	<p>L'écran montre ce texte: </p>
@@ -232,11 +232,11 @@ Par exemple, pour la tâche « Signaler une arnaque », nous n'avons pas inclus 
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip1">
     <source src="/resumes-recherche/media/Clip1-FR.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Utiliser un mot qui n'est pas dans les phrases de formation</summary>
+  <details id="transcript-clip1">
+    <summary>Transcription vidéo&nbsp;: Utiliser un mot qui n'est pas dans les phrases de formation</summary>
     <p>L'écran montre ce texte: “Participant 15. Cherche le numéro pour déclarer une arnaque.”</p>
     <p><b>Participant:</b></p>
     <p>“Prévention de la fraude”</p>
@@ -294,11 +294,11 @@ Les « intentions » doivent être conçues de manière à permettre aux utilisa
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip3">
     <source src="/resumes-recherche/media/Clip3-FR.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Un participant qui doit répéter quelque chose</summary>
+  <details id="transcript-clip3">
+    <summary>Transcription vidéo&nbsp;: Un participant qui doit répéter quelque chose</summary>
     <p>L'écran montre ce texte: </p>
 	  <p>“Participant 7. Tente de trouver le numéro pour l'Allocation canadienne pour enfants”</p>
 	  <p><b>Participant:  </b></p>
@@ -379,11 +379,11 @@ Plusieurs facteurs sont entrés en jeu&nbsp;:
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip4">
     <source src="/resumes-recherche/media/Clip4-FR.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Utiliser l'agent pour rechercher une preuve de revenu</summary>
+  <details id="transcript-clip4">
+    <summary>Transcription vidéo&nbsp;: Utiliser l'agent pour rechercher une preuve de revenu</summary>
     <p>L'écran montre ce texte : </p>
 	  <p>“Participant 19. Ne réussit pas à trouver le numéro pour obtenir une preuve de revenu à partir de questions interactives.”</p>
 	  <p>participant clique sur un gros bouton vert avec le libellé “Trouver un numéro de téléphone”.</p>
@@ -441,11 +441,11 @@ Les tâches qui n'étaient pas bien exécutées avec les agents conversationnels
 
 {::nomarkdown}
 <figure>
-  <video controls class="img-responsive">
+  <video controls class="img-responsive" aria-describedby="transcript-clip5">
     <source src="/resumes-recherche/media/Clip5-FR.mp4" type="video/mp4">
   </video>
-  <details>
-    <summary>Utiliser l'assistant et l'agent pour effectuer une entente de paiement</summary>
+  <details id="transcript-clip5">
+    <summary>Transcription vidéo&nbsp;: Utiliser l'assistant et l'agent pour effectuer une entente de paiement</summary>
     <p>L'écran montre ce texte : </p>
 	  <p>“Participant 8. Réussit à trouver le numéro pour faire une entente de paiement pour une dette d'impôt sur les entreprises à l'aide de questions interactives.”</p>
 	  <p>Le participant clique sur un gros bouton vert avec le libellé “Trouver un numéro de téléphone”</p>
