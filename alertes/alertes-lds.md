@@ -48,9 +48,9 @@ title: Alertes - Lancement de service
 <div class="row">
  <section class="col-md-12">
   <section class="alert alert-warning">
-   <h3>
+   <h2 class="h3">
     Disponibilité limitée du service
-   </h3>
+   </h2>
    <p>
     Ce service est touché par l'épidémie de coronavirus (COVID-19).
    </p>

@@ -11,9 +11,9 @@ title: Alertes - Page de profil institutionnel stable
 <div class="row">
  <div class="col-md-12">
   <section class="alert alert-warning">
-   <h3>
+   <h2 class="h3">
     Disponibilité limitée du service
-   </h3>
+   </h2>
    <p>
     Certains de nos services téléphoniques et de nos services en ligne sont touchés par l'épidémie de coronavirus
 					(COVID-19).
