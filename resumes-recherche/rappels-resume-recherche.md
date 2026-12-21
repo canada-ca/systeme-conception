@@ -163,7 +163,7 @@ title: "Rappels et avis de sécurité"
   <li>Fournir des réponses, pas de l’information</li>
   <li>Les appareils mobiles sont différents – optimiser le flux des tâches et simplifier l’approche</li>
   <li>Personnaliser les algorithmes de recherche et ajouter des facettes pour aider les gens à trouver ce dont ils ont besoin</li>
-  <li>Grouper les tâches en séquence: une structure étape par étape fournit un contexte aux tâches qui sont traitées de manière séquentielle</li>
+  <li>Grouper les tâches en séquence&nbsp;: une structure étape par étape fournit un contexte aux tâches qui sont traitées de manière séquentielle</li>
   <li>En ligne n’équivaut pas à papier – les Canadiens s’attendent à des rappels et des avis de sécurité connectés et mis à jour</li>
 </ul>
 <h2> Demander les résultats de recherche </h2>

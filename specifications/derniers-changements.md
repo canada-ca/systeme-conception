@@ -350,7 +350,7 @@ title: "Derniers changements apportés à la conception de Canada.ca"
     <ul>
       <li><a href="{{ '/specifications/elements-obligatoires.html' | absolute_url }}">Éléments obligatoires</a>: nous avons déplacé les directives détaillées sur les éléments obligatoires vers la bibliothèque de modèles et de configuration de conception.</li>
       <li><a href="{{ '/modeles-obligatoire/pages-profil-institutionnel.html' | absolute_url }}">Page d'accueil institutionnelle</a>: nous présentons un nouveau modèle bêta pour la page d'accueil institutionnelle, en fusionnant les profils institutionnel et organisationnel pour mieux refléter le rôle et le but de ce modèle obligatoire.</li>
-      <li>Signaler un problème: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
+      <li>Signaler un problème&nbsp;: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
       <li><a href="{{ '/modeles-recommandes/transparence.html' | absolute_url }}">Modèle de transparence</a>: nous suggérons une nouvelle mise en page pour la transparence et les rapports organisationnels.</li>
       <li><a href="{{ 'https://systeme-design.canada.ca/fr/modeles-de-page/basic/">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
       <li><a href="{{ '/configurations-conception-communes/alertes-contextuelles.html' | absolute_url }}">Alertes contextuelles</a>: nous présentons un nouveau modèle bêta pour les alertes contextuelles.</li>
