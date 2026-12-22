@@ -886,6 +886,9 @@ title: "Guide de rédaction du contenu du site Canada.ca"
       <li>pour de longs passages, tels que des citations;</li>
       <li>dans les titres de page.</li>
     </ul>
+
+<h4>Exception</h4>
+<p>Dans les contextes botaniques, zoologiques et paléontologiques, les noms scientifiques (latins) des genres et des espèces doivent toujours être mis en italique, même lorsqu’ils figurent dans les titres de page. </p>
     <p>Consultez <cite>les <a href="https://www.noslangues-ourlanguages.gc.ca/fr/cles-de-la-redaction/index-fra">Clés de la rédaction</a></cite> dans les cas suivants&nbsp;:</p>
     <ul>
       <li><a href="https://www.noslangues-ourlanguages.gc.ca/fr/cles-de-la-redaction/mots-etrangers-italique-et-guillemets#italique">italique de l’article &laquo;&nbsp;mots étrangers (italique et guillemets)&nbsp;&raquo;</a>.</li>
@@ -1154,13 +1157,16 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     </section>
     <section id="wp4-10-2">
       <h4>Adresses de courriel</h4>
-      <p>Écrivez les adresses de courriel au long au lieu de les intégrer dans le contenu.</p>
+  <ul>
+      <li>Écrivez les adresses de courriel avec des lettres miniscules, sauf pour les acronymes, qui doivent être en majuscules pour améliorer la lisibilité et l'accessibilité.</li>
+      <li>Écrivez les adresses de courriel au long, en hyperlien, au lieu de les intégrer dans le contenu.</li>
+      <li>Lorsque vous configurez de nouvelles adresses de courriel, utilisez un point ou un trait d'union pour séparer les mots dans l'adresse.</li>
+</ul>
       <p><strong>Écrivez</strong>&nbsp;:</p>
       <ul>
-        <li>Veuillez soumettre votre demande par courriel à <a href="mailto:abcxyz@canada.ca">abcxyz@canada.ca</a>.</li>
-        <li>Pour soumettre votre demande par courriel&nbsp;: <a href="mailto:abcxyz@canada.ca">abcxyz@canada.ca</a>.</li>
+        <li>Veuillez soumettre votre demande par courriel à <a href="mailto:aide.ABC@canada.ca">aide.ABC@canada.ca</a>.</li>
       </ul>
-      <p><strong>Au lieu de</strong>&nbsp;: <a href="mailto:abcxyz@canada.ca">Contactez-nous par courriel</a> pour soumettre votre demande.</p>
+      <p><strong>Au lieu de</strong>&nbsp;: <a href="mailto:aideabc@canada.ca">Contactez-nous par courriel</a> pour soumettre votre demande.</p>
     </section>
   </section>
   <h4>Voyez comment la règle 4.10 s’applique en anglais&nbsp;:</h4>

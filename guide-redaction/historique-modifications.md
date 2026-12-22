@@ -14,7 +14,14 @@ title: "Historique des mises à jour du Guide de rédaction du contenu du site C
 </div>
 
 <div id="expand-collapse">
+  
   <details open="open">
+    <summary><time datetime="2027-01-01">le XX janvier 2027</time></summary>
+    <p>Nous avons ajouté une exception à la section <a href="/guide-redaction/#wp4-2">4.2 Soulignement, caractères gras et italique</a> pour préciser que l’italique peut être utilisé dans les titres lorsqu’on fait référence aux noms latins des espèces ou des genres.</p>
+    <p>Nous avons également mis à jour la section <a href="/guide-redaction/#wp4-10">4.10 Adresses</a> pour fournir des conseils plus détaillés sur les meilleures pratiques concernant l’utilisation des majuscules dans les adresses courriel.</p>
+  </details>
+  
+  <details>
     <summary><time datetime="2026-12-07">le 7 décembre 2026</time></summary>
     <p>Nous avons ajouté la sous-section <a href="/guide-redaction/#wp7-5">7.5 Liens qui s’ouvrent dans une nouvelle fenêtre</a> pour clarifier comment et quand ouvrir un lien dans une nouvelle fenêtre.</p>
     <p>Nous avons également ajouté la sous-section <a href="/guide-redaction/#wp4-6">Température</a> à la section 4.6 Nombres pour fournir des conseils sur la façon d’écrire les températures en degrés Celsius et Fahrenheit.</p>
