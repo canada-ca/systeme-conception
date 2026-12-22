@@ -33,7 +33,7 @@ title: Mises en page - Style de Canada.ca
   Sur des écrans plus petits, la mise en page s'affiche généralement sous forme de colonne unique.
  </p>
  <p>
-  Pour des exemples pratiques, voir:
+  Pour des exemples pratiques, voir&nbsp;:
  </p>
  <p>
   <a href="https://conception.canada.ca/modeles-recommandes/generique.html">

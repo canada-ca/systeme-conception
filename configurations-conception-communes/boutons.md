@@ -238,7 +238,7 @@ title: Boutons
   <strong>
    Quand l'utiliser :
   </strong>
-  utiliser des boutons secondaires pour les options alternatives, moins importantes ou moins susceptibles d'être utilisées, comme le bouton "précédent" dans un formulaire.
+  utiliser des boutons secondaires pour les options alternatives, moins importantes ou moins susceptibles d'être utilisées, comme le bouton «&nbsp;précédent&nbsp;» dans un formulaire.
  </p>
  <div class="pattern-demo mrgn-bttm-md">
   <button class="btn btn-default">

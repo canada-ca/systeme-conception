@@ -23,7 +23,7 @@ title: "Éléments de conception de Canada.ca"
   <div class="mrgn-tp-lg mrgn-bttm-md col-md-8">
     <figure class="gc-complex-img" role="group"> <img alt="Capture d'écran d'un exercice interactif sur la confiance" src="/resumes-recherche/images/confiance-fr.png" class="img-responsive" />
       <figcaption>
-        <details close="">
+        <details>
           <summary>Description de l'image : exercice interactif sur la confiance</summary>
           <p class="mrgn-tp-lg">Un échantillon de l'expérience d'enquête pour les personnes interrogées sur ordinateur. Deux pages Web similaires de Canada.ca sont affichées côte à côte. L'étude demande aux participants de cliquer sur l'image qui leur semble la plus digne de confiance en tant que site officiel du gouvernement du Canada. Si leur niveau de confiance était le même pour les deux images, ils devaient cliquer sur &laquo;&nbsp;Identique&nbsp;&raquo;.</p>
         </details>

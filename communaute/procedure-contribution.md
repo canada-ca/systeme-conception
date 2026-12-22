@@ -55,7 +55,7 @@ title: "Procédure de contribution"
 </h3>
 
 <p>
- La première étape consiste à déterminer si l'amélioration a déjà été identifiée. Pour ce faire, consultez la liste d'améliorations:
+ La première étape consiste à déterminer si l'amélioration a déjà été identifiée. Pour ce faire, consultez la liste d'améliorations&nbsp;:
 </p>
 
 <ul>
@@ -108,7 +108,7 @@ title: "Procédure de contribution"
 </h3>
 
 <p>
- Dès qu'un prototype existe, il peut être déplacé de la colonne "À faire" à la colonne "Conception et prototypes" dans la
+ Dès qu'un prototype existe, il peut être déplacé de la colonne «&nbsp;À faire&nbsp;» à la colonne «&nbsp;Conception et prototypes&nbsp;» dans la
  <a href="https://github.com/canada-ca/design-system-systeme-conception/projects/1">
   liste d'améliorations
  </a>
@@ -162,7 +162,7 @@ title: "Procédure de contribution"
   la justification des choix de conception - il peut s'agir de résultats de la recherche ou d'une justification solide
  </li>
  <li>
-  quelques conseils sur le "Quand utiliser" cette composante, ce modèle ou ce gabarit
+  quelques conseils sur le «&nbsp;Quand utiliser&nbsp;» cette composante, ce modèle ou ce gabarit
  </li>
  <li>
   la documentation dans les deux langues officielles

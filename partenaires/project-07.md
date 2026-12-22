@@ -33,7 +33,7 @@ title: "Conseils aux voyageurs et avertissements"
   <div class="col-md-8">
     <div class="panel panel-success">
       <header class="panel-heading">
-        <h4 class="panel-title text-center">Succès de la tâche</h4>
+        <h3 class="panel-title text-center">Succès de la tâche</h3>
       </header>
       <table class="table">
         <thead>
@@ -69,7 +69,7 @@ title: "Conseils aux voyageurs et avertissements"
 <h2>Résumé de recherche</h2>
 <p><a href="https://conception.canada.ca/resumes-recherche/conseils-voyageurs-resume-recherche.html">Conseils aux voyageurs et avertissements</a></p>
 <aside class="wb-fnote" role="note">
-  <h2 class="wb-inv" id="fn-voyage">Notes de bas de page: Conseils aux voyageurs et avertissement</h2>
+  <h2 class="wb-inv" id="fn-voyage">Notes de bas de page&nbsp;: Conseils aux voyageurs et avertissement</h2>
   <dl>
     <dt>Note de bas de page 1</dt>
     <dd id="fn1">

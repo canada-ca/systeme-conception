@@ -67,12 +67,12 @@ En tant qu’équipe&nbsp;:
         <img src="images/apres-ae.png" class="img-responsive" alt="">
     </div>
     <div class="media-body">
-        <h4 class="media-heading">Pour les utilisateurs</h4>
+        <h3 class="h4 media-heading">Pour les utilisateurs</h3>
         <ul>
             <li>Augmentation du nombre de clics sur le bouton de connexion</li>
             <li>Diminution du temps passé sur la page (diminution d’environ 200 heures de l’utilisation par semaine)</li>
         </ul>
-        <h4 class="media-heading">Pour l’équipe</h4>
+        <h3 class="h4 media-heading">Pour l’équipe</h3>
         <ul>
             <li>Réagir aux commentaires du sondage, faire connaître et mettre à profit les commentaires du Sondage sur la réussite des tâches du GC</li>
             <li>Apprendre à utiliser le test A/B et être en mesure de tirer profit de cette compétence lors des problèmes plus complexes</li>

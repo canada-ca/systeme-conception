@@ -350,7 +350,7 @@ title: "Derniers changements apportés à la conception de Canada.ca"
     <ul>
       <li><a href="{{ '/specifications/elements-obligatoires.html' | absolute_url }}">Éléments obligatoires</a>: nous avons déplacé les directives détaillées sur les éléments obligatoires vers la bibliothèque de modèles et de configuration de conception.</li>
       <li><a href="{{ '/modeles-obligatoire/pages-profil-institutionnel.html' | absolute_url }}">Page d'accueil institutionnelle</a>: nous présentons un nouveau modèle bêta pour la page d'accueil institutionnelle, en fusionnant les profils institutionnel et organisationnel pour mieux refléter le rôle et le but de ce modèle obligatoire.</li>
-      <li>Signaler un problème: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
+      <li>Signaler un problème&nbsp;: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
       <li><a href="{{ '/modeles-recommandes/transparence.html' | absolute_url }}">Modèle de transparence</a>: nous suggérons une nouvelle mise en page pour la transparence et les rapports organisationnels.</li>
       <li><a href="{{ 'https://systeme-design.canada.ca/fr/modeles-de-page/basic/">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
       <li><a href="{{ '/configurations-conception-communes/alertes-contextuelles.html' | absolute_url }}">Alertes contextuelles</a>: nous présentons un nouveau modèle bêta pour les alertes contextuelles.</li>
@@ -368,13 +368,14 @@ title: "Derniers changements apportés à la conception de Canada.ca"
     <summary><time datetime="2019-01-31">31 janvier 2019</time></summary>
     <p>Nous avons fait une mise à jour majeure du système de conception de Canada.ca&nbsp;:</p>
     <ul>
-      <li>Les <a href="{{ site.urlcanadaca }}/fr/secretariat-conseil-tresor/services/communications-gouvernementales/specifications-contenu-architecture-information-canada.html">Spécifications du contenu et de l'architecture de l'information pour Canada.ca</a> ne contiennent maintenant que les exigences essentielles&nbsp;:</li>
+      <li>Les <a href="{{ site.urlcanadaca }}/fr/secretariat-conseil-tresor/services/communications-gouvernementales/specifications-contenu-architecture-information-canada.html">Spécifications du contenu et de l'architecture de l'information pour Canada.ca</a> ne contiennent maintenant que les exigences essentielles&nbsp;:
       <ul>
         <li>Qui doit utiliser le système de conception de Canada.ca</li>
         <li>Quels sont les éléments obligatoires</li>
         <li>Comment organiser le contenu</li>
         <li>Comment concevoir le contenu</li>
       </ul>
+      </li>
       <li>Les <a href="{{ '/specifications/elements-obligatoires.html' | absolute_url }}">Éléments obligatoires</a> spécifient ce que les ministères doivent faire pour refléter la marque numérique fiable du gouvernement du Canada.</li>
       <li>La <a href="{{ site.urlcanadaca }}/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles.html">Bibliothèque de modèles et de configurations de conception</a> contient tous les renseignements détaillés sur les modèles et les configurations de conception spécifiques.</li>
       <li>Un nouveau <a href="{{ site.urlcanadaca }}/fr/gouvernement/a-propos/systeme-conception/bibliotheque-modeles/trouvez-modeles-configurations-conception-contenu-web.html">sélecteur interactif</a> facilite la recherche du bon modèle ou de la bonne configuration de conception.</li>

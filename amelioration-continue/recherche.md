@@ -62,7 +62,7 @@ L'objectif de la phase exploratoire est de mener des recherches sur les utilisat
 
 <blockquote>
   <p>Poser vos propres questions et savoir comment trouver les réponses est un aspect essentiel du métier de concepteur.</p>
-  <p class="small">Source: Erika Hall, Just Enough Research</p>
+  <p class="small">Source&nbsp;: Erika Hall, Just Enough Research</p>
 </blockquote>
 
 Pour créer des questions de recherche, vous devez comprendre les lacunes et les faiblesses de la situation actuelle. Utilisez toutes ou certaines de ces méthodes pour analyser votre situation actuelle.

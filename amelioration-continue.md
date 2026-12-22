@@ -9,6 +9,7 @@ title: "Amélioration continue du contenu Web"
 
 <p>
  L'amélioration continue du contenu Web est essentielle pour s'assurer que les gens obtiennent ce dont ils ont besoin de leur gouvernement.
+</p>
  <section>
   <div class="row">
    <h2 class="wb-inv">
@@ -78,4 +79,3 @@ title: "Amélioration continue du contenu Web"
    </section>
   </div>
  </section>
-</p>

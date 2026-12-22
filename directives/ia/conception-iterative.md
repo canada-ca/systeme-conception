@@ -70,7 +70,7 @@ Si un utilisateur sélectionne &laquo;&nbsp;À améliorer&nbsp;&raquo;, des ques
 
 La Ligne directrice sur les services et le numérique présente des renseignements supplémentaires sur la rétroaction&nbsp;:
 
-- [Rétroaction et satisfaction des clients](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/ligne-directrice-services-numerique.html##ToC2_2)
+- [Rétroaction et satisfaction des clients](https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/ligne-directrice-services-numerique.html#ToC2_2)
 
 ## Sondage sur la réussite de tâches
 

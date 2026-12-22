@@ -96,9 +96,7 @@ title: "Ajout de données structurées sur les pages de Canada.ca"
     </li>
    </ul>
   </details>
-  <p>
-   <br/>
-   <figure>
+   <figure class="mrgn-tp-md">
     <p>
      Les données structurées doivent être une « représentation fidèle » de la page. Vous ne pouvez pas ajouter de données structurées pour un contenu qui n'est pas abordé dans la page.
     </p>
@@ -450,7 +448,6 @@ type="application/ld+json"&gt;
      Les foires aux questions sont fortement déconseillées sur Canada.ca dans la plupart des cas.
     </details>
    </figure>
-  </p>
   <ul>
    <li>
     <a href="https://blogue.canada.ca/2020/05/25/eviter-les-faq.html">
@@ -557,11 +554,9 @@ type="application/ld+json"&gt;
        <summary>
         AEM
        </summary>
-       <ul>
-        <p>
-         Ajouter le code dans le composant Données structurées dans les propriétés de la page.
-        </p>
-       </ul>
+       <p>
+        Ajouter le code dans le composant Données structurées dans les propriétés de la page.
+       </p>
        <pre class="prettyprint"><code>{
   "@context":"http://schema.org",
   "@id": "#wb-main",
