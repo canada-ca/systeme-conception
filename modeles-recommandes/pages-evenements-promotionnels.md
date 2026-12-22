@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/recommended-templates/promotional-events-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Hors service : le modèle des pages d’événements promotionnels est mis hors service ; consultez plutôt les conseils sur les campagnes."
 title: "Pages d'événements promotionnels - Modèle de Canada.ca"
 ---
 <section class="alert alert-info">

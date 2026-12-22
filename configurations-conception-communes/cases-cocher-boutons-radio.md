@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/common-design-patterns/checkboxes-radio-buttons.html
 date: null
 dateModified: '2021-04-22'
-description: null
+description: "Comment utiliser les cases à cocher et les boutons radio dans Canada.ca, y compris les grands formats plus faciles à sélectionner sur mobile."
 section-title: "Système de conception de Canada.ca"
 title: "Cases à cocher et boutons radio"
 ---

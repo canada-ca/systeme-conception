@@ -7,7 +7,7 @@ breadcrumbs:
     link: https://www.canada.ca/fr/analytique.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Le Sondage sur la réussite des tâches du GC mesure la réussite, la facilité et la satisfaction sur les sites Web du gouvernement du Canada."
 title: Sondage sur la réussite des tâches du gouvernement du Canada
 ---
 

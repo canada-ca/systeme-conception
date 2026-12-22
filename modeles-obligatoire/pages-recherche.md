@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/mandatory-templates/search-page.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Exigences obligatoires pour la recherche dans Canada.ca : champ de recherche de l’en-tête, page de résultats et autres fonctions."
 title: "Page de recherche - Modèle obligatoire de Canada.ca"
 ---
 

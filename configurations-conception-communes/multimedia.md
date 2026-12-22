@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/common-design-patterns/multimedia.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Comment utiliser les éléments multimédias, comme la vidéo et l’audio, dans les pages de Canada.ca, et quand les éviter."
 title: "Multimédia - Configuration de conception de Canada.ca"
 ---
 

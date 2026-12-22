@@ -1,6 +1,6 @@
 ---
 altLangPage: https://design.canada.ca/common-design-patterns/ordered-multipage.html
-ate: null
+date: null
 dateModified: '2018-12-19'
 description: Orientation pour l'utilisation de la navigation dans plusieurs pages ordonnées
 title: "Navigation dans plusieurs pages ordonnées - Configuration de conception\

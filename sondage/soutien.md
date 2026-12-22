@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/support.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Quand communiquer avec le Bureau de l’expérience Canada.ca ou l’Éditeur principal pour obtenir de l’aide sur le Sondage sur la réussite des tâches du GC."
 title: Ressources et soutien pour Sondage sur la réussite des tâches du GC
 ---
 

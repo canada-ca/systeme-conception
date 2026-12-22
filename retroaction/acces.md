@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/feedback/access-feedback.html
 date: null
 dateModified: 2026-10-09
-description: null
+description: "Où est conservée la rétroaction recueillie par Rétroaction GC, comment les institutions peuvent y accéder et pendant combien de temps."
 title: Comment accéder à la rétroaction sur la page
 ---
 

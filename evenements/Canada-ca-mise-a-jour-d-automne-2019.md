@@ -3,7 +3,7 @@ altLangPage: https://design.canada.ca/events/Canada-ca-fall-update-2019.html
 breadcrumbs: []
 date: null
 dateModified: null
-description: null
+description: "Sondage en ligne pour l’événement de mise à jour d’automne de Canada.ca du 29 novembre 2019."
 title: "\xC9vénement de mise à jour d'automne de Canada.ca : le 29 novembre\
   \ 2019"
 ---

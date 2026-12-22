@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/prioritize.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "Comment décider de ce qu’il faut améliorer dans Canada.ca en priorisant les tâches les plus importantes pour vos visiteurs et votre mandat."
 title: Décider de ce qui doit être amélioré
 ---
 
