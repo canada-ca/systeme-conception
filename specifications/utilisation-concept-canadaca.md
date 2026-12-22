@@ -31,7 +31,7 @@ breadcrumbs: [{
   <li>les entreprises ou les organisations qui ne font pas partie du gouvernement du Canada</li>
 </ul>
 <h2>Utiliser la Boîte à outils de l’expérience Web</h2>
-<p>On encourage toutes les institutions à utiliser les composants de la&nbsp;<a href="https://www.canada.ca/fr/secretariat-conseil-tresor/services/communications-gouvernementales/boite-outils-experience-web.html">Boîte à outils de l’expérience Web</a>&nbsp;pour leurs produits internes et externes. Ces composants sont gratuits et disponibles de façon ouverte. Ils reflètent les résultats des tests de convivialité.  Ils facilitent la conformité aux exigences en matière d’accessibilité et de conception réactive pour une diversité d’appareils avec un large éventail de tailles d’écran.</p>
+<p>On encourage toutes les institutions à utiliser les composants de la&nbsp;<a href="https://wet-boew.github.io/wet-boew/index-fr.html">Boîte à outils de l’expérience Web</a>&nbsp;pour leurs produits internes et externes. Ces composants sont gratuits et disponibles de façon ouverte. Ils reflètent les résultats des tests de convivialité.  Ils facilitent la conformité aux exigences en matière d’accessibilité et de conception réactive pour une diversité d’appareils avec un large éventail de tailles d’écran.</p>
 <h3>Adapter la Boîte à outils de l’expérience Web pour les situations qui ne font pas partie de Canada.ca</h3>
 <p>Si vous ne deviez pas utiliser la conception de Canada.ca pour votre site Web ou votre service, mais que vous voulez utiliser la Boîte à outils de l’expérience Web, vous devez faire les modifications minimales suivantes.</p>
 <h4>En-tête général</h4>
