@@ -352,7 +352,7 @@ title: "Derniers changements apportés à la conception de Canada.ca"
       <li><a href="{{ '/modeles-obligatoire/pages-profil-institutionnel.html' | absolute_url }}">Page d'accueil institutionnelle</a>: nous présentons un nouveau modèle bêta pour la page d'accueil institutionnelle, en fusionnant les profils institutionnel et organisationnel pour mieux refléter le rôle et le but de ce modèle obligatoire.</li>
       <li>Signaler un problème&nbsp;: nous avons modifié les directives pour permettre une certaine personnalisation.</li>
       <li><a href="{{ '/modeles-recommandes/transparence.html' | absolute_url }}">Modèle de transparence</a>: nous suggérons une nouvelle mise en page pour la transparence et les rapports organisationnels.</li>
-      <li><a href="{{ 'https://systeme-design.canada.ca/fr/modeles-de-page/basic/">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
+      <li><a href="{{ 'https://systeme-design.canada.ca/fr/modeles-de-page/basic/' | absolute_url }}">Mise en page de base</a>: nous avons créé des exemples qui montrent comment les modèles peuvent être combinés sur une mise en page de base.</li>
       <li><a href="{{ '/configurations-conception-communes/alertes-contextuelles.html' | absolute_url }}">Alertes contextuelles</a>: nous présentons un nouveau modèle bêta pour les alertes contextuelles.</li>
       <li><a href="{{ '/configurations-conception-communes/contenu-reductible.html' | absolute_url }}">Afficher/masquer</a>: nous avons modifié les directives pour permettre l'utilisation d'afficher/masquer du contenu pour présenter un choix entre des réponses mutuellement exclusives.</li>
     </ul>

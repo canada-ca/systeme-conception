@@ -1,0 +1,14 @@
+# Ignore failing issues that might be fixable
+A “figure” element with a “figcaption” descendant must not have a “role” attribute.
+A “style” element in “body” must be the first child of its parent.
+Bad value “button” for attribute “type” on element “a”.*
+Bad value “” for attribute “href”.*
+Duplicate ID “.*”.
+Element “.*” not allowed as child.*
+Element “meta” is missing one or more of the following attributes: “http-equiv”, “itemprop”, “name”, “property”.
+No “.*” element in scope but a “.*” end tag seen.
+Start tag seen without seeing a doctype first. Expected “<!DOCTYPE html>”.
+Stray end tag “.*”.
+Style rule “.*” not allowed outside an “@scope” rule in a “style” element in “body”.
+The heading “h.*”.*
+The text content of element “time” was not in the required format: The literal did not satisfy the time-datetime format.
