@@ -3,7 +3,7 @@ altLangPage: https://design.canada.ca/events/Canada-ca-spring-update-2019-questi
 breadcrumbs: []
 date: null
 dateModified: null
-description: null
+description: "Sondage de rétroaction sur l’événement de mise à jour printanière de Canada.ca de 2019."
 title: "Sondage de rétroaction sur Canada.ca: mise à jour printanière"
 ---
 

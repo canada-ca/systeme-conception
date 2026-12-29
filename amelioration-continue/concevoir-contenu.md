@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/continuous-improvement/designing.html
 date: null
 dateModified: '2021-07-25'
-description: null
+description: "Principes pour concevoir du contenu Canada.ca qui aide les gens à accomplir leurs tâches : confiance, trouvabilité, compréhension, facilité d’utilisation et accessibilité."
 section-title: "Amélioration continue du contenu Web"
 title: Concevoir le contenu
 ---

@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/feedback/analyze-feedback.html
 date: null
 dateModified: 2026-10-09
-description: null
+description: "Méthodes pour analyser les commentaires de Rétroaction GC : qui devrait les analyser, combien en faut-il et comment les étiqueter."
 title: Méthodes d’analyse de la rétroaction
 ---
 

@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/analyze-feedback.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "Comment analyser les commentaires du Sondage sur la réussite des tâches du GC : qui doit le faire, combien en lire et comment les étiqueter."
 title: Comment analyser les commentaires
 ---
 

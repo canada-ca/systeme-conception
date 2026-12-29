@@ -3,7 +3,7 @@ altLangPage: https://design.canada.ca/events/Canada-ca-spring-update-2019.html
 breadcrumbs: []
 date: null
 dateModified: null
-description: null
+description: "Inscription à l’événement de mise à jour printanière de Canada.ca du 18 juin 2019."
 title: "\xC9vénement de mise à jour printanière de Canada.ca : 18 juin 2019"
 ---
 

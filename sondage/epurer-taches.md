@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/task-list-cleanup.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Comment épurer la liste des tâches du Sondage sur la réussite des tâches du GC pour que les tâches principales dominent et soient bien formulées."
 title: Épurer la liste des tâches
 ---
 

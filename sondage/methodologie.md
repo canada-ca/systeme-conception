@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/methods.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "Méthodologie du Sondage sur la réussite des tâches du GC, une collaboration entre l’Éditeur principal et le Bureau de l’expérience Canada.ca."
 title: Méthodologie du Sondage sur la réussite des tâches du GC
 ---
 

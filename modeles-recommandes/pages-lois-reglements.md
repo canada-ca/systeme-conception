@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/recommended-templates/laws-regulations-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Modèle des pages des lois et des règlements, qui aident les gens à trouver et à filtrer les lois et règlements du gouvernement du Canada."
 title: "Pages des lois et des règlements - Modèle de Canada.ca"
 ---
 

@@ -3,7 +3,7 @@ altLangPage: https://design.canada.ca/alerts/alerts.html
 breadcrumbs: []
 date: null
 dateModified: '2020-03-13'
-description: null
+description: "Exemples d’alertes de service liées à la COVID-19 pour les pages de Canada.ca, avec le libellé et les styles à utiliser."
 title: Alertes
 ---
 

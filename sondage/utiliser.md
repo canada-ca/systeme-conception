@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/benefits.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Comment utiliser les résultats et les commentaires du Sondage sur la réussite des tâches du GC pour améliorer les processus et le contenu."
 title: Comment utiliser les résultats du sondage et les commentaires des visiteurs
 ---
 

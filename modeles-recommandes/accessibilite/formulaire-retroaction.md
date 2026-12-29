@@ -2,7 +2,7 @@
 altLangPage: "https://design.canada.ca/recommended-templates/accessibility/feedback-form.html"
 date: null
 dateModified: "2025-01-21"
-description: null
+description: "Modèle de formulaire pour recueillir la rétroaction sur l’accessibilité d’une institution, ses obstacles et son plan d’accessibilité."
 title: "Formulaire de rétroaction sur l’accessibilité"
 section-title: "Formulaire de rétroaction sur l’accessibilité"
 breadcrumbs: [{

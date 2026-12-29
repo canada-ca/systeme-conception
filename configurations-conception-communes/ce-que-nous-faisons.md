@@ -9,7 +9,7 @@ breadcrumbs:
   title: "Bibliothèque de modèles et de configurations de conception"
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Hors service : la configuration « Ce que nous faisons », qui présentait des liens vers les activités du GC, est mise hors service."
 title: Ce que nous faisons - Configuration de conception de Canada.ca
 ---
 

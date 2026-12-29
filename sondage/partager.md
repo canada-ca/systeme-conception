@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/insights.html
 date: null
 dateModified: 2026-07-08
-description: null
+description: "Comment partager les idées tirées de la rétroaction et des données du sondage, notamment en construisant un récit avec les données."
 title: Partager les idées tirées des données de rétroaction
 ---
 

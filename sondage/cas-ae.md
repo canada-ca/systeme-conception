@@ -11,7 +11,7 @@ breadcrumbs:
   link: sondage/utiliser.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Étude de cas : comment EDSC a utilisé les commentaires du Sondage sur la réussite des tâches pour rendre plus visible le lien de déclaration de l’assurance-emploi."
 title: "Étude de cas&nbsp;: Amélioration de la conception du contenu"
 ---
 

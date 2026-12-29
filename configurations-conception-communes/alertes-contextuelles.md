@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/common-design-patterns/contextual-alerts.html
 date: null
 dateModified: '2022-08-24'
-description: null
+description: "Comment utiliser les alertes contextuelles dans Canada.ca : des avis brefs et bien visibles qui signalent un message important ou urgent."
 section-title: "Système de conception de Canada.ca"
 title: Alertes contextuelles
 ---

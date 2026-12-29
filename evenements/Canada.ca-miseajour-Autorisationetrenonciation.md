@@ -3,7 +3,7 @@ altLangPage: null
 breadcrumbs: []
 date: null
 dateModified: null
-description: null
+description: "Formulaire d’autorisation et de renonciation pour l’utilisation de contenu présenté lors des événements de mise à jour de Canada.ca."
 title: Autorisation et renonciation
 ---
 

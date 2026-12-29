@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/continuous-improvement/research.html
 date: null
 dateModified: '2021-07-25'
-description: null
+description: "Comment faire de la recherche et du prototypage pour améliorer le contenu de Canada.ca, de la phase exploratoire à l’étude comparative."
 section-title: "Amélioration continue du contenu Web"
 title: Recherche et prototypage
 ---

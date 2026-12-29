@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/common-design-patterns/carousels.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Hors service : la configuration des carrousels est mise hors service, car nos recherches montrent que les carrousels ne sont pas efficaces."
 title: N'est plus prise en charge - Carrousels
 ---
 

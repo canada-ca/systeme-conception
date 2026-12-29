@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/mandatory-templates/news-pages.html
 date: null
 dateModified: '2018-12-19'
-description: null
+description: "Modèle obligatoire des pages de nouvelles de Canada.ca, qui donnent un aperçu uniforme et à jour des produits de nouvelles des institutions."
 title: "Pages de nouvelles - Modèle obligatoire de Canada.ca"
 ---
 

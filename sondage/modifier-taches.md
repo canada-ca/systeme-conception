@@ -2,7 +2,7 @@
 altLangPage: https://design.canada.ca/survey/updating-tasks.html
 date: null
 dateModified: 2023-04-05
-description: null
+description: "Comment ajouter ou modifier des tâches dans le Sondage sur la réussite des tâches du GC en soumettant une demande au Bureau de service de l’Éditeur principal."
 title: Ajout ou modification de tâches dans le Sondage sur la réussite des tâches du GC
 ---
 
