@@ -18,7 +18,7 @@ title: "Historique des mises à jour du Guide de rédaction du contenu du site C
   <details open="open">
     <summary><time datetime="2027-01-01">le 30 décembre 2026</time></summary>
     <p>Nous avons ajouté une exception à la section <a href="/guide-redaction/#wp4-2">4.2 Soulignement, caractères gras et italique</a> pour préciser que l’italique peut être utilisé dans les titres lorsqu’on fait référence aux noms latins des espèces ou des genres.</p>
-    <p>Nous avons également mis à jour la section <a href="/guide-redaction/#wp4-10">4.10 Adresses</a> pour fournir des conseils plus détaillés sur les meilleures pratiques concernant l’utilisation des majuscules dans les adresses courriel.</p>
+    <p>Nous avons également mis à jour la section <a href="/guide-redaction/#wp4-10">4.10 Adresses</a> pour fournir des conseils plus détaillés sur les meilleures pratiques de rédaction des adresses courriel.</p>
   </details>
   
   <details>
