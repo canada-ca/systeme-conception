@@ -9,9 +9,9 @@ title: Alertes - Page de contact
 
 <div class="container">
  <section class="alert alert-warning">
-  <h3>
+  <h2 class="h3">
    Disponibilité limitée du service
-  </h3>
+  </h2>
   <p>
    En raison de l'épidémie de coronavirus (COVID-19), certains de nos bureaux pourraient être fermés et il
           pourrait y avoir des temps d'attente plus longs que la normale sur nos lignes téléphoniques. Si possible,
