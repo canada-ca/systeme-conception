@@ -887,7 +887,7 @@ title: "Guide de rédaction du contenu du site Canada.ca"
       <li>dans les titres de page.</li>
     </ul>
 
-<h4>Exception</h4>
+<h5>Exception</h5>
 <p>Dans les contextes botaniques, zoologiques et paléontologiques, les noms scientifiques (latins) des genres et des espèces doivent toujours être mis en italique, même lorsqu’ils figurent dans les titres de page. </p>
     <p>Consultez <cite>les <a href="https://www.noslangues-ourlanguages.gc.ca/fr/cles-de-la-redaction/index-fra">Clés de la rédaction</a></cite> dans les cas suivants&nbsp;:</p>
     <ul>
