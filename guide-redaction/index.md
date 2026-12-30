@@ -1158,7 +1158,10 @@ title: "Guide de rédaction du contenu du site Canada.ca"
     <section id="wp4-10-2">
       <h4>Adresses de courriel</h4>
   <ul>
-      <li>Écrivez les adresses de courriel avec des lettres miniscules, sauf pour les acronymes, qui doivent être en majuscules pour améliorer la lisibilité et l'accessibilité.</li>
+      <li>Écrivez les adresses de courriel avec des lettres miniscules.</li>
+      <ul>
+      <li>**Exception :** Les acronymes doivent être en majuscules pour améliorer la lisibilité.</li>
+      </ul>
       <li>Écrivez les adresses de courriel au long, en hyperlien, au lieu de les intégrer dans le contenu.</li>
       <li>Lorsque vous configurez de nouvelles adresses de courriel, utilisez un point ou un trait d'union pour séparer les mots dans l'adresse.</li>
 </ul>
