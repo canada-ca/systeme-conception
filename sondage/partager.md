@@ -11,7 +11,7 @@ title: Partager les idées tirées des données de rétroaction
         <ul class="toc lst-spcd col-md-12">
             <li class="col-md-4 col-sm-6"><a class="list-group-item" href="acceder-resultats.html">Résultats et aux rapports du sondage</a></li>
             <li class="col-md-4 col-sm-6"><a class="list-group-item" href="commentaires.html">Méthodes d’analyse</a></li>
-        
+
             <li class="col-md-4 col-sm-6"><a class="list-group-item active" href="partager.html">Partager les idées</a></li>
             <li class="col-md-4 col-sm-6"><a class="list-group-item" href="decider.html">Décider de ce qui doit être amélioré</a></li>
         </ul>
@@ -96,7 +96,7 @@ Privilégiez les affirmations et les preuves dans vos titres.
 * Utilisez le reste de l’espace pour fournir des données probantes de votre affirmation.
 * Même si on ne lit que les en-têtes, on comprendra les problématiques principales du sujet.
 
-[Téléchargez des modèles afin de savoir comment partager les résultats d’un sondage](images/modeles-donnees-sondage.pptx) (Powerpoint, 935Ko).
+[Téléchargez des modèles afin de savoir comment partager les résultats d’un sondage](images/modeles-donnees-sondage.pptx) (PowerPoint, 935Ko).
 
 ## Montrer les résultats avant et après
 
