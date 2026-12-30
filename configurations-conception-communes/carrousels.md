@@ -17,7 +17,7 @@ title: N'est plus prise en charge - Carrousels
 
 <section>
  <p>
-  Les carrousels adaptifs sont des composantes d’intérieur de page servant à afficher de multiples objets différents dans le même espace de contenu.
+  Les carrousels adaptatifs sont des composantes d’intérieur de page servant à afficher de multiples objets différents dans le même espace de contenu.
  </p>
  <section>
   <h2>
@@ -52,7 +52,7 @@ title: N'est plus prise en charge - Carrousels
  </h2>
  <ul>
   <li>
-   Les carrousels adaptifs regroupent entre deux et quatre diapositives défilantes qui se réinitialisent lorsque la page est chargée. Ils comportent des contrôles permettant à l’utilisateur de faire défiler les diapositives manuellement ou de façon automatique.
+   Les carrousels adaptatifs regroupent entre deux et quatre diapositives défilantes qui se réinitialisent lorsque la page est chargée. Ils comportent des contrôles permettant à l’utilisateur de faire défiler les diapositives manuellement ou de façon automatique.
   </li>
   <li>
    Les contrôles par défaut pour faire défiler les diapositives sont des onglets pour les grands écrans et des boutons « suivante/précédente » avec un message « article X de Y » pour les petits écrans.

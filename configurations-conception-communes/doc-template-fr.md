@@ -161,7 +161,7 @@ title: '[Nom de la configuration]'
   <pre><code>&lt;p&gt;[Exemple codé de la variante 2]&lt;/p&gt;</code></pre>
  </details>
  <h3>
-  Modification du/des [configurations] (faculatif)
+  Modification du/des [configurations] (facultatif)
  </h3>
  <table class="table">
   <thead>
@@ -186,7 +186,7 @@ title: '[Nom de la configuration]'
      [Description de l'option 1]
     </td>
     <td>
-     [Comment utiliser, modifier ou personnalier l'option 1]
+     [Comment utiliser, modifier ou personnaliser l'option 1]
     </td>
    </tr>
    <tr>
@@ -197,7 +197,7 @@ title: '[Nom de la configuration]'
      [Description de l'option 2]
     </td>
     <td>
-     [Comment utiliser, modifier ou personnalier l'option 2]
+     [Comment utiliser, modifier ou personnaliser l'option 2]
     </td>
    </tr>
    <tr>
@@ -208,7 +208,7 @@ title: '[Nom de la configuration]'
      [Description de l'option 3]
     </td>
     <td>
-     [Comment utiliser, modifier ou personnalier l'option 3]
+     [Comment utiliser, modifier ou personnaliser l'option 3]
     </td>
    </tr>
   </tbody>

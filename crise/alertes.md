@@ -12,8 +12,8 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 <ul>
   <li><a href="#synchronisation">Assurer la synchronisation des produits de nouvelles et du contenu Web</a></li>
   <li><a href="#alertes-normalisees">Alertes normalisées pour le contenu des nouvelles</a></li>
-  <li><a href="#alerts">Comment ajouter des alertes temporaires sur les pages de contenu concernées</a></li>  
-  <li><a href="#alertes-repetees">Alertes répétées sur plusieurs pages</a></li>  
+  <li><a href="#alerts">Comment ajouter des alertes temporaires sur les pages de contenu concernées</a></li>
+  <li><a href="#alertes-repetees">Alertes répétées sur plusieurs pages</a></li>
   <li><a href="#examples">Exemples</a></li>
 </ul>
 
@@ -25,7 +25,7 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 
 <p>Dans une situation évolutive, il est possible d’ajouter des alertes à un produit de nouvelles pour informer le lectorat que le contenu pourrait ne plus refléter l’information la plus récente. Ces alertes doivent inclure un lien vers une page centrale présentant les dernières informations.</p>
 
-<p>Les alertes sont généralement ajoutées lorsqu’un produit de nouvelles est jugé obsolète, soit remplacé par un communiqué plus récent, soit contenant des informations obsolètes. Les équipes doivent coordonner le meilleur moment d’ajouter des alertes aux différents produits de nouvelles avec leurs collègues des communications stratégiques.</p> 
+<p>Les alertes sont généralement ajoutées lorsqu’un produit de nouvelles est jugé obsolète, soit remplacé par un communiqué plus récent, soit contenant des informations obsolètes. Les équipes doivent coordonner le meilleur moment d’ajouter des alertes aux différents produits de nouvelles avec leurs collègues des communications stratégiques.</p>
 
 <h2 id="alerts">Comment ajouter des alertes temporaires sur les pages de contenu concernées</h2>
 
@@ -36,7 +36,7 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
   <li>Un changement qui a été fait ailleurs, comme la publication de nouvelles informations.</li>
 </ul>
 
-<p>Si vous ne pouvez pas mettre à jour le contenu Web en même temps qu’un produit de nouvelles, ajoutez une alerte temporaire qui renvoie au communiqué. Cela vous permet d’intercepter les gens sur une page de contenu où ils recherchent naturellement les informations les plus récentes. Vous pouvez ensuite les diriger vers du contenu qui fait la une.</p> 
+<p>Si vous ne pouvez pas mettre à jour le contenu Web en même temps qu’un produit de nouvelles, ajoutez une alerte temporaire qui renvoie au communiqué. Cela vous permet d’intercepter les gens sur une page de contenu où ils recherchent naturellement les informations les plus récentes. Vous pouvez ensuite les diriger vers du contenu qui fait la une.</p>
 
 <p>Il s’agit d’une mesure temporaire qui peut vous donner un peu de temps pour effectuer des mises à jour détaillées sur la page de contenu. Vous devriez tout de même prévoir d’incorporer les nouveaux renseignements à la page de contenu dès que possible, puis de supprimer l’alerte.</p>
 
@@ -49,11 +49,11 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 <p>Le contenu de l’alerte doit&nbsp;:</p>
 
 <ul>
-  <li>être facile à comprendre;</li>  
-  <li>être court (les alertes longues poussent le contenu vers le bas pour les utilisateurs mobiles);</li>  
-  <li>décrire l’incidence sur l’utilisateur;</li>  
-  <li>indiquer les dates auxquelles les changements auront lieu (si elles sont connues);</li>  
-  <li>utiliser le temps de verbe approprié pour refléter le moment où le changement a lieu;</li>  
+  <li>être facile à comprendre;</li>
+  <li>être court (les alertes longues poussent le contenu vers le bas pour les utilisateurs mobiles);</li>
+  <li>décrire l’incidence sur l’utilisateur;</li>
+  <li>indiquer les dates auxquelles les changements auront lieu (si elles sont connues);</li>
+  <li>utiliser le temps de verbe approprié pour refléter le moment où le changement a lieu;</li>
   <li>ne faire appel à des liens que s’il est nécessaire — un seul, le cas échéant.</li>
 </ul>
 
@@ -61,16 +61,16 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 
 <p>Sachez que la fatigue liée aux alertes réduit leur efficacité avec le temps. Plus les gens voient des alertes et des messages d’avertissement, moins ils y sont réceptifs. Pour éviter cela, suivez les directives suivantes&nbsp;:</p>
 <ul>
-  <li>N’utiliser les alertes que de manière temporaire (le temps d’intégrer des informations ou de résoudre la situation).</li>  
+  <li>N’utiliser les alertes que de manière temporaire (le temps d’intégrer des informations ou de résoudre la situation).</li>
   <li>Placer les alertes en contexte, pas seulement en haut de la page.</li>
-  <li>Limiter le nombre d’alertes sur chaque page.</li>  
-  <li>Éviter d’utiliser des alertes pour la mise en page du contenu habituel (pour souligner ou mettre en évidence).</li>  
+  <li>Limiter le nombre d’alertes sur chaque page.</li>
+  <li>Éviter d’utiliser des alertes pour la mise en page du contenu habituel (pour souligner ou mettre en évidence).</li>
   <li>Supprimer les alertes dès que le contenu du programme ou du service a été mis à jour pour refléter ce qui a été annoncé.</li>
 </ul>
 
 <h3>Quelle alerte utiliser</h3>
 
-<p>Suivez les instructions de mise en œuvre des alertes contextuelles pour choisir le type d’alerte approprié à votre contenu&nbsp;:</p> 
+<p>Suivez les instructions de mise en œuvre des alertes contextuelles pour choisir le type d’alerte approprié à votre contenu&nbsp;:</p>
 <ul>
   <li><a href="https://conception.canada.ca/configurations-conception-communes/alertes-contextuelles.html#how">Alertes contextuelles — Canada.ca</a></li>
 </ul>
@@ -82,8 +82,8 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 <p>Cette page centrale&nbsp;:</p>
 
 <ul>
-  <li>résume le changement en langage clair;</li>  
-  <li>explique l’incidence sur les utilisateurs des services touchés;</li>  
+  <li>résume le changement en langage clair;</li>
+  <li>explique l’incidence sur les utilisateurs des services touchés;</li>
   <li>est mise à jour dès que de nouvelles informations sont diffusées.</li>
 </ul>
 
@@ -92,8 +92,8 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 <h3>Comment cela aide</h3>
 
 <ul>
-  <li>Prévient contre la dispersion des pages consacrées aux crises et aux interruptions de service.</li>  
-  <li>Encourage une approche coordonnée au sein de chaque ministère et dans l’ensemble du gouvernement du Canada.</li>  
+  <li>Prévient contre la dispersion des pages consacrées aux crises et aux interruptions de service.</li>
+  <li>Encourage une approche coordonnée au sein de chaque ministère et dans l’ensemble du gouvernement du Canada.</li>
   <li>Réduit le travail requis pour maintenir diverses alertes et mises à jour connexes.</li>
 </ul>
 <h2 id="examples">Exemples</h2>
@@ -119,7 +119,7 @@ title: Alertes sur Canada.ca pour des situations urgentes et évolutives
 	<figcaption><details>
 			<summary>À ne pas faire&nbsp;: La date critique était manquante et les verbes sont au présent, il a donc semblé que les règles étaient déjà en vigueur (publiées le 15 février, les règles n’ont pas changé avant le 28 février)</summary>
 			<p>Exemple de texte d'alerte trop vague qui a provoqué un malentendu en utilisant le mauvais temps de verbe&nbsp;:</p>
-    <p><b>Adjustements des mesures frontalières</b></p>
+    <p><b>Ajustements des mesures frontalières</b></p>
     <p>Le gouvernement du Canada allège les mesures frontalières dans le cadre de la transition de la réponse à la pandémie</p>
     <p>Communiqué de presse</p>
 		</details></figcaption>

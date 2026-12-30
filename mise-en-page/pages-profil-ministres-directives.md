@@ -105,7 +105,7 @@ breadcrumbs:
 <ul>
     <li>Incluez l'adresse de courriel, l'adresse postale, le numéro de téléphone et le numéro de télécopieur</li>
     <li>Incluez un hyperlien dans l'adresse de courriel</li>
-    <li>Formattez les numéros de téléphone de la manière suivante&nbsp;:
+    <li>Formatez les numéros de téléphone de la manière suivante&nbsp;:
         <ul>
             <li>L'en-tête « Téléphone&nbsp;: » précède le numéro de téléphone</li>
             <li>L'en-tête « Télécopieur&nbsp;: » précède le numéro de télécopieur</li>

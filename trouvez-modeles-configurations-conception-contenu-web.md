@@ -1449,7 +1449,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Advisory Panel on Responsible Conduct of Research</span></td>
-                <td>Le Groupe consultatif sur la conduite respionsable de la recherche</td>
+                <td>Le Groupe consultatif sur la conduite responsable de la recherche</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -1503,7 +1503,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">The Canadian Shellfish Sanitation Program</span></td>
-                <td>Programme canadieen de contrôle de la salubrité des mollusques</td>
+                <td>Programme canadien de contrôle de la salubrité des mollusques</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -1548,7 +1548,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Criminal Intelligence Service Canada</span></td>
-                <td>La Service danadien de renseignements criminels</td>
+                <td>La Service canadien de renseignements criminels</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -2816,7 +2816,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Advisory Panel on Responsible Conduct of Research</span></td>
-                <td>Le Groupe consultatif sur la conduite respionsable de la recherche</td>
+                <td>Le Groupe consultatif sur la conduite responsable de la recherche</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -2870,7 +2870,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">The Canadian Shellfish Sanitation Program</span></td>
-                <td>Programme canadieen de contrôle de la salubrité des mollusques</td>
+                <td>Programme canadien de contrôle de la salubrité des mollusques</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -2915,7 +2915,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Criminal Intelligence Service Canada</span></td>
-                <td>La Service danadien de renseignements criminels</td>
+                <td>La Service canadien de renseignements criminels</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -4182,7 +4182,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Advisory Panel on Responsible Conduct of Research</span></td>
-                <td>Le Groupe consultatif sur la conduite respionsable de la recherche</td>
+                <td>Le Groupe consultatif sur la conduite responsable de la recherche</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -4236,7 +4236,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">The Canadian Shellfish Sanitation Program</span></td>
-                <td>Programme canadieen de contrôle de la salubrité des mollusques</td>
+                <td>Programme canadien de contrôle de la salubrité des mollusques</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>
@@ -4281,7 +4281,7 @@ title: "Trouvez des modèles et des configurations de conception pour votre cont
               </tr>
               <tr>
                 <td><span lang="en">Criminal Intelligence Service Canada</span></td>
-                <td>La Service danadien de renseignements criminels</td>
+                <td>La Service canadien de renseignements criminels</td>
                 <td>Aucune structure institutionnelle</td>
                 <td>&nbsp;</td>
                 <td>&nbsp;</td>

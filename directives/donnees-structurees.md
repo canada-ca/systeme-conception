@@ -71,7 +71,7 @@ title: "Ajout de données structurées sur les pages de Canada.ca"
    Exemple d'un extrait enrichi
   </h3>
   <figure>
-   <img alt="Une longue description se trouve après l'image." class="img-responsive border" src="../images/extrait-vedette.png" title="Exampel of a rich snippet" width="700">
+   <img alt="Une longue description se trouve après l'image." class="img-responsive border" src="../images/extrait-vedette.png" title="Exemple d’extrait enrichi" width="700">
 
   </figure>
   <details>
@@ -331,7 +331,7 @@ type="application/ld+json"&gt;
   "publisher":{
    "@type":"GovernmentOrganization",
    "@id":"#wb-publisher",
-   "name":"Gouvernment du Canada",
+   "name":"Gouvernement du Canada",
    "url":"https://www.canada.ca/fr.html"
    },
   "category":"https://www.wikidata.org/wiki/Q81068910",
@@ -389,7 +389,7 @@ type="application/ld+json"&gt;
   "publisher":{
    "@type":"GovernmentOrganization",
    "@id":"#wb-publisher",
-   "name":"Gouvernment du Canada",
+   "name":"Gouvernement du Canada",
    "url":"https://www.canada.ca/fr.html"
    },
   "category":"https://www.wikidata.org/wiki/Q81068910",
@@ -508,7 +508,7 @@ type="application/ld+json"&gt;
   "publisher":{
    "@type":"GovernmentOrganization",
    "@id":"#wb-publisher",
-   "name":"Gouvernment du Canada",
+   "name":"Gouvernement du Canada",
    "url":"https://www.canada.ca/fr.html"
    },
   "headline": "Combien vous pourriez recevoir",
@@ -661,7 +661,7 @@ type="application/ld+json"&gt;
   "publisher":{
    "@type":"GovernmentOrganization",
    "@id":"#wb-publisher",
-   "name":"Governement du Canada",
+   "name":"Gouvernement du Canada",
    "url":"https://www.canada.ca/fr.html"
    },
   "description":"La prestation canadienne pour enfants (CCB) est un paiement mensuel non imposable versé aux familles admissibles pour les aider à assumer les coûts liés à l'éducation des enfants de moins de 18 ans. ",
@@ -805,7 +805,7 @@ type="application/ld+json"&gt;
   &lt;meta property="name" content="Publisher name" /&gt;
  &lt;/div&gt;
  &lt;main property="mainContentOfPage" typeof="WebPageElement" resource="#wb-main"&gt;
-  &lt;p class="speakable1	"&gt;Le montant maximal de l’allocation canadienne pour enfants que vouz pouvez recevoir est 6 639 $ par année pour un enfant moins de 6 ans, et 5 602 $ par année pour un enfant entre 6 et 17 ans.&lt;/p&gt;
+  &lt;p class="speakable1	"&gt;Le montant maximal de l’allocation canadienne pour enfants que vous pouvez recevoir est 6 639 $ par année pour un enfant moins de 6 ans, et 5 602 $ par année pour un enfant entre 6 et 17 ans.&lt;/p&gt;
  &lt;/main&gt;
 &lt;/body&gt;</code></pre>
        </details>
